@@ -1,6 +1,6 @@
 # Neural Icons
 
-Original, framework-agnostic iconography for Neural UI 2.0. Core and the Angular, React, and Vue adapters are published on npm with 268 families / 536 glyphs and share one coordinated release version. `0.0.1-next.2` remains available under `next`.
+Original, framework-agnostic iconography for Neural UI 2.0. Core and the Angular, React, and Vue adapters are published on npm and share one coordinated release version. `0.0.1-next.2` remains available under `next`.
 
 Browse the [icon catalog](https://icons.neuralui.org/) and [installation and usage guide](https://icons.neuralui.org/guide/). Both are available in Spanish from the language switcher. The showcase has a dedicated source repository and uses the published npm packages.
 
@@ -13,7 +13,7 @@ Browse the [icon catalog](https://icons.neuralui.org/) and [installation and usa
 
 ## Design status
 
-The current set contains 268 families with two treatments (536 entries) covering navigation, form controls, feedback, overlays, data tables, accounts, communication, files, commerce, media, and charts. Every family has an outline and filled variant. `paperclip` is canonical for attachment; `attach`, `attachment` and `file attachment` are search tags. `filter` is canonical for filtering; `funnel` is a search tag. Neither removed name is a public icon family. The NI-02 base catalog review is recorded in the [internal QA report](docs/qa/NI-02-CORE-DISTRIBUTION-AND-CATALOG-QA.md); the [NI-06 expansion report](docs/qa/NI-06-CATALOG-EXPANSION.md) covers the additional families. The visual language and source workflow are documented in [Iconography](docs/iconography.md); the complete generated list is in [Icon inventory](docs/icon-inventory.md).
+The catalog offers outline and filled variants covering navigation, form controls, feedback, overlays, data tables, accounts, communication, files, commerce, media, and charts. Every family has an outline and filled variant. `paperclip` is canonical for attachment; `attach`, `attachment` and `file attachment` are search tags. `filter` is canonical for filtering; `funnel` is a search tag. Neither removed name is a public icon family. The NI-02 base catalog review is recorded in the [internal QA report](docs/qa/NI-02-CORE-DISTRIBUTION-AND-CATALOG-QA.md); the [NI-06 expansion report](docs/qa/NI-06-CATALOG-EXPANSION.md) covers the additional families. The visual language and source workflow are documented in [Iconography](docs/iconography.md); the complete generated list is in [Icon inventory](docs/icon-inventory.md).
 
 The geometry is original. No third-party SVG path data is included. Familiar semantic metaphors may be studied, but every path is rebuilt from the Neural grid and rules.
 
@@ -42,7 +42,7 @@ Every core build also depends on validation. Renamed/removed icons must not leav
 
 `angular:verify-package` packs and extracts both compiled packages into a temporary directory, checks their exports and tree-shaking, and compiles a consumer with Angular AOT without workspace aliases. `node tools/verify-clean-angular-consumer.mjs --registry-only` separately installs Core and Angular from npm and repeats the AOT consumer check.
 
-Internal catalog QA: `node tools/generate-catalog-review.mjs` preserves the historical 197-family naming ledger and 20 contact sheets; `node tools/generate-ni06-review.mjs` generates six sheets for the 53 added families. Both use representative 16/20/24/32 px previews. `node tools/serve-contact-sheets.mjs` serves the base sheets on loopback. These are review artifacts, not the public showcase.
+Internal catalog QA: `node tools/generate-catalog-review.mjs` preserves the historical naming ledger and contact sheets; `node tools/generate-ni06-review.mjs` generates contact sheets for the expanded catalog. Both use representative 16/20/24/32 px previews. `node tools/serve-contact-sheets.mjs` serves the base sheets on loopback. These are review artifacts, not the public showcase.
 
 ## Consumption contract
 
@@ -76,7 +76,7 @@ Labels are trimmed; empty or whitespace-only labels remain decorative. SVG asset
 
 ## Publishing
 
-This repository, its packages, and the SVG catalog are licensed under [MIT](LICENSE). Stable Core, Angular, React, and Vue releases are published under `latest` with the 268-family catalog. Their versions are prepared together using `npm run release:prepare -- <version>`. The `next` tag remains on `0.0.1-next.2`.
+This repository, its packages, and the SVG catalog are licensed under [MIT](LICENSE). Stable Core, Angular, React, and Vue releases are published under `latest` with the current catalog. Their versions are prepared together using `npm run release:prepare -- <version>`. The `next` tag remains on `0.0.1-next.2`.
 
 See [coordinated releases](docs/coordinated-releases.md) for the single Core tag, release checks, Core-first order, four npm trusted publishers and automatic showcase deployment.
 

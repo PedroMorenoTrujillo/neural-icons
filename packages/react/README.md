@@ -1,10 +1,14 @@
 # @neural-icons/react
 
+[English](#quick-start) · [Español](#español)
+
 React 19 adapter for `@neural-icons/core`. Core owns every icon definition; this package contains only the renderer.
 
 [Browse all icons](https://icons.neuralui.org/) · [Installation and usage](https://icons.neuralui.org/guide/)
 
-Version `1.2.0` uses the matching 268-family Core catalog. Install the matching stable packages:
+Install the matching stable packages:
+
+## Quick start
 
 ```bash
 npm install @neural-icons/core@latest @neural-icons/react@latest
@@ -30,3 +34,15 @@ Geometry and semantic SVG attributes (`viewBox`, fill/stroke, stroke width, rule
 React `>=19 <20` is a peer dependency. Core is a normal package dependency. Neither adapter nor Core requires React DOM at runtime; React DOM is used only by the test and SSR/hydration consumer fixtures.
 
 The adapter accepts compatible Core 1.x updates, including future icon additions. MIT license; see [LICENSE](LICENSE).
+
+## Español
+
+Renderer de Neural Icons para React 19. Instala el adaptador y las definiciones compatibles:
+
+```sh
+npm install @neural-icons/core @neural-icons/react
+```
+
+Importa `NeuIcon` y pásale la definición de un icono como prop `icon`. El [ejemplo de arriba](#quick-start) muestra un import individual y cómo declarar una etiqueta accesible. Los iconos decorativos se ocultan a los lectores de pantalla de forma predeterminada.
+
+Consulta el [catálogo](https://icons.neuralui.org/) y la [guía de instalación](https://icons.neuralui.org/guide/).
