@@ -1,16 +1,19 @@
 # @neural-icons/angular
 
+[English](#quick-start) · [Español](#español)
+
 Standalone Angular 22 renderer for `@neural-icons/core` definitions.
 
 [Browse all icons](https://icons.neuralui.org/) · [Installation and usage](https://icons.neuralui.org/guide/)
 
 Install the matching stable packages in an Angular 22 application:
 
+## Quick start
+
 ```sh
 npm install @neural-icons/core@latest @neural-icons/angular@latest
 ```
 
-Version `1.2.0` uses the matching 268-family Core catalog.
 
 Register only the icons your application uses. String names resolve synchronously
 through Angular dependency injection, without bundling the full catalog:
@@ -54,3 +57,15 @@ bootstrapApplication(AppComponent, {
 
 The renderer is OnPush, zoneless-compatible, SSR-safe, and hydration-deterministic.
 It supports Angular 22 only.
+
+## Español
+
+Adaptador standalone para Angular 22. Instala el renderer y las definiciones del catálogo en la misma versión:
+
+```sh
+npm install @neural-icons/core @neural-icons/angular
+```
+
+Importa `NeuralIcon` en tu componente standalone. Pasa una definición de Core a `[icon]` o registra los iconos que usas con `provideNeuralIcons` y selecciónalos por nombre. Los [ejemplos de arriba](#quick-start) muestran ambas opciones. Usa una etiqueta accesible cuando el icono transmita información.
+
+Consulta el [catálogo](https://icons.neuralui.org/) y la [guía de Angular](https://icons.neuralui.org/guide/).
