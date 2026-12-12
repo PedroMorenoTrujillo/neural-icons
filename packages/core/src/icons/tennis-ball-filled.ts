@@ -1,0 +1,21 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconTennisBallFilled = defineIcon({
+  name: 'tennis-ball-filled',
+  category: 'status',
+  tags: [
+    'tennis-ball',
+    'tennis',
+    'ball',
+    'salud y actividad',
+    'identificar tenis',
+    'filled',
+  ],
+  variant: 'filled',
+  stroke: 'none',
+  transform: 'translate(-0.3080 -0.2929) scale(0.0960380)',
+  fillRule: 'nonzero',
+  paths: [
+    'M24.81 115.41a103.9 103.9 0 0 1 90.6-90.65a4 4 0 0 1 4.47 3.79a87.82 87.82 0 0 1-91.27 91.33a4 4 0 0 1-3.8-4.47m202.54 20.7c-1.12 0-2.23-.07-3.35-.07a87.84 87.84 0 0 0-87.88 91.41a4 4 0 0 0 4.47 3.79a103.9 103.9 0 0 0 90.6-90.66a4 4 0 0 0-3.84-4.47m-76.89 14.35A103.33 103.33 0 0 1 224 120h3.09a4 4 0 0 0 4.12-4.43a103.91 103.91 0 0 0-90.88-90.89a4 4 0 0 0-4.43 4.12a103.72 103.72 0 0 1-30.36 76.7A103.33 103.33 0 0 1 32 136h-3.09a4 4 0 0 0-4.12 4.43a103.91 103.91 0 0 0 90.88 90.89a4 4 0 0 0 4.43-4.12a103.72 103.72 0 0 1 30.36-76.74z',
+  ],
+});

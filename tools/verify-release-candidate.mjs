@@ -99,13 +99,14 @@ for (const name of packages) {
   );
 
   if (name === 'core') {
-    assert.equal(files.filter((file) => file.endsWith('.svg')).length, 536);
+    assert.equal(files.filter((file) => file.endsWith('.svg')).length, 1072);
     for (const file of [
       'src/index.js',
       'src/index.d.ts',
       'src/icons/search.js',
       'src/icons/search-filled.js',
       'svg/search.svg',
+      'THIRD-PARTY-NOTICES.md',
     ]) {
       assert.ok(files.includes(file), `core: missing ${file}`);
     }

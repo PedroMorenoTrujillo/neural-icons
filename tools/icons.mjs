@@ -30,20 +30,40 @@ export const ${exportName} = defineIcon(${JSON.stringify(icon, null, 2)});
 
   const filled = icon.variant === 'filled';
   const canFill =
-    filled &&
+    (filled || icon.stroke === 'none') &&
     icon.stroke !== 'currentColor' &&
     icon.paths.every((path) => path.trim().endsWith('z'));
   // Compound contours preserve cutouts; authored layers must instead paint
   // separately so their overlaps do not become even-odd holes.
-  const paths =
+  const transform = icon.transform ? ` transform="${icon.transform}"` : '';
+  const legacyPaths =
     canFill && !icon.separatePaths
-      ? `  <path d="${icon.paths.join(' ')}"/>`
-      : icon.paths.map((path) => `  <path d="${path}"/>`).join('\n');
+      ? `  <path${transform} d="${icon.paths.join(' ')}"/>`
+      : icon.paths
+          .map((path) => `  <path${transform} d="${path}"/>`)
+          .join('\n');
+  const paths = icon.elements
+    ? icon.elements
+        .map(({ tag, ...attributes }) => {
+          const names = {
+            strokeWidth: 'stroke-width',
+            linecap: 'stroke-linecap',
+            fillRule: 'fill-rule',
+          };
+          const attrs = Object.entries(attributes).map(
+            ([name, value]) => `${names[name] ?? name}="${value}"`,
+          );
+          if (!attributes.linecap) attrs.push('stroke-linecap="butt"');
+          if (!attributes.fillRule) attrs.push('fill-rule="nonzero"');
+          return `  <${tag} ${attrs.join(' ')}/>`;
+        })
+        .join('\n')
+    : legacyPaths;
   const strokeWidth = filled ? '2.24' : '1.75';
-  const stroke = filled ? (icon.stroke ?? 'currentColor') : 'currentColor';
+  const stroke = icon.stroke ?? 'currentColor';
   expected.set(
     `packages/core/svg/${icon.name}.svg`,
-    `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="${canFill ? 'currentColor' : 'none'}" stroke="${stroke}" stroke-width="${strokeWidth}" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">\n${paths}\n</svg>\n`,
+    `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="${canFill ? 'currentColor' : 'none'}" stroke="${stroke}" stroke-width="${strokeWidth}" stroke-linecap="round" stroke-linejoin="round" fill-rule="${icon.fillRule ?? 'evenodd'}" clip-rule="evenodd" aria-hidden="true">\n${paths}\n</svg>\n`,
   );
 }
 
@@ -74,12 +94,15 @@ expected.set(
 const indexSource = await format(
   `${imports}
 import type { NeuralIconDefinition } from '../lib/icon-definition.js';
+import type { NeuralIconName, NeuralIconFamily } from '../icon-names.js';
 
 ${exports}
 
-export const neuralIcons = Object.freeze([
+type CatalogIcon = NeuralIconDefinition & { name: NeuralIconName; family: NeuralIconFamily };
+function freezeCatalog(...icons: CatalogIcon[]): readonly CatalogIcon[] { return Object.freeze(icons); }
+export const neuralIcons = freezeCatalog(
   ${names},
-]) satisfies readonly NeuralIconDefinition[];
+);
 
 export type { NeuralIconName, NeuralIconFamily } from '../icon-names.js';
 `,
@@ -133,5 +156,5 @@ if (failed) process.exit(1);
 console.log(
   check
     ? `Verified ${expected.size} generated files.`
-    : `Generated ${expected.size} files from ${specs.length} original icon specs.`,
+    : `Generated ${expected.size} files from ${specs.length} icon specs.`,
 );

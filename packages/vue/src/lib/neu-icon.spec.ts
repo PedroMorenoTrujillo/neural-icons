@@ -156,11 +156,20 @@ describe('NeuIcon', () => {
     app.unmount();
   });
 
-  it('renders all 536 Core glyphs with unchanged paths', async () => {
-    expect(neuralIcons).toHaveLength(536);
+  it('renders all 1072 Core glyphs with unchanged paths', async () => {
+    expect(neuralIcons).toHaveLength(1072);
     for (const icon of neuralIcons) {
       const definition: NeuralIconDefinition = icon;
       const node = svg(await markup(definition));
+      if (definition.elements) {
+        expect(
+          Array.from(
+            node.querySelectorAll('path,rect,circle'),
+            (el) => el.tagName,
+          ),
+        ).toEqual(definition.elements.map((el) => el.tag));
+        continue;
+      }
       const expected =
         definition.variant === 'filled' &&
         definition.stroke !== 'currentColor' &&

@@ -50,7 +50,7 @@ export function NeuIcon({
   const hasAccessibleName = !!(label || labelledBy || titleText);
   const filled = icon.variant === 'filled';
   const canFill =
-    filled &&
+    (filled || icon.stroke === 'none') &&
     icon.stroke !== 'currentColor' &&
     icon.paths.every((path) => path.trim().endsWith('z'));
   const paths =
@@ -66,13 +66,13 @@ export function NeuIcon({
       height: height ?? size,
       viewBox: icon.viewBox,
       fill: canFill ? 'currentColor' : 'none',
-      stroke: filled ? (icon.stroke ?? 'currentColor') : 'currentColor',
+      stroke: icon.stroke ?? 'currentColor',
       strokeWidth: filled
         ? NEURAL_ICON_STROKE_WIDTH * 1.28
         : NEURAL_ICON_STROKE_WIDTH,
       strokeLinecap: 'round',
       strokeLinejoin: 'round',
-      fillRule: 'evenodd',
+      fillRule: icon.fillRule ?? 'evenodd',
       clipRule: 'evenodd',
       focusable: 'false',
       role: hasAccessibleName ? 'img' : undefined,
@@ -81,8 +81,16 @@ export function NeuIcon({
       'aria-labelledby': labelledBy,
     },
     ...(titleText ? [createElement('title', { key: 'title' }, titleText)] : []),
-    ...paths.map((path, index) =>
-      createElement('path', { key: index, d: path }),
-    ),
+    ...(icon.elements?.map(({ tag, linecap, ...attrs }, key) =>
+      createElement(tag, {
+        ...attrs,
+        key,
+        strokeLinecap: linecap ?? 'butt',
+        fillRule: attrs.fillRule ?? 'nonzero',
+      }),
+    ) ??
+      paths.map((path, key) =>
+        createElement('path', { key, d: path, transform: icon.transform }),
+      )),
   );
 }

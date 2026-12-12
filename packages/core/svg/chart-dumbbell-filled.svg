@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+  <path fill="none" stroke="currentColor" d="M7 8v10M17 6v10" stroke-linecap="round" stroke-width="2.4" fill-rule="nonzero"/>
+  <circle fill="currentColor" stroke="none" fill-rule="evenodd" cx="7" cy="7.5" r="3" stroke-linecap="butt"/>
+  <circle fill="currentColor" stroke="none" fill-rule="evenodd" cx="7" cy="18.5" r="3" stroke-linecap="butt"/>
+  <circle fill="currentColor" stroke="none" fill-rule="evenodd" cx="17" cy="5.5" r="3" stroke-linecap="butt"/>
+  <circle fill="currentColor" stroke="none" fill-rule="evenodd" cx="17" cy="16.5" r="3" stroke-linecap="butt"/>
+</svg>

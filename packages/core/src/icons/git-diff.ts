@@ -1,0 +1,19 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconGitDiff = defineIcon({
+  name: 'git-diff',
+  category: 'system',
+  tags: [
+    'git-diff',
+    'git',
+    'diff',
+    'desarrollo y datos',
+    'comparar cambios en código',
+  ],
+  stroke: 'none',
+  transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',
+  fillRule: 'nonzero',
+  paths: [
+    'M112 152a8 8 0 0 0-8 8v28.69L66.34 151a8 8 0 0 1-2.34-5.63V95a32 32 0 1 0-16 0v50.38a23.85 23.85 0 0 0 7 17L92.69 200H64a8 8 0 0 0 0 16h48a8 8 0 0 0 8-8v-48a8 8 0 0 0-8-8M40 64a16 16 0 1 1 16 16a16 16 0 0 1-16-16m168 97v-50.37a23.85 23.85 0 0 0-7-17L163.31 56H192a8 8 0 0 0 0-16h-48a8 8 0 0 0-8 8v48a8 8 0 0 0 16 0V67.31L189.66 105a8 8 0 0 1 2.34 5.66V161a32 32 0 1 0 16 0m-8 47a16 16 0 1 1 16-16a16 16 0 0 1-16 16z',
+  ],
+});

@@ -1,6 +1,6 @@
 # Neural Icons
 
-Original, framework-agnostic iconography for Neural UI 2.0. Core and the Angular, React, and Vue adapters are published on npm and share one coordinated release version. `0.0.1-next.2` remains available under `next`.
+Framework-agnostic iconography for Neural UI 2.0. Core and the Angular, React, and Vue adapters are published on npm and share one coordinated release version. `0.0.1-next.2` remains available under `next`.
 
 Browse the [icon catalog](https://icons.neuralui.org/) and [installation and usage guide](https://icons.neuralui.org/guide/). Both are available in Spanish from the language switcher. The showcase has a dedicated source repository and uses the published npm packages.
 
@@ -15,7 +15,7 @@ Browse the [icon catalog](https://icons.neuralui.org/) and [installation and usa
 
 The catalog offers outline and filled variants covering navigation, form controls, feedback, overlays, data tables, accounts, communication, files, commerce, media, and charts. Every family has an outline and filled variant. `paperclip` is canonical for attachment; `attach`, `attachment` and `file attachment` are search tags. `filter` is canonical for filtering; `funnel` is a search tag. Neither removed name is a public icon family. The NI-02 base catalog review is recorded in the [internal QA report](docs/qa/NI-02-CORE-DISTRIBUTION-AND-CATALOG-QA.md); the [NI-06 expansion report](docs/qa/NI-06-CATALOG-EXPANSION.md) covers the additional families. The visual language and source workflow are documented in [Iconography](docs/iconography.md); the complete generated list is in [Icon inventory](docs/icon-inventory.md).
 
-The geometry is original. No third-party SVG path data is included. Familiar semantic metaphors may be studied, but every path is rebuilt from the Neural grid and rules.
+The catalog combines original Neural geometry with 248 credited Phosphor families. See [artwork credits](packages/core/THIRD-PARTY-NOTICES.md) for the upstream names and license.
 
 ## Development
 
@@ -36,7 +36,7 @@ npx nx build angular
 npx nx run angular:verify-package
 ```
 
-`npm run generate:icons` converts the canonical geometry manifest into individual TypeScript modules, standalone SVG files, name/family types, and the inventory document. `npm run generate:variants` completes the filled companions before refreshing those artifacts. CI should use `npm run check:generated` to reject stale generated artifacts. The current catalog has 536 entries: 268 each of `outline` and `filled`.
+`npm run generate:icons` converts the canonical geometry manifest into individual TypeScript modules, standalone SVG files, name/family types, and the inventory document. `npm run generate:variants` completes the filled companions before refreshing those artifacts. CI should use `npm run check:generated` to reject stale generated artifacts. The current catalog has 1072 entries: 536 each of `outline` and `filled`.
 
 Every core build also depends on validation. Renamed/removed icons must not leave orphaned generated files; the generator reports these for manual review. Dependency installation uses normal peer resolution; see the [audit](docs/architecture-audit.md) for the verified tooling contract.
 
@@ -52,7 +52,7 @@ Prefer per-icon imports in product code:
 import { iconSearch } from '@neural-icons/core/icons/search';
 ```
 
-The Core root contains contracts/types and small helpers only; it exports no icon definitions. Import `@neural-icons/core/catalog` explicitly when all 536 definitions are required. For one family with both variants, import its two per-icon subpaths.
+The Core root contains contracts/types and small helpers only; it exports no icon definitions. Import `@neural-icons/core/catalog` explicitly when all 1072 definitions are required. For one family with both variants, import its two per-icon subpaths.
 
 Angular 22 templates use the standalone component:
 

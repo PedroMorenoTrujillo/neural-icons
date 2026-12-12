@@ -14,6 +14,9 @@ const allowedFields = new Set([
   'stroke',
   'separatePaths',
   'paths',
+  'transform',
+  'elements',
+  'fillRule',
 ]);
 const allowedCategories = new Set([
   'action',
@@ -27,17 +30,79 @@ const allowedCategories = new Set([
 ]);
 const pathCharacters = /^[0-9a-zA-Z.,+\-\s]+$/;
 
-if (specs.length < 30 || specs.length > 536) {
+if (specs.length < 30 || specs.length > 1072) {
   errors.push(
-    `Expected a focused catalog of 30–536 icons, found ${specs.length}.`,
+    `Expected a focused catalog of 30–1072 icons, found ${specs.length}.`,
+  );
+}
+
+const geometry = {
+  path: ['d'],
+  circle: ['cx', 'cy', 'r'],
+  rect: ['x', 'y', 'width', 'height'],
+};
+
+function validElement(element) {
+  if (!element || !Object.hasOwn(geometry, element.tag)) return false;
+  const coordinates = geometry[element.tag];
+  const allowed = [
+    'tag',
+    'fill',
+    'stroke',
+    'strokeWidth',
+    'linecap',
+    'fillRule',
+    ...coordinates,
+  ];
+  if (element.tag === 'rect') allowed.push('rx');
+  return (
+    Object.keys(element).every((k) => allowed.includes(k)) &&
+    coordinates.every((k) =>
+      k === 'd'
+        ? typeof element.d === 'string' && pathCharacters.test(element.d)
+        : Number.isFinite(element[k]),
+    ) &&
+    ['none', 'currentColor'].includes(element.fill) &&
+    ['none', 'currentColor'].includes(element.stroke) &&
+    (element.strokeWidth === undefined ||
+      (Number.isFinite(element.strokeWidth) && element.strokeWidth > 0)) &&
+    (element.rx === undefined ||
+      (Number.isFinite(element.rx) && element.rx >= 0)) &&
+    (element.linecap === undefined || element.linecap === 'round') &&
+    (element.fillRule === undefined ||
+      ['nonzero', 'evenodd'].includes(element.fillRule))
   );
 }
 
 for (const icon of specs) {
+  if (
+    icon.elements !== undefined &&
+    !(
+      Array.isArray(icon.elements) &&
+      icon.elements.length > 0 &&
+      icon.elements.every(validElement)
+    )
+  ) {
+    errors.push(`${icon.name}: invalid SVG geometry elements.`);
+  }
   for (const field of Object.keys(icon)) {
     if (!allowedFields.has(field)) {
       errors.push(`${icon.name}: unsupported field ${field}.`);
     }
+  }
+  if (
+    icon.transform !== undefined &&
+    !/^translate\(-?\d+(?:\.\d+)? -?\d+(?:\.\d+)?\) scale\(\d+(?:\.\d+)?\)$/.test(
+      icon.transform,
+    )
+  ) {
+    errors.push(`${icon.name}: invalid canvas transform.`);
+  }
+  if (
+    icon.fillRule !== undefined &&
+    !['evenodd', 'nonzero'].includes(icon.fillRule)
+  ) {
+    errors.push(`${icon.name}: invalid fill rule.`);
   }
   if (
     typeof icon.name !== 'string' ||
@@ -117,7 +182,7 @@ for (const icon of specs) {
       /<(?:script|style|image|foreignObject|use|animate|set|filter|mask|clipPath)\b|\b(?:href|id|on\w+|url\()\s*=/i.test(
         svg,
       ) ||
-      /<(?!(?:svg|path|\/svg)\b)[^>]*>/i.test(svg)
+      /<(?!(?:svg|path|rect|circle|\/svg)\b)[^>]*>/i.test(svg)
     ) {
       errors.push(`${icon.name}: SVG contains forbidden markup or reference.`);
     }
@@ -129,6 +194,7 @@ for (const icon of specs) {
       errors.push(`${icon.name}: SVG must use currentColor/none paint.`);
     }
     if (
+      !icon.elements &&
       svg.match(/<path\b/g)?.length !== icon.paths.length &&
       !(
         icon.variant === 'filled' &&
@@ -173,4 +239,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Validated ${specs.length} original Neural icon specifications.`);
+console.log(`Validated ${specs.length} Neural icon specifications.`);

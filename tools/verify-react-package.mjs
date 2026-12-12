@@ -224,7 +224,7 @@ try {
     else
       assert.equal(
         retained.length,
-        536,
+        1072,
         'Full catalog must be explicit and complete',
       );
     results.push({

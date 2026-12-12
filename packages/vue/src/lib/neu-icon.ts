@@ -63,7 +63,7 @@ export const NeuIcon = defineComponent({
       const hasAccessibleName = !!(label || labelledBy || titleText);
       const filled = icon.variant === 'filled';
       const canFill =
-        filled &&
+        (filled || icon.stroke === 'none') &&
         icon.stroke !== 'currentColor' &&
         icon.paths.every((path) => path.trim().endsWith('z'));
       const paths =
@@ -82,13 +82,13 @@ export const NeuIcon = defineComponent({
           height: attrs['height'] ?? props.size,
           viewBox: icon.viewBox,
           fill: canFill ? 'currentColor' : 'none',
-          stroke: filled ? (icon.stroke ?? 'currentColor') : 'currentColor',
+          stroke: icon.stroke ?? 'currentColor',
           'stroke-width': filled
             ? NEURAL_ICON_STROKE_WIDTH * 1.28
             : NEURAL_ICON_STROKE_WIDTH,
           'stroke-linecap': 'round',
           'stroke-linejoin': 'round',
-          'fill-rule': 'evenodd',
+          'fill-rule': icon.fillRule ?? 'evenodd',
           'clip-rule': 'evenodd',
           focusable: 'false',
           role: hasAccessibleName ? 'img' : undefined,
@@ -98,7 +98,18 @@ export const NeuIcon = defineComponent({
         },
         [
           ...(titleText ? [h('title', titleText)] : []),
-          ...paths.map((path) => h('path', { d: path })),
+          ...(icon.elements?.map(
+            ({ tag, strokeWidth, linecap, fillRule, ...attrs }) =>
+              h(tag, {
+                ...attrs,
+                'stroke-width': strokeWidth,
+                'stroke-linecap': linecap ?? 'butt',
+                'fill-rule': fillRule ?? 'nonzero',
+              }),
+          ) ??
+            paths.map((path) =>
+              h('path', { d: path, transform: icon.transform }),
+            )),
         ],
       );
     };

@@ -13,6 +13,31 @@ export type NeuralIconCategory =
 export type NeuralIconVariant = 'outline' | 'filled';
 export type NeuralIconStroke = 'none' | 'currentColor';
 
+type ShapeGeometry =
+  | { readonly tag: 'path'; readonly d: string }
+  | {
+      readonly tag: 'circle';
+      readonly cx: number;
+      readonly cy: number;
+      readonly r: number;
+    }
+  | {
+      readonly tag: 'rect';
+      readonly x: number;
+      readonly y: number;
+      readonly width: number;
+      readonly height: number;
+      readonly rx?: number;
+    };
+
+export type NeuralIconElement = ShapeGeometry & {
+  readonly fill: NeuralIconStroke;
+  readonly stroke: NeuralIconStroke;
+  readonly strokeWidth?: number;
+  readonly linecap?: 'round';
+  readonly fillRule?: 'nonzero' | 'evenodd';
+};
+
 export interface NeuralIconDefinition {
   readonly name: string;
   readonly family: string;
@@ -20,6 +45,11 @@ export interface NeuralIconDefinition {
   readonly tags: readonly string[];
   readonly variant: NeuralIconVariant;
   readonly stroke?: NeuralIconStroke;
+  /** Exact primitives when conversion to outline paths alters rasterization. */
+  readonly elements?: readonly NeuralIconElement[];
+  /** Places native path coordinates on the shared 24-unit canvas. */
+  readonly transform?: string;
+  readonly fillRule?: 'nonzero' | 'evenodd';
   readonly separatePaths?: boolean;
   readonly viewBox: typeof NEURAL_ICON_VIEW_BOX;
   readonly paths: readonly string[];
@@ -51,6 +81,13 @@ export function defineIcon<const T extends NeuralIconInput>(
 > {
   return Object.freeze({
     ...definition,
+    ...(definition.elements
+      ? {
+          elements: Object.freeze(
+            definition.elements.map((element) => Object.freeze({ ...element })),
+          ),
+        }
+      : {}),
     family: (definition.variant === 'filled' &&
     definition.name.endsWith('-filled')
       ? definition.name.slice(0, -'-filled'.length)

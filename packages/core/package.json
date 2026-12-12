@@ -1,6 +1,6 @@
 {
   "name": "@neural-icons/core",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "type": "module",
   "description": "Framework-agnostic icon definitions for the Neural design system.",
   "repository": {
@@ -38,6 +38,7 @@
     "src",
     "svg",
     "README.md",
+    "THIRD-PARTY-NOTICES.md",
     "LICENSE",
     "!**/*.tsbuildinfo"
   ],

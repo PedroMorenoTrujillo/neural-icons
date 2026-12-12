@@ -534,7 +534,544 @@ import { iconChartTimeline } from './chart-timeline.js';
 import { iconChartTimelineFilled } from './chart-timeline-filled.js';
 import { iconChartCandlestick } from './chart-candlestick.js';
 import { iconChartCandlestickFilled } from './chart-candlestick-filled.js';
+import { iconPackage } from './package.js';
+import { iconPackageFilled } from './package-filled.js';
+import { iconBottomSheet } from './bottom-sheet.js';
+import { iconBottomSheetFilled } from './bottom-sheet-filled.js';
+import { iconBrowserWindow } from './browser-window.js';
+import { iconBrowserWindowFilled } from './browser-window-filled.js';
+import { iconFlask } from './flask.js';
+import { iconFlaskFilled } from './flask-filled.js';
+import { iconGallery } from './gallery.js';
+import { iconGalleryFilled } from './gallery-filled.js';
+import { iconHierarchy } from './hierarchy.js';
+import { iconHierarchyFilled } from './hierarchy-filled.js';
+import { iconHistory } from './history.js';
+import { iconHistoryFilled } from './history-filled.js';
+import { iconInputOtp } from './input-otp.js';
+import { iconInputOtpFilled } from './input-otp-filled.js';
+import { iconModalWindow } from './modal-window.js';
+import { iconModalWindowFilled } from './modal-window-filled.js';
+import { iconNumberInput } from './number-input.js';
+import { iconNumberInputFilled } from './number-input-filled.js';
+import { iconPalette } from './palette.js';
+import { iconPaletteFilled } from './palette-filled.js';
+import { iconProgressBar } from './progress-bar.js';
+import { iconProgressBarFilled } from './progress-bar-filled.js';
+import { iconSegmentedControl } from './segmented-control.js';
+import { iconSegmentedControlFilled } from './segmented-control-filled.js';
+import { iconSelectField } from './select-field.js';
+import { iconSelectFieldFilled } from './select-field-filled.js';
+import { iconTabs } from './tabs.js';
+import { iconTabsFilled } from './tabs-filled.js';
+import { iconTextInput } from './text-input.js';
+import { iconTextInputFilled } from './text-input-filled.js';
+import { iconToggleSwitch } from './toggle-switch.js';
+import { iconToggleSwitchFilled } from './toggle-switch-filled.js';
+import { iconVibration } from './vibration.js';
+import { iconVibrationFilled } from './vibration-filled.js';
+import { iconCircle } from './circle.js';
+import { iconCircleFilled } from './circle-filled.js';
+import { iconChartBellCurve } from './chart-bell-curve.js';
+import { iconChartBellCurveFilled } from './chart-bell-curve-filled.js';
+import { iconChartBullet } from './chart-bullet.js';
+import { iconChartBulletFilled } from './chart-bullet-filled.js';
+import { iconChartDumbbell } from './chart-dumbbell.js';
+import { iconChartDumbbellFilled } from './chart-dumbbell-filled.js';
+import { iconChartErrorBars } from './chart-error-bars.js';
+import { iconChartErrorBarsFilled } from './chart-error-bars-filled.js';
+import { iconChartGantt } from './chart-gantt.js';
+import { iconChartGanttFilled } from './chart-gantt-filled.js';
+import { iconChartLollipop } from './chart-lollipop.js';
+import { iconChartLollipopFilled } from './chart-lollipop-filled.js';
+import { iconChartMixed } from './chart-mixed.js';
+import { iconChartMixedFilled } from './chart-mixed-filled.js';
+import { iconChartPyramid } from './chart-pyramid.js';
+import { iconChartPyramidFilled } from './chart-pyramid-filled.js';
+import { iconChartRange } from './chart-range.js';
+import { iconChartRangeFilled } from './chart-range-filled.js';
+import { iconChartSunburst } from './chart-sunburst.js';
+import { iconChartSunburstFilled } from './chart-sunburst-filled.js';
+import { iconChartViolin } from './chart-violin.js';
+import { iconChartViolinFilled } from './chart-violin-filled.js';
+import { iconAtom } from './atom.js';
+import { iconAtomFilled } from './atom-filled.js';
+import { iconBackpack } from './backpack.js';
+import { iconBackpackFilled } from './backpack-filled.js';
+import { iconBooks } from './books.js';
+import { iconBooksFilled } from './books-filled.js';
+import { iconCertificate } from './certificate.js';
+import { iconCertificateFilled } from './certificate-filled.js';
+import { iconChalkboard } from './chalkboard.js';
+import { iconChalkboardFilled } from './chalkboard-filled.js';
+import { iconExam } from './exam.js';
+import { iconExamFilled } from './exam-filled.js';
+import { iconGraduationCap } from './graduation-cap.js';
+import { iconGraduationCapFilled } from './graduation-cap-filled.js';
+import { iconMicroscope } from './microscope.js';
+import { iconMicroscopeFilled } from './microscope-filled.js';
+import { iconNotebook } from './notebook.js';
+import { iconNotebookFilled } from './notebook-filled.js';
+import { iconPlanet } from './planet.js';
+import { iconPlanetFilled } from './planet-filled.js';
+import { iconRocket } from './rocket.js';
+import { iconRocketFilled } from './rocket-filled.js';
+import { iconShootingStar } from './shooting-star.js';
+import { iconShootingStarFilled } from './shooting-star-filled.js';
+import { iconStudent } from './student.js';
+import { iconStudentFilled } from './student-filled.js';
+import { iconSunHorizon } from './sun-horizon.js';
+import { iconSunHorizonFilled } from './sun-horizon-filled.js';
+import { iconTestTube } from './test-tube.js';
+import { iconTestTubeFilled } from './test-tube-filled.js';
+import { iconBowlFood } from './bowl-food.js';
+import { iconBowlFoodFilled } from './bowl-food-filled.js';
+import { iconBread } from './bread.js';
+import { iconBreadFilled } from './bread-filled.js';
+import { iconCake } from './cake.js';
+import { iconCakeFilled } from './cake-filled.js';
+import { iconCarrot } from './carrot.js';
+import { iconCarrotFilled } from './carrot-filled.js';
+import { iconCoffee } from './coffee.js';
+import { iconCoffeeFilled } from './coffee-filled.js';
+import { iconCoffeeBean } from './coffee-bean.js';
+import { iconCoffeeBeanFilled } from './coffee-bean-filled.js';
+import { iconCookie } from './cookie.js';
+import { iconCookieFilled } from './cookie-filled.js';
+import { iconCookingPot } from './cooking-pot.js';
+import { iconCookingPotFilled } from './cooking-pot-filled.js';
+import { iconCutlery } from './cutlery.js';
+import { iconCutleryFilled } from './cutlery-filled.js';
+import { iconEgg } from './egg.js';
+import { iconEggFilled } from './egg-filled.js';
+import { iconFish } from './fish.js';
+import { iconFishFilled } from './fish-filled.js';
+import { iconHamburger } from './hamburger.js';
+import { iconHamburgerFilled } from './hamburger-filled.js';
+import { iconIceCream } from './ice-cream.js';
+import { iconIceCreamFilled } from './ice-cream-filled.js';
+import { iconOrange } from './orange.js';
+import { iconOrangeFilled } from './orange-filled.js';
+import { iconPizza } from './pizza.js';
+import { iconPizzaFilled } from './pizza-filled.js';
+import { iconWine } from './wine.js';
+import { iconWineFilled } from './wine-filled.js';
+import { iconBank } from './bank.js';
+import { iconBankFilled } from './bank-filled.js';
+import { iconBarcode } from './barcode.js';
+import { iconBarcodeFilled } from './barcode-filled.js';
+import { iconBasket } from './basket.js';
+import { iconBasketFilled } from './basket-filled.js';
+import { iconBitcoin } from './bitcoin.js';
+import { iconBitcoinFilled } from './bitcoin-filled.js';
+import { iconCalculator } from './calculator.js';
+import { iconCalculatorFilled } from './calculator-filled.js';
+import { iconCoins } from './coins.js';
+import { iconCoinsFilled } from './coins-filled.js';
+import { iconContactlessPayment } from './contactless-payment.js';
+import { iconContactlessPaymentFilled } from './contactless-payment-filled.js';
+import { iconGavel } from './gavel.js';
+import { iconGavelFilled } from './gavel-filled.js';
+import { iconGift } from './gift.js';
+import { iconGiftFilled } from './gift-filled.js';
+import { iconMoney } from './money.js';
+import { iconMoneyFilled } from './money-filled.js';
+import { iconPercent } from './percent.js';
+import { iconPercentFilled } from './percent-filled.js';
+import { iconPiggyBank } from './piggy-bank.js';
+import { iconPiggyBankFilled } from './piggy-bank-filled.js';
+import { iconScales } from './scales.js';
+import { iconScalesFilled } from './scales-filled.js';
+import { iconStorefront } from './storefront.js';
+import { iconStorefrontFilled } from './storefront-filled.js';
+import { iconAddressBook } from './address-book.js';
+import { iconAddressBookFilled } from './address-book-filled.js';
+import { iconBroadcast } from './broadcast.js';
+import { iconBroadcastFilled } from './broadcast-filled.js';
+import { iconChatOff } from './chat-off.js';
+import { iconChatOffFilled } from './chat-off-filled.js';
+import { iconConfetti } from './confetti.js';
+import { iconConfettiFilled } from './confetti-filled.js';
+import { iconHandshake } from './handshake.js';
+import { iconHandshakeFilled } from './handshake-filled.js';
+import { iconIdentificationCard } from './identification-card.js';
+import { iconIdentificationCardFilled } from './identification-card-filled.js';
+import { iconMailbox } from './mailbox.js';
+import { iconMailboxFilled } from './mailbox-filled.js';
+import { iconNewspaper } from './newspaper.js';
+import { iconNewspaperFilled } from './newspaper-filled.js';
+import { iconPushPin } from './push-pin.js';
+import { iconPushPinFilled } from './push-pin-filled.js';
+import { iconSignature } from './signature.js';
+import { iconSignatureFilled } from './signature-filled.js';
+import { iconTranslate } from './translate.js';
+import { iconTranslateFilled } from './translate-filled.js';
+import { iconUserSwitch } from './user-switch.js';
+import { iconUserSwitchFilled } from './user-switch-filled.js';
+import { iconBinary } from './binary.js';
+import { iconBinaryFilled } from './binary-filled.js';
+import { iconBluetooth } from './bluetooth.js';
+import { iconBluetoothFilled } from './bluetooth-filled.js';
+import { iconCube } from './cube.js';
+import { iconCubeFilled } from './cube-filled.js';
+import { iconFunction } from './function.js';
+import { iconFunctionFilled } from './function-filled.js';
+import { iconGitDiff } from './git-diff.js';
+import { iconGitDiffFilled } from './git-diff-filled.js';
+import { iconGitFork } from './git-fork.js';
+import { iconGitForkFilled } from './git-fork-filled.js';
+import { iconInfinity } from './infinity.js';
+import { iconInfinityFilled } from './infinity-filled.js';
+import { iconMathOperations } from './math-operations.js';
+import { iconMathOperationsFilled } from './math-operations-filled.js';
+import { iconPlug } from './plug.js';
+import { iconPlugFilled } from './plug-filled.js';
+import { iconPuzzlePiece } from './puzzle-piece.js';
+import { iconPuzzlePieceFilled } from './puzzle-piece-filled.js';
+import { iconRobot } from './robot.js';
+import { iconRobotFilled } from './robot-filled.js';
+import { iconSigma } from './sigma.js';
+import { iconSigmaFilled } from './sigma-filled.js';
+import { iconUsb } from './usb.js';
+import { iconUsbFilled } from './usb-filled.js';
+import { iconGameController } from './game-controller.js';
+import { iconGameControllerFilled } from './game-controller-filled.js';
+import { iconGuitar } from './guitar.js';
+import { iconGuitarFilled } from './guitar-filled.js';
+import { iconJoystick } from './joystick.js';
+import { iconJoystickFilled } from './joystick-filled.js';
+import { iconLaptop } from './laptop.js';
+import { iconLaptopFilled } from './laptop-filled.js';
+import { iconMemoryModule } from './memory-module.js';
+import { iconMemoryModuleFilled } from './memory-module-filled.js';
+import { iconMicrophoneStage } from './microphone-stage.js';
+import { iconMicrophoneStageFilled } from './microphone-stage-filled.js';
+import { iconMouseLeftClick } from './mouse-left-click.js';
+import { iconMouseLeftClickFilled } from './mouse-left-click-filled.js';
+import { iconMouseRightClick } from './mouse-right-click.js';
+import { iconMouseRightClickFilled } from './mouse-right-click-filled.js';
+import { iconPianoKeys } from './piano-keys.js';
+import { iconPianoKeysFilled } from './piano-keys-filled.js';
+import { iconRadio } from './radio.js';
+import { iconRadioFilled } from './radio-filled.js';
+import { iconScreenRotation } from './screen-rotation.js';
+import { iconScreenRotationFilled } from './screen-rotation-filled.js';
+import { iconSimCard } from './sim-card.js';
+import { iconSimCardFilled } from './sim-card-filled.js';
+import { iconTelevision } from './television.js';
+import { iconTelevisionFilled } from './television-filled.js';
+import { iconVinylRecord } from './vinyl-record.js';
+import { iconVinylRecordFilled } from './vinyl-record-filled.js';
+import { iconArmchair } from './armchair.js';
+import { iconArmchairFilled } from './armchair-filled.js';
+import { iconBathtub } from './bathtub.js';
+import { iconBathtubFilled } from './bathtub-filled.js';
+import { iconBed } from './bed.js';
+import { iconBedFilled } from './bed-filled.js';
+import { iconBroom } from './broom.js';
+import { iconBroomFilled } from './broom-filled.js';
+import { iconBuilding } from './building.js';
+import { iconBuildingFilled } from './building-filled.js';
+import { iconBuildingApartment } from './building-apartment.js';
+import { iconBuildingApartmentFilled } from './building-apartment-filled.js';
+import { iconChurch } from './church.js';
+import { iconChurchFilled } from './church-filled.js';
+import { iconDesk } from './desk.js';
+import { iconDeskFilled } from './desk-filled.js';
+import { iconDoor } from './door.js';
+import { iconDoorFilled } from './door-filled.js';
+import { iconFactory } from './factory.js';
+import { iconFactoryFilled } from './factory-filled.js';
+import { iconFan } from './fan.js';
+import { iconFanFilled } from './fan-filled.js';
+import { iconHammer } from './hammer.js';
+import { iconHammerFilled } from './hammer-filled.js';
+import { iconHospital } from './hospital.js';
+import { iconHospitalFilled } from './hospital-filled.js';
+import { iconLamp } from './lamp.js';
+import { iconLampFilled } from './lamp-filled.js';
+import { iconLightbulb } from './lightbulb.js';
+import { iconLightbulbFilled } from './lightbulb-filled.js';
+import { iconOfficeChair } from './office-chair.js';
+import { iconOfficeChairFilled } from './office-chair-filled.js';
+import { iconOven } from './oven.js';
+import { iconOvenFilled } from './oven-filled.js';
+import { iconScrewdriver } from './screwdriver.js';
+import { iconScrewdriverFilled } from './screwdriver-filled.js';
+import { iconShower } from './shower.js';
+import { iconShowerFilled } from './shower-filled.js';
+import { iconToolbox } from './toolbox.js';
+import { iconToolboxFilled } from './toolbox-filled.js';
+import { iconWarehouse } from './warehouse.js';
+import { iconWarehouseFilled } from './warehouse-filled.js';
+import { iconWrench } from './wrench.js';
+import { iconWrenchFilled } from './wrench-filled.js';
+import { iconAccessibility } from './accessibility.js';
+import { iconAccessibilityFilled } from './accessibility-filled.js';
+import { iconBoundingBox } from './bounding-box.js';
+import { iconBoundingBoxFilled } from './bounding-box-filled.js';
+import { iconHandGrabbing } from './hand-grabbing.js';
+import { iconHandGrabbingFilled } from './hand-grabbing-filled.js';
+import { iconHandTap } from './hand-tap.js';
+import { iconHandTapFilled } from './hand-tap-filled.js';
+import { iconHearing } from './hearing.js';
+import { iconHearingFilled } from './hearing-filled.js';
+import { iconHearingOff } from './hearing-off.js';
+import { iconHearingOffFilled } from './hearing-off-filled.js';
+import { iconMouse } from './mouse.js';
+import { iconMouseFilled } from './mouse-filled.js';
+import { iconMouseScroll } from './mouse-scroll.js';
+import { iconMouseScrollFilled } from './mouse-scroll-filled.js';
+import { iconShapeIntersect } from './shape-intersect.js';
+import { iconShapeIntersectFilled } from './shape-intersect-filled.js';
+import { iconShapeSubtract } from './shape-subtract.js';
+import { iconShapeSubtractFilled } from './shape-subtract-filled.js';
+import { iconShapeUnion } from './shape-union.js';
+import { iconShapeUnionFilled } from './shape-union-filled.js';
+import { iconWheelchair } from './wheelchair.js';
+import { iconWheelchairFilled } from './wheelchair-filled.js';
+import { iconBinoculars } from './binoculars.js';
+import { iconBinocularsFilled } from './binoculars-filled.js';
+import { iconCactus } from './cactus.js';
+import { iconCactusFilled } from './cactus-filled.js';
+import { iconCampfire } from './campfire.js';
+import { iconCampfireFilled } from './campfire-filled.js';
+import { iconFlower } from './flower.js';
+import { iconFlowerFilled } from './flower-filled.js';
+import { iconFootprints } from './footprints.js';
+import { iconFootprintsFilled } from './footprints-filled.js';
+import { iconIsland } from './island.js';
+import { iconIslandFilled } from './island-filled.js';
+import { iconLeaf } from './leaf.js';
+import { iconLeafFilled } from './leaf-filled.js';
+import { iconLighthouse } from './lighthouse.js';
+import { iconLighthouseFilled } from './lighthouse-filled.js';
+import { iconMountains } from './mountains.js';
+import { iconMountainsFilled } from './mountains-filled.js';
+import { iconPark } from './park.js';
+import { iconParkFilled } from './park-filled.js';
+import { iconPinPlus } from './pin-plus.js';
+import { iconPinPlusFilled } from './pin-plus-filled.js';
+import { iconSignpost } from './signpost.js';
+import { iconSignpostFilled } from './signpost-filled.js';
+import { iconTent } from './tent.js';
+import { iconTentFilled } from './tent-filled.js';
+import { iconTree } from './tree.js';
+import { iconTreeFilled } from './tree-filled.js';
+import { iconBaby } from './baby.js';
+import { iconBabyFilled } from './baby-filled.js';
+import { iconBabyCarriage } from './baby-carriage.js';
+import { iconBabyCarriageFilled } from './baby-carriage-filled.js';
+import { iconBird } from './bird.js';
+import { iconBirdFilled } from './bird-filled.js';
+import { iconBoot } from './boot.js';
+import { iconBootFilled } from './boot-filled.js';
+import { iconButterfly } from './butterfly.js';
+import { iconButterflyFilled } from './butterfly-filled.js';
+import { iconCat } from './cat.js';
+import { iconCatFilled } from './cat-filled.js';
+import { iconCoatHanger } from './coat-hanger.js';
+import { iconCoatHangerFilled } from './coat-hanger-filled.js';
+import { iconDog } from './dog.js';
+import { iconDogFilled } from './dog-filled.js';
+import { iconHandbag } from './handbag.js';
+import { iconHandbagFilled } from './handbag-filled.js';
+import { iconHorse } from './horse.js';
+import { iconHorseFilled } from './horse-filled.js';
+import { iconNeedle } from './needle.js';
+import { iconNeedleFilled } from './needle-filled.js';
+import { iconPants } from './pants.js';
+import { iconPantsFilled } from './pants-filled.js';
+import { iconPawPrint } from './paw-print.js';
+import { iconPawPrintFilled } from './paw-print-filled.js';
+import { iconRabbit } from './rabbit.js';
+import { iconRabbitFilled } from './rabbit-filled.js';
+import { iconRecycle } from './recycle.js';
+import { iconRecycleFilled } from './recycle-filled.js';
+import { iconSunglasses } from './sunglasses.js';
+import { iconSunglassesFilled } from './sunglasses-filled.js';
+import { iconTShirt } from './t-shirt.js';
+import { iconTShirtFilled } from './t-shirt-filled.js';
+import { iconWatch } from './watch.js';
+import { iconWatchFilled } from './watch-filled.js';
+import { iconBarbell } from './barbell.js';
+import { iconBarbellFilled } from './barbell-filled.js';
+import { iconBaseball } from './baseball.js';
+import { iconBaseballFilled } from './baseball-filled.js';
+import { iconBasketball } from './basketball.js';
+import { iconBasketballFilled } from './basketball-filled.js';
+import { iconBone } from './bone.js';
+import { iconBoneFilled } from './bone-filled.js';
+import { iconBrain } from './brain.js';
+import { iconBrainFilled } from './brain-filled.js';
+import { iconDna } from './dna.js';
+import { iconDnaFilled } from './dna-filled.js';
+import { iconFaceMask } from './face-mask.js';
+import { iconFaceMaskFilled } from './face-mask-filled.js';
+import { iconMedal } from './medal.js';
+import { iconMedalFilled } from './medal-filled.js';
+import { iconPill } from './pill.js';
+import { iconPillFilled } from './pill-filled.js';
+import { iconRunning } from './running.js';
+import { iconRunningFilled } from './running-filled.js';
+import { iconSoccerBall } from './soccer-ball.js';
+import { iconSoccerBallFilled } from './soccer-ball-filled.js';
+import { iconStethoscope } from './stethoscope.js';
+import { iconStethoscopeFilled } from './stethoscope-filled.js';
+import { iconSwimming } from './swimming.js';
+import { iconSwimmingFilled } from './swimming-filled.js';
+import { iconSyringe } from './syringe.js';
+import { iconSyringeFilled } from './syringe-filled.js';
+import { iconTennisBall } from './tennis-ball.js';
+import { iconTennisBallFilled } from './tennis-ball-filled.js';
+import { iconTooth } from './tooth.js';
+import { iconToothFilled } from './tooth-filled.js';
+import { iconTrophy } from './trophy.js';
+import { iconTrophyFilled } from './trophy-filled.js';
+import { iconVirus } from './virus.js';
+import { iconVirusFilled } from './virus-filled.js';
+import { iconVolleyball } from './volleyball.js';
+import { iconVolleyballFilled } from './volleyball-filled.js';
+import { iconAlarm } from './alarm.js';
+import { iconAlarmFilled } from './alarm-filled.js';
+import { iconBarricade } from './barricade.js';
+import { iconBarricadeFilled } from './barricade-filled.js';
+import { iconBellRinging } from './bell-ringing.js';
+import { iconBellRingingFilled } from './bell-ringing-filled.js';
+import { iconFireExtinguisher } from './fire-extinguisher.js';
+import { iconFireExtinguisherFilled } from './fire-extinguisher-filled.js';
+import { iconFirstAidKit } from './first-aid-kit.js';
+import { iconFirstAidKitFilled } from './first-aid-kit-filled.js';
+import { iconHourglass } from './hourglass.js';
+import { iconHourglassFilled } from './hourglass-filled.js';
+import { iconKeyhole } from './keyhole.js';
+import { iconKeyholeFilled } from './keyhole-filled.js';
+import { iconLifebuoy } from './lifebuoy.js';
+import { iconLifebuoyFilled } from './lifebuoy-filled.js';
+import { iconSiren } from './siren.js';
+import { iconSirenFilled } from './siren-filled.js';
+import { iconTimer } from './timer.js';
+import { iconTimerFilled } from './timer-filled.js';
+import { iconTrafficCone } from './traffic-cone.js';
+import { iconTrafficConeFilled } from './traffic-cone-filled.js';
+import { iconTrafficSignal } from './traffic-signal.js';
+import { iconTrafficSignalFilled } from './traffic-signal-filled.js';
+import { iconVault } from './vault.js';
+import { iconVaultFilled } from './vault-filled.js';
+import { iconAlignJustify } from './align-justify.js';
+import { iconAlignJustifyFilled } from './align-justify-filled.js';
+import { iconBezierCurve } from './bezier-curve.js';
+import { iconBezierCurveFilled } from './bezier-curve-filled.js';
+import { iconEyedropper } from './eyedropper.js';
+import { iconEyedropperFilled } from './eyedropper-filled.js';
+import { iconGradient } from './gradient.js';
+import { iconGradientFilled } from './gradient-filled.js';
+import { iconHeading } from './heading.js';
+import { iconHeadingFilled } from './heading-filled.js';
+import { iconHighlighter } from './highlighter.js';
+import { iconHighlighterFilled } from './highlighter-filled.js';
+import { iconIndent } from './indent.js';
+import { iconIndentFilled } from './indent-filled.js';
+import { iconOutdent } from './outdent.js';
+import { iconOutdentFilled } from './outdent-filled.js';
+import { iconPaintBrush } from './paint-brush.js';
+import { iconPaintBrushFilled } from './paint-brush-filled.js';
+import { iconPaintBucket } from './paint-bucket.js';
+import { iconPaintBucketFilled } from './paint-bucket-filled.js';
+import { iconParagraph } from './paragraph.js';
+import { iconParagraphFilled } from './paragraph-filled.js';
+import { iconPenNib } from './pen-nib.js';
+import { iconPenNibFilled } from './pen-nib-filled.js';
+import { iconRuler } from './ruler.js';
+import { iconRulerFilled } from './ruler-filled.js';
+import { iconShapes } from './shapes.js';
+import { iconShapesFilled } from './shapes-filled.js';
+import { iconSubscript } from './subscript.js';
+import { iconSubscriptFilled } from './subscript-filled.js';
+import { iconSuperscript } from './superscript.js';
+import { iconSuperscriptFilled } from './superscript-filled.js';
+import { iconSwatches } from './swatches.js';
+import { iconSwatchesFilled } from './swatches-filled.js';
+import { iconCloudFog } from './cloud-fog.js';
+import { iconCloudFogFilled } from './cloud-fog-filled.js';
+import { iconCloudMoon } from './cloud-moon.js';
+import { iconCloudMoonFilled } from './cloud-moon-filled.js';
+import { iconCloudRain } from './cloud-rain.js';
+import { iconCloudRainFilled } from './cloud-rain-filled.js';
+import { iconCloudSnow } from './cloud-snow.js';
+import { iconCloudSnowFilled } from './cloud-snow-filled.js';
+import { iconCloudSun } from './cloud-sun.js';
+import { iconCloudSunFilled } from './cloud-sun-filled.js';
+import { iconDrop } from './drop.js';
+import { iconDropFilled } from './drop-filled.js';
+import { iconFire } from './fire.js';
+import { iconFireFilled } from './fire-filled.js';
+import { iconPowerOutage } from './power-outage.js';
+import { iconPowerOutageFilled } from './power-outage-filled.js';
+import { iconRainbow } from './rainbow.js';
+import { iconRainbowFilled } from './rainbow-filled.js';
+import { iconSnowflake } from './snowflake.js';
+import { iconSnowflakeFilled } from './snowflake-filled.js';
+import { iconSolarPanel } from './solar-panel.js';
+import { iconSolarPanelFilled } from './solar-panel-filled.js';
+import { iconThermometer } from './thermometer.js';
+import { iconThermometerFilled } from './thermometer-filled.js';
+import { iconThunderstorm } from './thunderstorm.js';
+import { iconThunderstormFilled } from './thunderstorm-filled.js';
+import { iconTornado } from './tornado.js';
+import { iconTornadoFilled } from './tornado-filled.js';
+import { iconUmbrella } from './umbrella.js';
+import { iconUmbrellaFilled } from './umbrella-filled.js';
+import { iconWaves } from './waves.js';
+import { iconWavesFilled } from './waves-filled.js';
+import { iconWind } from './wind.js';
+import { iconWindFilled } from './wind-filled.js';
+import { iconAirplaneLanding } from './airplane-landing.js';
+import { iconAirplaneLandingFilled } from './airplane-landing-filled.js';
+import { iconAirplaneTakeoff } from './airplane-takeoff.js';
+import { iconAirplaneTakeoffFilled } from './airplane-takeoff-filled.js';
+import { iconAmbulance } from './ambulance.js';
+import { iconAmbulanceFilled } from './ambulance-filled.js';
+import { iconAnchor } from './anchor.js';
+import { iconAnchorFilled } from './anchor-filled.js';
+import { iconBicycle } from './bicycle.js';
+import { iconBicycleFilled } from './bicycle-filled.js';
+import { iconBoat } from './boat.js';
+import { iconBoatFilled } from './boat-filled.js';
+import { iconBridge } from './bridge.js';
+import { iconBridgeFilled } from './bridge-filled.js';
+import { iconBus } from './bus.js';
+import { iconBusFilled } from './bus-filled.js';
+import { iconChargingStation } from './charging-station.js';
+import { iconChargingStationFilled } from './charging-station-filled.js';
+import { iconElevator } from './elevator.js';
+import { iconElevatorFilled } from './elevator-filled.js';
+import { iconGasPump } from './gas-pump.js';
+import { iconGasPumpFilled } from './gas-pump-filled.js';
+import { iconMotorcycle } from './motorcycle.js';
+import { iconMotorcycleFilled } from './motorcycle-filled.js';
+import { iconRoadHorizon } from './road-horizon.js';
+import { iconRoadHorizonFilled } from './road-horizon-filled.js';
+import { iconSailboat } from './sailboat.js';
+import { iconSailboatFilled } from './sailboat-filled.js';
+import { iconScooter } from './scooter.js';
+import { iconScooterFilled } from './scooter-filled.js';
+import { iconSteeringWheel } from './steering-wheel.js';
+import { iconSteeringWheelFilled } from './steering-wheel-filled.js';
+import { iconTaxi } from './taxi.js';
+import { iconTaxiFilled } from './taxi-filled.js';
+import { iconTractor } from './tractor.js';
+import { iconTractorFilled } from './tractor-filled.js';
+import { iconTrain } from './train.js';
+import { iconTrainFilled } from './train-filled.js';
+import { iconTram } from './tram.js';
+import { iconTramFilled } from './tram-filled.js';
+import { iconTruckTrailer } from './truck-trailer.js';
+import { iconTruckTrailerFilled } from './truck-trailer-filled.js';
+import { iconVan } from './van.js';
+import { iconVanFilled } from './van-filled.js';
 import type { NeuralIconDefinition } from '../lib/icon-definition.js';
+import type { NeuralIconName, NeuralIconFamily } from '../icon-names.js';
 
 export { iconArrowLeft } from './arrow-left.js';
 export { iconArrowRight } from './arrow-right.js';
@@ -1072,8 +1609,551 @@ export { iconChartTimeline } from './chart-timeline.js';
 export { iconChartTimelineFilled } from './chart-timeline-filled.js';
 export { iconChartCandlestick } from './chart-candlestick.js';
 export { iconChartCandlestickFilled } from './chart-candlestick-filled.js';
+export { iconPackage } from './package.js';
+export { iconPackageFilled } from './package-filled.js';
+export { iconBottomSheet } from './bottom-sheet.js';
+export { iconBottomSheetFilled } from './bottom-sheet-filled.js';
+export { iconBrowserWindow } from './browser-window.js';
+export { iconBrowserWindowFilled } from './browser-window-filled.js';
+export { iconFlask } from './flask.js';
+export { iconFlaskFilled } from './flask-filled.js';
+export { iconGallery } from './gallery.js';
+export { iconGalleryFilled } from './gallery-filled.js';
+export { iconHierarchy } from './hierarchy.js';
+export { iconHierarchyFilled } from './hierarchy-filled.js';
+export { iconHistory } from './history.js';
+export { iconHistoryFilled } from './history-filled.js';
+export { iconInputOtp } from './input-otp.js';
+export { iconInputOtpFilled } from './input-otp-filled.js';
+export { iconModalWindow } from './modal-window.js';
+export { iconModalWindowFilled } from './modal-window-filled.js';
+export { iconNumberInput } from './number-input.js';
+export { iconNumberInputFilled } from './number-input-filled.js';
+export { iconPalette } from './palette.js';
+export { iconPaletteFilled } from './palette-filled.js';
+export { iconProgressBar } from './progress-bar.js';
+export { iconProgressBarFilled } from './progress-bar-filled.js';
+export { iconSegmentedControl } from './segmented-control.js';
+export { iconSegmentedControlFilled } from './segmented-control-filled.js';
+export { iconSelectField } from './select-field.js';
+export { iconSelectFieldFilled } from './select-field-filled.js';
+export { iconTabs } from './tabs.js';
+export { iconTabsFilled } from './tabs-filled.js';
+export { iconTextInput } from './text-input.js';
+export { iconTextInputFilled } from './text-input-filled.js';
+export { iconToggleSwitch } from './toggle-switch.js';
+export { iconToggleSwitchFilled } from './toggle-switch-filled.js';
+export { iconVibration } from './vibration.js';
+export { iconVibrationFilled } from './vibration-filled.js';
+export { iconCircle } from './circle.js';
+export { iconCircleFilled } from './circle-filled.js';
+export { iconChartBellCurve } from './chart-bell-curve.js';
+export { iconChartBellCurveFilled } from './chart-bell-curve-filled.js';
+export { iconChartBullet } from './chart-bullet.js';
+export { iconChartBulletFilled } from './chart-bullet-filled.js';
+export { iconChartDumbbell } from './chart-dumbbell.js';
+export { iconChartDumbbellFilled } from './chart-dumbbell-filled.js';
+export { iconChartErrorBars } from './chart-error-bars.js';
+export { iconChartErrorBarsFilled } from './chart-error-bars-filled.js';
+export { iconChartGantt } from './chart-gantt.js';
+export { iconChartGanttFilled } from './chart-gantt-filled.js';
+export { iconChartLollipop } from './chart-lollipop.js';
+export { iconChartLollipopFilled } from './chart-lollipop-filled.js';
+export { iconChartMixed } from './chart-mixed.js';
+export { iconChartMixedFilled } from './chart-mixed-filled.js';
+export { iconChartPyramid } from './chart-pyramid.js';
+export { iconChartPyramidFilled } from './chart-pyramid-filled.js';
+export { iconChartRange } from './chart-range.js';
+export { iconChartRangeFilled } from './chart-range-filled.js';
+export { iconChartSunburst } from './chart-sunburst.js';
+export { iconChartSunburstFilled } from './chart-sunburst-filled.js';
+export { iconChartViolin } from './chart-violin.js';
+export { iconChartViolinFilled } from './chart-violin-filled.js';
+export { iconAtom } from './atom.js';
+export { iconAtomFilled } from './atom-filled.js';
+export { iconBackpack } from './backpack.js';
+export { iconBackpackFilled } from './backpack-filled.js';
+export { iconBooks } from './books.js';
+export { iconBooksFilled } from './books-filled.js';
+export { iconCertificate } from './certificate.js';
+export { iconCertificateFilled } from './certificate-filled.js';
+export { iconChalkboard } from './chalkboard.js';
+export { iconChalkboardFilled } from './chalkboard-filled.js';
+export { iconExam } from './exam.js';
+export { iconExamFilled } from './exam-filled.js';
+export { iconGraduationCap } from './graduation-cap.js';
+export { iconGraduationCapFilled } from './graduation-cap-filled.js';
+export { iconMicroscope } from './microscope.js';
+export { iconMicroscopeFilled } from './microscope-filled.js';
+export { iconNotebook } from './notebook.js';
+export { iconNotebookFilled } from './notebook-filled.js';
+export { iconPlanet } from './planet.js';
+export { iconPlanetFilled } from './planet-filled.js';
+export { iconRocket } from './rocket.js';
+export { iconRocketFilled } from './rocket-filled.js';
+export { iconShootingStar } from './shooting-star.js';
+export { iconShootingStarFilled } from './shooting-star-filled.js';
+export { iconStudent } from './student.js';
+export { iconStudentFilled } from './student-filled.js';
+export { iconSunHorizon } from './sun-horizon.js';
+export { iconSunHorizonFilled } from './sun-horizon-filled.js';
+export { iconTestTube } from './test-tube.js';
+export { iconTestTubeFilled } from './test-tube-filled.js';
+export { iconBowlFood } from './bowl-food.js';
+export { iconBowlFoodFilled } from './bowl-food-filled.js';
+export { iconBread } from './bread.js';
+export { iconBreadFilled } from './bread-filled.js';
+export { iconCake } from './cake.js';
+export { iconCakeFilled } from './cake-filled.js';
+export { iconCarrot } from './carrot.js';
+export { iconCarrotFilled } from './carrot-filled.js';
+export { iconCoffee } from './coffee.js';
+export { iconCoffeeFilled } from './coffee-filled.js';
+export { iconCoffeeBean } from './coffee-bean.js';
+export { iconCoffeeBeanFilled } from './coffee-bean-filled.js';
+export { iconCookie } from './cookie.js';
+export { iconCookieFilled } from './cookie-filled.js';
+export { iconCookingPot } from './cooking-pot.js';
+export { iconCookingPotFilled } from './cooking-pot-filled.js';
+export { iconCutlery } from './cutlery.js';
+export { iconCutleryFilled } from './cutlery-filled.js';
+export { iconEgg } from './egg.js';
+export { iconEggFilled } from './egg-filled.js';
+export { iconFish } from './fish.js';
+export { iconFishFilled } from './fish-filled.js';
+export { iconHamburger } from './hamburger.js';
+export { iconHamburgerFilled } from './hamburger-filled.js';
+export { iconIceCream } from './ice-cream.js';
+export { iconIceCreamFilled } from './ice-cream-filled.js';
+export { iconOrange } from './orange.js';
+export { iconOrangeFilled } from './orange-filled.js';
+export { iconPizza } from './pizza.js';
+export { iconPizzaFilled } from './pizza-filled.js';
+export { iconWine } from './wine.js';
+export { iconWineFilled } from './wine-filled.js';
+export { iconBank } from './bank.js';
+export { iconBankFilled } from './bank-filled.js';
+export { iconBarcode } from './barcode.js';
+export { iconBarcodeFilled } from './barcode-filled.js';
+export { iconBasket } from './basket.js';
+export { iconBasketFilled } from './basket-filled.js';
+export { iconBitcoin } from './bitcoin.js';
+export { iconBitcoinFilled } from './bitcoin-filled.js';
+export { iconCalculator } from './calculator.js';
+export { iconCalculatorFilled } from './calculator-filled.js';
+export { iconCoins } from './coins.js';
+export { iconCoinsFilled } from './coins-filled.js';
+export { iconContactlessPayment } from './contactless-payment.js';
+export { iconContactlessPaymentFilled } from './contactless-payment-filled.js';
+export { iconGavel } from './gavel.js';
+export { iconGavelFilled } from './gavel-filled.js';
+export { iconGift } from './gift.js';
+export { iconGiftFilled } from './gift-filled.js';
+export { iconMoney } from './money.js';
+export { iconMoneyFilled } from './money-filled.js';
+export { iconPercent } from './percent.js';
+export { iconPercentFilled } from './percent-filled.js';
+export { iconPiggyBank } from './piggy-bank.js';
+export { iconPiggyBankFilled } from './piggy-bank-filled.js';
+export { iconScales } from './scales.js';
+export { iconScalesFilled } from './scales-filled.js';
+export { iconStorefront } from './storefront.js';
+export { iconStorefrontFilled } from './storefront-filled.js';
+export { iconAddressBook } from './address-book.js';
+export { iconAddressBookFilled } from './address-book-filled.js';
+export { iconBroadcast } from './broadcast.js';
+export { iconBroadcastFilled } from './broadcast-filled.js';
+export { iconChatOff } from './chat-off.js';
+export { iconChatOffFilled } from './chat-off-filled.js';
+export { iconConfetti } from './confetti.js';
+export { iconConfettiFilled } from './confetti-filled.js';
+export { iconHandshake } from './handshake.js';
+export { iconHandshakeFilled } from './handshake-filled.js';
+export { iconIdentificationCard } from './identification-card.js';
+export { iconIdentificationCardFilled } from './identification-card-filled.js';
+export { iconMailbox } from './mailbox.js';
+export { iconMailboxFilled } from './mailbox-filled.js';
+export { iconNewspaper } from './newspaper.js';
+export { iconNewspaperFilled } from './newspaper-filled.js';
+export { iconPushPin } from './push-pin.js';
+export { iconPushPinFilled } from './push-pin-filled.js';
+export { iconSignature } from './signature.js';
+export { iconSignatureFilled } from './signature-filled.js';
+export { iconTranslate } from './translate.js';
+export { iconTranslateFilled } from './translate-filled.js';
+export { iconUserSwitch } from './user-switch.js';
+export { iconUserSwitchFilled } from './user-switch-filled.js';
+export { iconBinary } from './binary.js';
+export { iconBinaryFilled } from './binary-filled.js';
+export { iconBluetooth } from './bluetooth.js';
+export { iconBluetoothFilled } from './bluetooth-filled.js';
+export { iconCube } from './cube.js';
+export { iconCubeFilled } from './cube-filled.js';
+export { iconFunction } from './function.js';
+export { iconFunctionFilled } from './function-filled.js';
+export { iconGitDiff } from './git-diff.js';
+export { iconGitDiffFilled } from './git-diff-filled.js';
+export { iconGitFork } from './git-fork.js';
+export { iconGitForkFilled } from './git-fork-filled.js';
+export { iconInfinity } from './infinity.js';
+export { iconInfinityFilled } from './infinity-filled.js';
+export { iconMathOperations } from './math-operations.js';
+export { iconMathOperationsFilled } from './math-operations-filled.js';
+export { iconPlug } from './plug.js';
+export { iconPlugFilled } from './plug-filled.js';
+export { iconPuzzlePiece } from './puzzle-piece.js';
+export { iconPuzzlePieceFilled } from './puzzle-piece-filled.js';
+export { iconRobot } from './robot.js';
+export { iconRobotFilled } from './robot-filled.js';
+export { iconSigma } from './sigma.js';
+export { iconSigmaFilled } from './sigma-filled.js';
+export { iconUsb } from './usb.js';
+export { iconUsbFilled } from './usb-filled.js';
+export { iconGameController } from './game-controller.js';
+export { iconGameControllerFilled } from './game-controller-filled.js';
+export { iconGuitar } from './guitar.js';
+export { iconGuitarFilled } from './guitar-filled.js';
+export { iconJoystick } from './joystick.js';
+export { iconJoystickFilled } from './joystick-filled.js';
+export { iconLaptop } from './laptop.js';
+export { iconLaptopFilled } from './laptop-filled.js';
+export { iconMemoryModule } from './memory-module.js';
+export { iconMemoryModuleFilled } from './memory-module-filled.js';
+export { iconMicrophoneStage } from './microphone-stage.js';
+export { iconMicrophoneStageFilled } from './microphone-stage-filled.js';
+export { iconMouseLeftClick } from './mouse-left-click.js';
+export { iconMouseLeftClickFilled } from './mouse-left-click-filled.js';
+export { iconMouseRightClick } from './mouse-right-click.js';
+export { iconMouseRightClickFilled } from './mouse-right-click-filled.js';
+export { iconPianoKeys } from './piano-keys.js';
+export { iconPianoKeysFilled } from './piano-keys-filled.js';
+export { iconRadio } from './radio.js';
+export { iconRadioFilled } from './radio-filled.js';
+export { iconScreenRotation } from './screen-rotation.js';
+export { iconScreenRotationFilled } from './screen-rotation-filled.js';
+export { iconSimCard } from './sim-card.js';
+export { iconSimCardFilled } from './sim-card-filled.js';
+export { iconTelevision } from './television.js';
+export { iconTelevisionFilled } from './television-filled.js';
+export { iconVinylRecord } from './vinyl-record.js';
+export { iconVinylRecordFilled } from './vinyl-record-filled.js';
+export { iconArmchair } from './armchair.js';
+export { iconArmchairFilled } from './armchair-filled.js';
+export { iconBathtub } from './bathtub.js';
+export { iconBathtubFilled } from './bathtub-filled.js';
+export { iconBed } from './bed.js';
+export { iconBedFilled } from './bed-filled.js';
+export { iconBroom } from './broom.js';
+export { iconBroomFilled } from './broom-filled.js';
+export { iconBuilding } from './building.js';
+export { iconBuildingFilled } from './building-filled.js';
+export { iconBuildingApartment } from './building-apartment.js';
+export { iconBuildingApartmentFilled } from './building-apartment-filled.js';
+export { iconChurch } from './church.js';
+export { iconChurchFilled } from './church-filled.js';
+export { iconDesk } from './desk.js';
+export { iconDeskFilled } from './desk-filled.js';
+export { iconDoor } from './door.js';
+export { iconDoorFilled } from './door-filled.js';
+export { iconFactory } from './factory.js';
+export { iconFactoryFilled } from './factory-filled.js';
+export { iconFan } from './fan.js';
+export { iconFanFilled } from './fan-filled.js';
+export { iconHammer } from './hammer.js';
+export { iconHammerFilled } from './hammer-filled.js';
+export { iconHospital } from './hospital.js';
+export { iconHospitalFilled } from './hospital-filled.js';
+export { iconLamp } from './lamp.js';
+export { iconLampFilled } from './lamp-filled.js';
+export { iconLightbulb } from './lightbulb.js';
+export { iconLightbulbFilled } from './lightbulb-filled.js';
+export { iconOfficeChair } from './office-chair.js';
+export { iconOfficeChairFilled } from './office-chair-filled.js';
+export { iconOven } from './oven.js';
+export { iconOvenFilled } from './oven-filled.js';
+export { iconScrewdriver } from './screwdriver.js';
+export { iconScrewdriverFilled } from './screwdriver-filled.js';
+export { iconShower } from './shower.js';
+export { iconShowerFilled } from './shower-filled.js';
+export { iconToolbox } from './toolbox.js';
+export { iconToolboxFilled } from './toolbox-filled.js';
+export { iconWarehouse } from './warehouse.js';
+export { iconWarehouseFilled } from './warehouse-filled.js';
+export { iconWrench } from './wrench.js';
+export { iconWrenchFilled } from './wrench-filled.js';
+export { iconAccessibility } from './accessibility.js';
+export { iconAccessibilityFilled } from './accessibility-filled.js';
+export { iconBoundingBox } from './bounding-box.js';
+export { iconBoundingBoxFilled } from './bounding-box-filled.js';
+export { iconHandGrabbing } from './hand-grabbing.js';
+export { iconHandGrabbingFilled } from './hand-grabbing-filled.js';
+export { iconHandTap } from './hand-tap.js';
+export { iconHandTapFilled } from './hand-tap-filled.js';
+export { iconHearing } from './hearing.js';
+export { iconHearingFilled } from './hearing-filled.js';
+export { iconHearingOff } from './hearing-off.js';
+export { iconHearingOffFilled } from './hearing-off-filled.js';
+export { iconMouse } from './mouse.js';
+export { iconMouseFilled } from './mouse-filled.js';
+export { iconMouseScroll } from './mouse-scroll.js';
+export { iconMouseScrollFilled } from './mouse-scroll-filled.js';
+export { iconShapeIntersect } from './shape-intersect.js';
+export { iconShapeIntersectFilled } from './shape-intersect-filled.js';
+export { iconShapeSubtract } from './shape-subtract.js';
+export { iconShapeSubtractFilled } from './shape-subtract-filled.js';
+export { iconShapeUnion } from './shape-union.js';
+export { iconShapeUnionFilled } from './shape-union-filled.js';
+export { iconWheelchair } from './wheelchair.js';
+export { iconWheelchairFilled } from './wheelchair-filled.js';
+export { iconBinoculars } from './binoculars.js';
+export { iconBinocularsFilled } from './binoculars-filled.js';
+export { iconCactus } from './cactus.js';
+export { iconCactusFilled } from './cactus-filled.js';
+export { iconCampfire } from './campfire.js';
+export { iconCampfireFilled } from './campfire-filled.js';
+export { iconFlower } from './flower.js';
+export { iconFlowerFilled } from './flower-filled.js';
+export { iconFootprints } from './footprints.js';
+export { iconFootprintsFilled } from './footprints-filled.js';
+export { iconIsland } from './island.js';
+export { iconIslandFilled } from './island-filled.js';
+export { iconLeaf } from './leaf.js';
+export { iconLeafFilled } from './leaf-filled.js';
+export { iconLighthouse } from './lighthouse.js';
+export { iconLighthouseFilled } from './lighthouse-filled.js';
+export { iconMountains } from './mountains.js';
+export { iconMountainsFilled } from './mountains-filled.js';
+export { iconPark } from './park.js';
+export { iconParkFilled } from './park-filled.js';
+export { iconPinPlus } from './pin-plus.js';
+export { iconPinPlusFilled } from './pin-plus-filled.js';
+export { iconSignpost } from './signpost.js';
+export { iconSignpostFilled } from './signpost-filled.js';
+export { iconTent } from './tent.js';
+export { iconTentFilled } from './tent-filled.js';
+export { iconTree } from './tree.js';
+export { iconTreeFilled } from './tree-filled.js';
+export { iconBaby } from './baby.js';
+export { iconBabyFilled } from './baby-filled.js';
+export { iconBabyCarriage } from './baby-carriage.js';
+export { iconBabyCarriageFilled } from './baby-carriage-filled.js';
+export { iconBird } from './bird.js';
+export { iconBirdFilled } from './bird-filled.js';
+export { iconBoot } from './boot.js';
+export { iconBootFilled } from './boot-filled.js';
+export { iconButterfly } from './butterfly.js';
+export { iconButterflyFilled } from './butterfly-filled.js';
+export { iconCat } from './cat.js';
+export { iconCatFilled } from './cat-filled.js';
+export { iconCoatHanger } from './coat-hanger.js';
+export { iconCoatHangerFilled } from './coat-hanger-filled.js';
+export { iconDog } from './dog.js';
+export { iconDogFilled } from './dog-filled.js';
+export { iconHandbag } from './handbag.js';
+export { iconHandbagFilled } from './handbag-filled.js';
+export { iconHorse } from './horse.js';
+export { iconHorseFilled } from './horse-filled.js';
+export { iconNeedle } from './needle.js';
+export { iconNeedleFilled } from './needle-filled.js';
+export { iconPants } from './pants.js';
+export { iconPantsFilled } from './pants-filled.js';
+export { iconPawPrint } from './paw-print.js';
+export { iconPawPrintFilled } from './paw-print-filled.js';
+export { iconRabbit } from './rabbit.js';
+export { iconRabbitFilled } from './rabbit-filled.js';
+export { iconRecycle } from './recycle.js';
+export { iconRecycleFilled } from './recycle-filled.js';
+export { iconSunglasses } from './sunglasses.js';
+export { iconSunglassesFilled } from './sunglasses-filled.js';
+export { iconTShirt } from './t-shirt.js';
+export { iconTShirtFilled } from './t-shirt-filled.js';
+export { iconWatch } from './watch.js';
+export { iconWatchFilled } from './watch-filled.js';
+export { iconBarbell } from './barbell.js';
+export { iconBarbellFilled } from './barbell-filled.js';
+export { iconBaseball } from './baseball.js';
+export { iconBaseballFilled } from './baseball-filled.js';
+export { iconBasketball } from './basketball.js';
+export { iconBasketballFilled } from './basketball-filled.js';
+export { iconBone } from './bone.js';
+export { iconBoneFilled } from './bone-filled.js';
+export { iconBrain } from './brain.js';
+export { iconBrainFilled } from './brain-filled.js';
+export { iconDna } from './dna.js';
+export { iconDnaFilled } from './dna-filled.js';
+export { iconFaceMask } from './face-mask.js';
+export { iconFaceMaskFilled } from './face-mask-filled.js';
+export { iconMedal } from './medal.js';
+export { iconMedalFilled } from './medal-filled.js';
+export { iconPill } from './pill.js';
+export { iconPillFilled } from './pill-filled.js';
+export { iconRunning } from './running.js';
+export { iconRunningFilled } from './running-filled.js';
+export { iconSoccerBall } from './soccer-ball.js';
+export { iconSoccerBallFilled } from './soccer-ball-filled.js';
+export { iconStethoscope } from './stethoscope.js';
+export { iconStethoscopeFilled } from './stethoscope-filled.js';
+export { iconSwimming } from './swimming.js';
+export { iconSwimmingFilled } from './swimming-filled.js';
+export { iconSyringe } from './syringe.js';
+export { iconSyringeFilled } from './syringe-filled.js';
+export { iconTennisBall } from './tennis-ball.js';
+export { iconTennisBallFilled } from './tennis-ball-filled.js';
+export { iconTooth } from './tooth.js';
+export { iconToothFilled } from './tooth-filled.js';
+export { iconTrophy } from './trophy.js';
+export { iconTrophyFilled } from './trophy-filled.js';
+export { iconVirus } from './virus.js';
+export { iconVirusFilled } from './virus-filled.js';
+export { iconVolleyball } from './volleyball.js';
+export { iconVolleyballFilled } from './volleyball-filled.js';
+export { iconAlarm } from './alarm.js';
+export { iconAlarmFilled } from './alarm-filled.js';
+export { iconBarricade } from './barricade.js';
+export { iconBarricadeFilled } from './barricade-filled.js';
+export { iconBellRinging } from './bell-ringing.js';
+export { iconBellRingingFilled } from './bell-ringing-filled.js';
+export { iconFireExtinguisher } from './fire-extinguisher.js';
+export { iconFireExtinguisherFilled } from './fire-extinguisher-filled.js';
+export { iconFirstAidKit } from './first-aid-kit.js';
+export { iconFirstAidKitFilled } from './first-aid-kit-filled.js';
+export { iconHourglass } from './hourglass.js';
+export { iconHourglassFilled } from './hourglass-filled.js';
+export { iconKeyhole } from './keyhole.js';
+export { iconKeyholeFilled } from './keyhole-filled.js';
+export { iconLifebuoy } from './lifebuoy.js';
+export { iconLifebuoyFilled } from './lifebuoy-filled.js';
+export { iconSiren } from './siren.js';
+export { iconSirenFilled } from './siren-filled.js';
+export { iconTimer } from './timer.js';
+export { iconTimerFilled } from './timer-filled.js';
+export { iconTrafficCone } from './traffic-cone.js';
+export { iconTrafficConeFilled } from './traffic-cone-filled.js';
+export { iconTrafficSignal } from './traffic-signal.js';
+export { iconTrafficSignalFilled } from './traffic-signal-filled.js';
+export { iconVault } from './vault.js';
+export { iconVaultFilled } from './vault-filled.js';
+export { iconAlignJustify } from './align-justify.js';
+export { iconAlignJustifyFilled } from './align-justify-filled.js';
+export { iconBezierCurve } from './bezier-curve.js';
+export { iconBezierCurveFilled } from './bezier-curve-filled.js';
+export { iconEyedropper } from './eyedropper.js';
+export { iconEyedropperFilled } from './eyedropper-filled.js';
+export { iconGradient } from './gradient.js';
+export { iconGradientFilled } from './gradient-filled.js';
+export { iconHeading } from './heading.js';
+export { iconHeadingFilled } from './heading-filled.js';
+export { iconHighlighter } from './highlighter.js';
+export { iconHighlighterFilled } from './highlighter-filled.js';
+export { iconIndent } from './indent.js';
+export { iconIndentFilled } from './indent-filled.js';
+export { iconOutdent } from './outdent.js';
+export { iconOutdentFilled } from './outdent-filled.js';
+export { iconPaintBrush } from './paint-brush.js';
+export { iconPaintBrushFilled } from './paint-brush-filled.js';
+export { iconPaintBucket } from './paint-bucket.js';
+export { iconPaintBucketFilled } from './paint-bucket-filled.js';
+export { iconParagraph } from './paragraph.js';
+export { iconParagraphFilled } from './paragraph-filled.js';
+export { iconPenNib } from './pen-nib.js';
+export { iconPenNibFilled } from './pen-nib-filled.js';
+export { iconRuler } from './ruler.js';
+export { iconRulerFilled } from './ruler-filled.js';
+export { iconShapes } from './shapes.js';
+export { iconShapesFilled } from './shapes-filled.js';
+export { iconSubscript } from './subscript.js';
+export { iconSubscriptFilled } from './subscript-filled.js';
+export { iconSuperscript } from './superscript.js';
+export { iconSuperscriptFilled } from './superscript-filled.js';
+export { iconSwatches } from './swatches.js';
+export { iconSwatchesFilled } from './swatches-filled.js';
+export { iconCloudFog } from './cloud-fog.js';
+export { iconCloudFogFilled } from './cloud-fog-filled.js';
+export { iconCloudMoon } from './cloud-moon.js';
+export { iconCloudMoonFilled } from './cloud-moon-filled.js';
+export { iconCloudRain } from './cloud-rain.js';
+export { iconCloudRainFilled } from './cloud-rain-filled.js';
+export { iconCloudSnow } from './cloud-snow.js';
+export { iconCloudSnowFilled } from './cloud-snow-filled.js';
+export { iconCloudSun } from './cloud-sun.js';
+export { iconCloudSunFilled } from './cloud-sun-filled.js';
+export { iconDrop } from './drop.js';
+export { iconDropFilled } from './drop-filled.js';
+export { iconFire } from './fire.js';
+export { iconFireFilled } from './fire-filled.js';
+export { iconPowerOutage } from './power-outage.js';
+export { iconPowerOutageFilled } from './power-outage-filled.js';
+export { iconRainbow } from './rainbow.js';
+export { iconRainbowFilled } from './rainbow-filled.js';
+export { iconSnowflake } from './snowflake.js';
+export { iconSnowflakeFilled } from './snowflake-filled.js';
+export { iconSolarPanel } from './solar-panel.js';
+export { iconSolarPanelFilled } from './solar-panel-filled.js';
+export { iconThermometer } from './thermometer.js';
+export { iconThermometerFilled } from './thermometer-filled.js';
+export { iconThunderstorm } from './thunderstorm.js';
+export { iconThunderstormFilled } from './thunderstorm-filled.js';
+export { iconTornado } from './tornado.js';
+export { iconTornadoFilled } from './tornado-filled.js';
+export { iconUmbrella } from './umbrella.js';
+export { iconUmbrellaFilled } from './umbrella-filled.js';
+export { iconWaves } from './waves.js';
+export { iconWavesFilled } from './waves-filled.js';
+export { iconWind } from './wind.js';
+export { iconWindFilled } from './wind-filled.js';
+export { iconAirplaneLanding } from './airplane-landing.js';
+export { iconAirplaneLandingFilled } from './airplane-landing-filled.js';
+export { iconAirplaneTakeoff } from './airplane-takeoff.js';
+export { iconAirplaneTakeoffFilled } from './airplane-takeoff-filled.js';
+export { iconAmbulance } from './ambulance.js';
+export { iconAmbulanceFilled } from './ambulance-filled.js';
+export { iconAnchor } from './anchor.js';
+export { iconAnchorFilled } from './anchor-filled.js';
+export { iconBicycle } from './bicycle.js';
+export { iconBicycleFilled } from './bicycle-filled.js';
+export { iconBoat } from './boat.js';
+export { iconBoatFilled } from './boat-filled.js';
+export { iconBridge } from './bridge.js';
+export { iconBridgeFilled } from './bridge-filled.js';
+export { iconBus } from './bus.js';
+export { iconBusFilled } from './bus-filled.js';
+export { iconChargingStation } from './charging-station.js';
+export { iconChargingStationFilled } from './charging-station-filled.js';
+export { iconElevator } from './elevator.js';
+export { iconElevatorFilled } from './elevator-filled.js';
+export { iconGasPump } from './gas-pump.js';
+export { iconGasPumpFilled } from './gas-pump-filled.js';
+export { iconMotorcycle } from './motorcycle.js';
+export { iconMotorcycleFilled } from './motorcycle-filled.js';
+export { iconRoadHorizon } from './road-horizon.js';
+export { iconRoadHorizonFilled } from './road-horizon-filled.js';
+export { iconSailboat } from './sailboat.js';
+export { iconSailboatFilled } from './sailboat-filled.js';
+export { iconScooter } from './scooter.js';
+export { iconScooterFilled } from './scooter-filled.js';
+export { iconSteeringWheel } from './steering-wheel.js';
+export { iconSteeringWheelFilled } from './steering-wheel-filled.js';
+export { iconTaxi } from './taxi.js';
+export { iconTaxiFilled } from './taxi-filled.js';
+export { iconTractor } from './tractor.js';
+export { iconTractorFilled } from './tractor-filled.js';
+export { iconTrain } from './train.js';
+export { iconTrainFilled } from './train-filled.js';
+export { iconTram } from './tram.js';
+export { iconTramFilled } from './tram-filled.js';
+export { iconTruckTrailer } from './truck-trailer.js';
+export { iconTruckTrailerFilled } from './truck-trailer-filled.js';
+export { iconVan } from './van.js';
+export { iconVanFilled } from './van-filled.js';
 
-export const neuralIcons = Object.freeze([
+type CatalogIcon = NeuralIconDefinition & {
+  name: NeuralIconName;
+  family: NeuralIconFamily;
+};
+function freezeCatalog(...icons: CatalogIcon[]): readonly CatalogIcon[] {
+  return Object.freeze(icons);
+}
+export const neuralIcons = freezeCatalog(
   iconArrowLeft,
   iconArrowRight,
   iconArrowUp,
@@ -1610,6 +2690,542 @@ export const neuralIcons = Object.freeze([
   iconChartTimelineFilled,
   iconChartCandlestick,
   iconChartCandlestickFilled,
-]) satisfies readonly NeuralIconDefinition[];
+  iconPackage,
+  iconPackageFilled,
+  iconBottomSheet,
+  iconBottomSheetFilled,
+  iconBrowserWindow,
+  iconBrowserWindowFilled,
+  iconFlask,
+  iconFlaskFilled,
+  iconGallery,
+  iconGalleryFilled,
+  iconHierarchy,
+  iconHierarchyFilled,
+  iconHistory,
+  iconHistoryFilled,
+  iconInputOtp,
+  iconInputOtpFilled,
+  iconModalWindow,
+  iconModalWindowFilled,
+  iconNumberInput,
+  iconNumberInputFilled,
+  iconPalette,
+  iconPaletteFilled,
+  iconProgressBar,
+  iconProgressBarFilled,
+  iconSegmentedControl,
+  iconSegmentedControlFilled,
+  iconSelectField,
+  iconSelectFieldFilled,
+  iconTabs,
+  iconTabsFilled,
+  iconTextInput,
+  iconTextInputFilled,
+  iconToggleSwitch,
+  iconToggleSwitchFilled,
+  iconVibration,
+  iconVibrationFilled,
+  iconCircle,
+  iconCircleFilled,
+  iconChartBellCurve,
+  iconChartBellCurveFilled,
+  iconChartBullet,
+  iconChartBulletFilled,
+  iconChartDumbbell,
+  iconChartDumbbellFilled,
+  iconChartErrorBars,
+  iconChartErrorBarsFilled,
+  iconChartGantt,
+  iconChartGanttFilled,
+  iconChartLollipop,
+  iconChartLollipopFilled,
+  iconChartMixed,
+  iconChartMixedFilled,
+  iconChartPyramid,
+  iconChartPyramidFilled,
+  iconChartRange,
+  iconChartRangeFilled,
+  iconChartSunburst,
+  iconChartSunburstFilled,
+  iconChartViolin,
+  iconChartViolinFilled,
+  iconAtom,
+  iconAtomFilled,
+  iconBackpack,
+  iconBackpackFilled,
+  iconBooks,
+  iconBooksFilled,
+  iconCertificate,
+  iconCertificateFilled,
+  iconChalkboard,
+  iconChalkboardFilled,
+  iconExam,
+  iconExamFilled,
+  iconGraduationCap,
+  iconGraduationCapFilled,
+  iconMicroscope,
+  iconMicroscopeFilled,
+  iconNotebook,
+  iconNotebookFilled,
+  iconPlanet,
+  iconPlanetFilled,
+  iconRocket,
+  iconRocketFilled,
+  iconShootingStar,
+  iconShootingStarFilled,
+  iconStudent,
+  iconStudentFilled,
+  iconSunHorizon,
+  iconSunHorizonFilled,
+  iconTestTube,
+  iconTestTubeFilled,
+  iconBowlFood,
+  iconBowlFoodFilled,
+  iconBread,
+  iconBreadFilled,
+  iconCake,
+  iconCakeFilled,
+  iconCarrot,
+  iconCarrotFilled,
+  iconCoffee,
+  iconCoffeeFilled,
+  iconCoffeeBean,
+  iconCoffeeBeanFilled,
+  iconCookie,
+  iconCookieFilled,
+  iconCookingPot,
+  iconCookingPotFilled,
+  iconCutlery,
+  iconCutleryFilled,
+  iconEgg,
+  iconEggFilled,
+  iconFish,
+  iconFishFilled,
+  iconHamburger,
+  iconHamburgerFilled,
+  iconIceCream,
+  iconIceCreamFilled,
+  iconOrange,
+  iconOrangeFilled,
+  iconPizza,
+  iconPizzaFilled,
+  iconWine,
+  iconWineFilled,
+  iconBank,
+  iconBankFilled,
+  iconBarcode,
+  iconBarcodeFilled,
+  iconBasket,
+  iconBasketFilled,
+  iconBitcoin,
+  iconBitcoinFilled,
+  iconCalculator,
+  iconCalculatorFilled,
+  iconCoins,
+  iconCoinsFilled,
+  iconContactlessPayment,
+  iconContactlessPaymentFilled,
+  iconGavel,
+  iconGavelFilled,
+  iconGift,
+  iconGiftFilled,
+  iconMoney,
+  iconMoneyFilled,
+  iconPercent,
+  iconPercentFilled,
+  iconPiggyBank,
+  iconPiggyBankFilled,
+  iconScales,
+  iconScalesFilled,
+  iconStorefront,
+  iconStorefrontFilled,
+  iconAddressBook,
+  iconAddressBookFilled,
+  iconBroadcast,
+  iconBroadcastFilled,
+  iconChatOff,
+  iconChatOffFilled,
+  iconConfetti,
+  iconConfettiFilled,
+  iconHandshake,
+  iconHandshakeFilled,
+  iconIdentificationCard,
+  iconIdentificationCardFilled,
+  iconMailbox,
+  iconMailboxFilled,
+  iconNewspaper,
+  iconNewspaperFilled,
+  iconPushPin,
+  iconPushPinFilled,
+  iconSignature,
+  iconSignatureFilled,
+  iconTranslate,
+  iconTranslateFilled,
+  iconUserSwitch,
+  iconUserSwitchFilled,
+  iconBinary,
+  iconBinaryFilled,
+  iconBluetooth,
+  iconBluetoothFilled,
+  iconCube,
+  iconCubeFilled,
+  iconFunction,
+  iconFunctionFilled,
+  iconGitDiff,
+  iconGitDiffFilled,
+  iconGitFork,
+  iconGitForkFilled,
+  iconInfinity,
+  iconInfinityFilled,
+  iconMathOperations,
+  iconMathOperationsFilled,
+  iconPlug,
+  iconPlugFilled,
+  iconPuzzlePiece,
+  iconPuzzlePieceFilled,
+  iconRobot,
+  iconRobotFilled,
+  iconSigma,
+  iconSigmaFilled,
+  iconUsb,
+  iconUsbFilled,
+  iconGameController,
+  iconGameControllerFilled,
+  iconGuitar,
+  iconGuitarFilled,
+  iconJoystick,
+  iconJoystickFilled,
+  iconLaptop,
+  iconLaptopFilled,
+  iconMemoryModule,
+  iconMemoryModuleFilled,
+  iconMicrophoneStage,
+  iconMicrophoneStageFilled,
+  iconMouseLeftClick,
+  iconMouseLeftClickFilled,
+  iconMouseRightClick,
+  iconMouseRightClickFilled,
+  iconPianoKeys,
+  iconPianoKeysFilled,
+  iconRadio,
+  iconRadioFilled,
+  iconScreenRotation,
+  iconScreenRotationFilled,
+  iconSimCard,
+  iconSimCardFilled,
+  iconTelevision,
+  iconTelevisionFilled,
+  iconVinylRecord,
+  iconVinylRecordFilled,
+  iconArmchair,
+  iconArmchairFilled,
+  iconBathtub,
+  iconBathtubFilled,
+  iconBed,
+  iconBedFilled,
+  iconBroom,
+  iconBroomFilled,
+  iconBuilding,
+  iconBuildingFilled,
+  iconBuildingApartment,
+  iconBuildingApartmentFilled,
+  iconChurch,
+  iconChurchFilled,
+  iconDesk,
+  iconDeskFilled,
+  iconDoor,
+  iconDoorFilled,
+  iconFactory,
+  iconFactoryFilled,
+  iconFan,
+  iconFanFilled,
+  iconHammer,
+  iconHammerFilled,
+  iconHospital,
+  iconHospitalFilled,
+  iconLamp,
+  iconLampFilled,
+  iconLightbulb,
+  iconLightbulbFilled,
+  iconOfficeChair,
+  iconOfficeChairFilled,
+  iconOven,
+  iconOvenFilled,
+  iconScrewdriver,
+  iconScrewdriverFilled,
+  iconShower,
+  iconShowerFilled,
+  iconToolbox,
+  iconToolboxFilled,
+  iconWarehouse,
+  iconWarehouseFilled,
+  iconWrench,
+  iconWrenchFilled,
+  iconAccessibility,
+  iconAccessibilityFilled,
+  iconBoundingBox,
+  iconBoundingBoxFilled,
+  iconHandGrabbing,
+  iconHandGrabbingFilled,
+  iconHandTap,
+  iconHandTapFilled,
+  iconHearing,
+  iconHearingFilled,
+  iconHearingOff,
+  iconHearingOffFilled,
+  iconMouse,
+  iconMouseFilled,
+  iconMouseScroll,
+  iconMouseScrollFilled,
+  iconShapeIntersect,
+  iconShapeIntersectFilled,
+  iconShapeSubtract,
+  iconShapeSubtractFilled,
+  iconShapeUnion,
+  iconShapeUnionFilled,
+  iconWheelchair,
+  iconWheelchairFilled,
+  iconBinoculars,
+  iconBinocularsFilled,
+  iconCactus,
+  iconCactusFilled,
+  iconCampfire,
+  iconCampfireFilled,
+  iconFlower,
+  iconFlowerFilled,
+  iconFootprints,
+  iconFootprintsFilled,
+  iconIsland,
+  iconIslandFilled,
+  iconLeaf,
+  iconLeafFilled,
+  iconLighthouse,
+  iconLighthouseFilled,
+  iconMountains,
+  iconMountainsFilled,
+  iconPark,
+  iconParkFilled,
+  iconPinPlus,
+  iconPinPlusFilled,
+  iconSignpost,
+  iconSignpostFilled,
+  iconTent,
+  iconTentFilled,
+  iconTree,
+  iconTreeFilled,
+  iconBaby,
+  iconBabyFilled,
+  iconBabyCarriage,
+  iconBabyCarriageFilled,
+  iconBird,
+  iconBirdFilled,
+  iconBoot,
+  iconBootFilled,
+  iconButterfly,
+  iconButterflyFilled,
+  iconCat,
+  iconCatFilled,
+  iconCoatHanger,
+  iconCoatHangerFilled,
+  iconDog,
+  iconDogFilled,
+  iconHandbag,
+  iconHandbagFilled,
+  iconHorse,
+  iconHorseFilled,
+  iconNeedle,
+  iconNeedleFilled,
+  iconPants,
+  iconPantsFilled,
+  iconPawPrint,
+  iconPawPrintFilled,
+  iconRabbit,
+  iconRabbitFilled,
+  iconRecycle,
+  iconRecycleFilled,
+  iconSunglasses,
+  iconSunglassesFilled,
+  iconTShirt,
+  iconTShirtFilled,
+  iconWatch,
+  iconWatchFilled,
+  iconBarbell,
+  iconBarbellFilled,
+  iconBaseball,
+  iconBaseballFilled,
+  iconBasketball,
+  iconBasketballFilled,
+  iconBone,
+  iconBoneFilled,
+  iconBrain,
+  iconBrainFilled,
+  iconDna,
+  iconDnaFilled,
+  iconFaceMask,
+  iconFaceMaskFilled,
+  iconMedal,
+  iconMedalFilled,
+  iconPill,
+  iconPillFilled,
+  iconRunning,
+  iconRunningFilled,
+  iconSoccerBall,
+  iconSoccerBallFilled,
+  iconStethoscope,
+  iconStethoscopeFilled,
+  iconSwimming,
+  iconSwimmingFilled,
+  iconSyringe,
+  iconSyringeFilled,
+  iconTennisBall,
+  iconTennisBallFilled,
+  iconTooth,
+  iconToothFilled,
+  iconTrophy,
+  iconTrophyFilled,
+  iconVirus,
+  iconVirusFilled,
+  iconVolleyball,
+  iconVolleyballFilled,
+  iconAlarm,
+  iconAlarmFilled,
+  iconBarricade,
+  iconBarricadeFilled,
+  iconBellRinging,
+  iconBellRingingFilled,
+  iconFireExtinguisher,
+  iconFireExtinguisherFilled,
+  iconFirstAidKit,
+  iconFirstAidKitFilled,
+  iconHourglass,
+  iconHourglassFilled,
+  iconKeyhole,
+  iconKeyholeFilled,
+  iconLifebuoy,
+  iconLifebuoyFilled,
+  iconSiren,
+  iconSirenFilled,
+  iconTimer,
+  iconTimerFilled,
+  iconTrafficCone,
+  iconTrafficConeFilled,
+  iconTrafficSignal,
+  iconTrafficSignalFilled,
+  iconVault,
+  iconVaultFilled,
+  iconAlignJustify,
+  iconAlignJustifyFilled,
+  iconBezierCurve,
+  iconBezierCurveFilled,
+  iconEyedropper,
+  iconEyedropperFilled,
+  iconGradient,
+  iconGradientFilled,
+  iconHeading,
+  iconHeadingFilled,
+  iconHighlighter,
+  iconHighlighterFilled,
+  iconIndent,
+  iconIndentFilled,
+  iconOutdent,
+  iconOutdentFilled,
+  iconPaintBrush,
+  iconPaintBrushFilled,
+  iconPaintBucket,
+  iconPaintBucketFilled,
+  iconParagraph,
+  iconParagraphFilled,
+  iconPenNib,
+  iconPenNibFilled,
+  iconRuler,
+  iconRulerFilled,
+  iconShapes,
+  iconShapesFilled,
+  iconSubscript,
+  iconSubscriptFilled,
+  iconSuperscript,
+  iconSuperscriptFilled,
+  iconSwatches,
+  iconSwatchesFilled,
+  iconCloudFog,
+  iconCloudFogFilled,
+  iconCloudMoon,
+  iconCloudMoonFilled,
+  iconCloudRain,
+  iconCloudRainFilled,
+  iconCloudSnow,
+  iconCloudSnowFilled,
+  iconCloudSun,
+  iconCloudSunFilled,
+  iconDrop,
+  iconDropFilled,
+  iconFire,
+  iconFireFilled,
+  iconPowerOutage,
+  iconPowerOutageFilled,
+  iconRainbow,
+  iconRainbowFilled,
+  iconSnowflake,
+  iconSnowflakeFilled,
+  iconSolarPanel,
+  iconSolarPanelFilled,
+  iconThermometer,
+  iconThermometerFilled,
+  iconThunderstorm,
+  iconThunderstormFilled,
+  iconTornado,
+  iconTornadoFilled,
+  iconUmbrella,
+  iconUmbrellaFilled,
+  iconWaves,
+  iconWavesFilled,
+  iconWind,
+  iconWindFilled,
+  iconAirplaneLanding,
+  iconAirplaneLandingFilled,
+  iconAirplaneTakeoff,
+  iconAirplaneTakeoffFilled,
+  iconAmbulance,
+  iconAmbulanceFilled,
+  iconAnchor,
+  iconAnchorFilled,
+  iconBicycle,
+  iconBicycleFilled,
+  iconBoat,
+  iconBoatFilled,
+  iconBridge,
+  iconBridgeFilled,
+  iconBus,
+  iconBusFilled,
+  iconChargingStation,
+  iconChargingStationFilled,
+  iconElevator,
+  iconElevatorFilled,
+  iconGasPump,
+  iconGasPumpFilled,
+  iconMotorcycle,
+  iconMotorcycleFilled,
+  iconRoadHorizon,
+  iconRoadHorizonFilled,
+  iconSailboat,
+  iconSailboatFilled,
+  iconScooter,
+  iconScooterFilled,
+  iconSteeringWheel,
+  iconSteeringWheelFilled,
+  iconTaxi,
+  iconTaxiFilled,
+  iconTractor,
+  iconTractorFilled,
+  iconTrain,
+  iconTrainFilled,
+  iconTram,
+  iconTramFilled,
+  iconTruckTrailer,
+  iconTruckTrailerFilled,
+  iconVan,
+  iconVanFilled,
+);
 
 export type { NeuralIconName, NeuralIconFamily } from '../icon-names.js';
