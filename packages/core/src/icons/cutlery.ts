@@ -8,6 +8,7 @@ export const iconCutlery = defineIcon({
     'fork-knife',
     'comida y hostelería',
     'localizar un restaurante',
+    'utensils',
   ],
   stroke: 'none',
   transform: 'translate(-0.3919 -1.1849) scale(0.0999351)',

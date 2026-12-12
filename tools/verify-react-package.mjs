@@ -20,6 +20,8 @@ const registryOnly = process.argv.includes('--registry-only');
 const temp = await mkdtemp(join(tmpdir(), 'neural-icons-react-consumer-'));
 const run = (file, args, cwd = temp) =>
   execFileSync(file, args, {
+    // The Core pack manifest lists both variants of every family.
+    maxBuffer: 16 * 1024 * 1024,
     cwd,
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'pipe'],
@@ -224,7 +226,7 @@ try {
     else
       assert.equal(
         retained.length,
-        1072,
+        4608,
         'Full catalog must be explicit and complete',
       );
     results.push({

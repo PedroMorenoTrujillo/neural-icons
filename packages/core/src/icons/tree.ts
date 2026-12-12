@@ -3,7 +3,7 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconTree = defineIcon({
   name: 'tree',
   category: 'navigation',
-  tags: ['tree', 'mapas y exterior', 'identificar arbolado'],
+  tags: ['tree', 'mapas y exterior', 'identificar arbolado', 'tree-deciduous'],
   stroke: 'none',
   transform: 'translate(0.5740 0.5762) scale(0.0892657)',
   fillRule: 'nonzero',

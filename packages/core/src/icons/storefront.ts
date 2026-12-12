@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconStorefront = defineIcon({
   name: 'storefront',
   category: 'commerce',
-  tags: ['storefront', 'compras y finanzas', 'localizar una tienda física'],
+  tags: [
+    'storefront',
+    'compras y finanzas',
+    'localizar una tienda física',
+    'store',
+  ],
   stroke: 'none',
   transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',
   fillRule: 'nonzero',

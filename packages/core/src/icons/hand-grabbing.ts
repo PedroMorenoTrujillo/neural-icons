@@ -9,6 +9,7 @@ export const iconHandGrabbing = defineIcon({
     'grabbing',
     'interacción y accesibilidad',
     'agarrar y mover un objeto',
+    'hand-grab',
   ],
   stroke: 'none',
   transform: 'translate(-2.5451 -5.2721) scale(0.1136337)',

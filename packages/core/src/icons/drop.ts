@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconDrop = defineIcon({
   name: 'drop',
   category: 'status',
-  tags: ['drop', 'tiempo y energía', 'representar una gota de líquido'],
+  tags: [
+    'drop',
+    'tiempo y energía',
+    'representar una gota de líquido',
+    'droplet',
+  ],
   stroke: 'none',
   transform: 'translate(0.5713 1.2855) scale(0.0892866)',
   fillRule: 'nonzero',

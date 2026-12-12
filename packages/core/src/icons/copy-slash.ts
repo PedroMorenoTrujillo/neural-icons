@@ -1,0 +1,21 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconCopySlash = defineIcon({
+  name: 'copy-slash',
+  category: 'action',
+  tags: [
+    'copy-slash',
+    'clone',
+    'duplicate',
+    'multiple',
+    'off',
+    'disable',
+    'action',
+    'lucide',
+  ],
+  paths: [
+    'M12 18L18 12',
+    'M10 8H20a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H10a2 2 0 0 1 -2 -2V10a2 2 0 0 1 2 -2z',
+    'M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2',
+  ],
+});

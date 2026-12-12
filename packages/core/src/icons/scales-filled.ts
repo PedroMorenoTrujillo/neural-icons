@@ -7,6 +7,7 @@ export const iconScalesFilled = defineIcon({
     'scales',
     'compras y finanzas',
     'comparar pesos o representar justicia',
+    'scale',
     'filled',
   ],
   variant: 'filled',

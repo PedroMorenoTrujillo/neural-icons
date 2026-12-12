@@ -1,0 +1,27 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconTrashLeaf = defineIcon({
+  name: 'trash-leaf',
+  category: 'action',
+  tags: [
+    'trash-leaf',
+    'minus',
+    'remove',
+    'delete',
+    'cancel',
+    'erase',
+    'action',
+    'lucide',
+  ],
+  transform: 'translate(-0.5 0) scale(1.00000)',
+  paths: [
+    'M10 11v3.123',
+    'M12 22c0-1.333.84-2.382 2.31-2.667 1.1-.213 2.236-.889 2.69-1.333',
+    'M14 11h.01',
+    'M17 22a4 4 0 0 1-.847-7.91c2.723-.587 3.621-.885 4.568-1.996a.253.253 0 0 1 .426.053c.46 1.067.853 2.459.853 4.353 0 3-2.239 5.5-5 5.5',
+    'M19 6v2.483',
+    'M3 6h18',
+    'M8 22H7a2 2 0 0 1-2-2V6',
+    'M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2',
+  ],
+});

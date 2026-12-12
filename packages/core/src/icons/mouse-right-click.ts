@@ -10,6 +10,7 @@ export const iconMouseRightClick = defineIcon({
     'click',
     'dispositivos y sonido',
     'indicar clic secundario',
+    'mouse-right',
   ],
   stroke: 'none',
   transform: 'translate(0.5714 0.5714) scale(0.0892857)',

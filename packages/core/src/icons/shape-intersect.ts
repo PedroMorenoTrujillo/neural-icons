@@ -9,6 +9,7 @@ export const iconShapeIntersect = defineIcon({
     'intersect',
     'interacción y accesibilidad',
     'conservar la intersección entre formas',
+    'squares-intersect',
   ],
   stroke: 'none',
   transform: 'translate(0.5740 0.5740) scale(0.0892653)',

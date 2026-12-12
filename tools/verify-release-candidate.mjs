@@ -52,6 +52,8 @@ for (const name of packages) {
 
   const [pack] = JSON.parse(
     execFileSync('npm', ['pack', '--dry-run', '--json', directory], {
+      // The Core pack manifest lists both variants of every family.
+      maxBuffer: 16 * 1024 * 1024,
       cwd: root,
       encoding: 'utf8',
     }),
@@ -99,7 +101,7 @@ for (const name of packages) {
   );
 
   if (name === 'core') {
-    assert.equal(files.filter((file) => file.endsWith('.svg')).length, 1072);
+    assert.equal(files.filter((file) => file.endsWith('.svg')).length, 4608);
     for (const file of [
       'src/index.js',
       'src/index.d.ts',

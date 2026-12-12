@@ -3,7 +3,7 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconTelevision = defineIcon({
   name: 'television',
   category: 'media',
-  tags: ['television', 'dispositivos y sonido', 'ver televisión'],
+  tags: ['television', 'dispositivos y sonido', 'ver televisión', 'tv'],
   stroke: 'none',
   transform: 'translate(-0.3077 0.8464) scale(0.0961538)',
   fillRule: 'nonzero',

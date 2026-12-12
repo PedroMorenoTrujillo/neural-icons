@@ -7,6 +7,7 @@ export const iconCubeFilled = defineIcon({
     'cube',
     'desarrollo y datos',
     'representar un objeto tridimensional',
+    'box',
     'filled',
   ],
   variant: 'filled',

@@ -1,0 +1,21 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconBalloon = defineIcon({
+  name: 'balloon',
+  category: 'system',
+  tags: [
+    'balloon',
+    'party',
+    'festival',
+    'congratulations',
+    'celebration',
+    'decoration',
+    'system',
+    'lucide',
+  ],
+  paths: [
+    'M12 16v1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v1',
+    'M12 6a2 2 0 0 1 2 2',
+    'M18 8c0 4-3.5 8-6 8s-6-4-6-8a6 6 0 0 1 12 0',
+  ],
+});

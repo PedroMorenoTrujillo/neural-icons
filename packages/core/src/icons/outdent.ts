@@ -8,6 +8,7 @@ export const iconOutdent = defineIcon({
     'text-outdent',
     'texto y creatividad',
     'reducir la sangría',
+    'list-indent-decrease',
   ],
   stroke: 'none',
   transform: 'translate(-0.3993 -0.3993) scale(0.0999969)',

@@ -9,6 +9,7 @@ export const iconIceCreamFilled = defineIcon({
     'cream',
     'comida y hostelería',
     'localizar una heladería',
+    'ice-cream-cone',
     'filled',
   ],
   variant: 'filled',

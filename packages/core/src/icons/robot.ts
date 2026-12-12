@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconRobot = defineIcon({
   name: 'robot',
   category: 'system',
-  tags: ['robot', 'desarrollo y datos', 'identificar un agente automatizado'],
+  tags: [
+    'robot',
+    'desarrollo y datos',
+    'identificar un agente automatizado',
+    'bot',
+  ],
   stroke: 'none',
   transform: 'translate(0.1481 1.2593) scale(0.0925926)',
   fillRule: 'nonzero',

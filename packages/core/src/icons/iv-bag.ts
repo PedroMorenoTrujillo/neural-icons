@@ -1,0 +1,22 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconIvBag = defineIcon({
+  name: 'iv-bag',
+  category: 'system',
+  tags: [
+    'iv-bag',
+    'intravenous',
+    'therapy',
+    'infusion',
+    'medicine',
+    'medication',
+    'system',
+    'lucide',
+  ],
+  transform: 'translate(-1 0) scale(1.00000)',
+  paths: [
+    'M12 18v2a2 2 0 0 0 2 2h6',
+    'M6 11c.72.5 1.44 1 3 1 3 0 3-2 6-2 1.56 0 2.28.5 3 1',
+    'M9.293 3c.453 0 .887-.18 1.207-.5s.754-.5 1.207-.5h.586c.453 0 .887.18 1.207.5s.754.5 1.207.5H16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z',
+  ],
+});

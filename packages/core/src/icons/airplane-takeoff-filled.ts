@@ -9,6 +9,7 @@ export const iconAirplaneTakeoffFilled = defineIcon({
     'takeoff',
     'viajes y transporte',
     'consultar salidas aéreas',
+    'plane-takeoff',
     'filled',
   ],
   variant: 'filled',

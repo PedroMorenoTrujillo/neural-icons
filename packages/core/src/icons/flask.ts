@@ -8,6 +8,7 @@ export const iconFlask = defineIcon({
     'testing',
     'interfaz de usuario',
     'identificar experimentos y pruebas',
+    'flask-conical',
   ],
   stroke: 'none',
   transform: 'translate(-0.8015 -0.4000) scale(0.1000000)',

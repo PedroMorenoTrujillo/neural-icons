@@ -9,6 +9,7 @@ export const iconSimCard = defineIcon({
     'card',
     'dispositivos y sonido',
     'gestionar una tarjeta sim',
+    'card-sim',
   ],
   stroke: 'none',
   transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',

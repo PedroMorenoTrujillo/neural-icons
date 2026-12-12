@@ -15,7 +15,7 @@ Browse the [icon catalog](https://icons.neuralui.org/) and [installation and usa
 
 The catalog offers outline and filled variants covering navigation, form controls, feedback, overlays, data tables, accounts, communication, files, commerce, media, and charts. Every family has an outline and filled variant. `paperclip` is canonical for attachment; `attach`, `attachment` and `file attachment` are search tags. `filter` is canonical for filtering; `funnel` is a search tag. Neither removed name is a public icon family. The NI-02 base catalog review is recorded in the [internal QA report](docs/qa/NI-02-CORE-DISTRIBUTION-AND-CATALOG-QA.md); the [NI-06 expansion report](docs/qa/NI-06-CATALOG-EXPANSION.md) covers the additional families. The visual language and source workflow are documented in [Iconography](docs/iconography.md); the complete generated list is in [Icon inventory](docs/icon-inventory.md).
 
-The catalog combines original Neural geometry with 248 credited Phosphor families. See [artwork credits](packages/core/THIRD-PARTY-NOTICES.md) for the upstream names and license.
+The catalog combines original Neural geometry with 248 credited Phosphor families and 1768 families adapted from Lucide. See the [Lucide mapping](docs/lucide-coverage.md) for existing equivalents and additions. See [artwork credits](packages/core/THIRD-PARTY-NOTICES.md) for the upstream names and license.
 
 ## Development
 
@@ -36,7 +36,7 @@ npx nx build angular
 npx nx run angular:verify-package
 ```
 
-`npm run generate:icons` converts the canonical geometry manifest into individual TypeScript modules, standalone SVG files, name/family types, and the inventory document. `npm run generate:variants` completes the filled companions before refreshing those artifacts. CI should use `npm run check:generated` to reject stale generated artifacts. The current catalog has 1072 entries: 536 each of `outline` and `filled`.
+`npm run generate:icons` converts the canonical geometry manifest into individual TypeScript modules, standalone SVG files, name/family types, and the inventory document. `npm run generate:variants` completes the filled companions before refreshing those artifacts. CI should use `npm run check:generated` to reject stale generated artifacts. The current catalog has 4608 entries, 2304 each of `outline` and `filled`.
 
 Every core build also depends on validation. Renamed/removed icons must not leave orphaned generated files; the generator reports these for manual review. Dependency installation uses normal peer resolution; see the [audit](docs/architecture-audit.md) for the verified tooling contract.
 
@@ -52,7 +52,7 @@ Prefer per-icon imports in product code:
 import { iconSearch } from '@neural-icons/core/icons/search';
 ```
 
-The Core root contains contracts/types and small helpers only; it exports no icon definitions. Import `@neural-icons/core/catalog` explicitly when all 1072 definitions are required. For one family with both variants, import its two per-icon subpaths.
+The Core root contains contracts/types and small helpers only; it exports no icon definitions. Import `@neural-icons/core/catalog` explicitly when all 4608 definitions are required. For one family with both variants, import its two per-icon subpaths.
 
 Angular 22 templates use the standalone component:
 
@@ -76,7 +76,7 @@ Labels are trimmed; empty or whitespace-only labels remain decorative. SVG asset
 
 ## Publishing
 
-This repository, its packages, and the SVG catalog are licensed under [MIT](LICENSE). Stable Core, Angular, React, and Vue releases are published under `latest` with the current catalog. Their versions are prepared together using `npm run release:prepare -- <version>`. The `next` tag remains on `0.0.1-next.2`.
+Neural Icons uses the [MIT license](LICENSE). The [Core license file](packages/core/LICENSE) also contains the upstream notices for Phosphor, Lucide and Feather. Retain the applicable notices when redistributing artwork. The `latest` npm tag identifies the stable releases of Core, Angular, React, and Vue. A development branch can contain icons that are not in those releases yet. Their versions are prepared together using `npm run release:prepare -- <version>`. The `next` tag remains on `0.0.1-next.2`.
 
 See [coordinated releases](docs/coordinated-releases.md) for the single Core tag, release checks, Core-first order, four npm trusted publishers and automatic showcase deployment.
 

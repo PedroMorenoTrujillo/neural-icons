@@ -9,6 +9,7 @@ export const iconPaintBrush = defineIcon({
     'brush',
     'texto y creatividad',
     'pintar con un pincel',
+    'paintbrush',
   ],
   stroke: 'none',
   transform: 'translate(1.2851 0.9282) scale(0.0892885)',

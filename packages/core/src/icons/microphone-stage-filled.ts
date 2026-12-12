@@ -9,6 +9,7 @@ export const iconMicrophoneStageFilled = defineIcon({
     'stage',
     'dispositivos y sonido',
     'identificar un micrófono de mano para actuaciones',
+    'mic-vocal',
     'filled',
   ],
   variant: 'filled',

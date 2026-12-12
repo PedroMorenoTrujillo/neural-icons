@@ -10,6 +10,7 @@ export const iconChatOff = defineIcon({
     'chat-slash',
     'comunicación y colaboración',
     'desactivar la conversación',
+    'message-circle-off',
   ],
   stroke: 'none',
   transform: 'translate(-0.3035 -1.0690) scale(0.0961210)',

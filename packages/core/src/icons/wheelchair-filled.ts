@@ -7,6 +7,7 @@ export const iconWheelchairFilled = defineIcon({
     'wheelchair',
     'interacción y accesibilidad',
     'acceso para sillas de ruedas',
+    'person-wheelchair',
     'filled',
   ],
   variant: 'filled',

@@ -10,6 +10,7 @@ export const iconShapeUnion = defineIcon({
     'unite',
     'interacción y accesibilidad',
     'combinar dos formas en una',
+    'squares-unite',
   ],
   stroke: 'none',
   transform: 'translate(0.5740 0.5740) scale(0.0892653)',

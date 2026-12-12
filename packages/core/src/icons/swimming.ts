@@ -8,6 +8,7 @@ export const iconSwimming = defineIcon({
     'person-simple-swim',
     'salud y actividad',
     'registrar natación',
+    'person-swimming',
   ],
   stroke: 'none',
   transform: 'translate(-1.3267 -1.3267) scale(0.1041147)',

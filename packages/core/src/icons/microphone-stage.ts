@@ -9,6 +9,7 @@ export const iconMicrophoneStage = defineIcon({
     'stage',
     'dispositivos y sonido',
     'identificar un micrófono de mano para actuaciones',
+    'mic-vocal',
   ],
   stroke: 'none',
   transform: 'translate(-0.2220 0.5196) scale(0.0925874)',

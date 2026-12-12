@@ -3,7 +3,13 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconTelevisionFilled = defineIcon({
   name: 'television-filled',
   category: 'media',
-  tags: ['television', 'dispositivos y sonido', 'ver televisión', 'filled'],
+  tags: [
+    'television',
+    'dispositivos y sonido',
+    'ver televisión',
+    'tv',
+    'filled',
+  ],
   variant: 'filled',
   stroke: 'none',
   transform: 'translate(-0.3077 0.8464) scale(0.0961538)',

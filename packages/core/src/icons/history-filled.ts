@@ -8,6 +8,7 @@ export const iconHistoryFilled = defineIcon({
     'changelog',
     'interfaz de usuario',
     'abrir el historial de cambios',
+    'rotate-ccw-clock',
     'filled',
   ],
   variant: 'filled',

@@ -10,6 +10,7 @@ export const iconHearingOff = defineIcon({
     'ear-slash',
     'interacción y accesibilidad',
     'audición desactivada',
+    'ear-off',
   ],
   stroke: 'none',
   transform: 'translate(0.5721 0.5727) scale(0.0892804)',

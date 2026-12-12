@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconBarbell = defineIcon({
   name: 'barbell',
   category: 'status',
-  tags: ['barbell', 'salud y actividad', 'registrar entrenamiento con pesas'],
+  tags: [
+    'barbell',
+    'salud y actividad',
+    'registrar entrenamiento con pesas',
+    'dumbbell',
+  ],
   stroke: 'none',
   transform: 'translate(2.0014 2.0014) scale(0.0781143)',
   fillRule: 'nonzero',

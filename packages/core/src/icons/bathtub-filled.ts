@@ -3,7 +3,13 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconBathtubFilled = defineIcon({
   name: 'bathtub-filled',
   category: 'system',
-  tags: ['bathtub', 'espacios y hogar', 'indicar baño con bañera', 'filled'],
+  tags: [
+    'bathtub',
+    'espacios y hogar',
+    'indicar baño con bañera',
+    'bath',
+    'filled',
+  ],
   variant: 'filled',
   stroke: 'none',
   transform: 'translate(1.3333 1.6667) scale(0.0833333)',

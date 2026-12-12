@@ -9,6 +9,7 @@ export const iconPenNib = defineIcon({
     'nib',
     'texto y creatividad',
     'dibujar con pluma vectorial',
+    'pen-tool',
   ],
   stroke: 'none',
   transform: 'translate(-0.9625 1.2600) scale(0.0925893)',

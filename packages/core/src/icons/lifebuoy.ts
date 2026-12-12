@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconLifebuoy = defineIcon({
   name: 'lifebuoy',
   category: 'status',
-  tags: ['lifebuoy', 'seguridad y estados', 'mostrar un punto de salvamento'],
+  tags: [
+    'lifebuoy',
+    'seguridad y estados',
+    'mostrar un punto de salvamento',
+    'life-buoy',
+  ],
   stroke: 'none',
   transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',
   fillRule: 'nonzero',

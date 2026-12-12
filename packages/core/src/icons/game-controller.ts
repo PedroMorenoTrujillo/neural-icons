@@ -9,6 +9,7 @@ export const iconGameController = defineIcon({
     'controller',
     'dispositivos y sonido',
     'usar un mando de juegos',
+    'gamepad-2',
   ],
   stroke: 'none',
   transform: 'translate(1.3321 1.3317) scale(0.0833461)',

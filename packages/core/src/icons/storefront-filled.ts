@@ -7,6 +7,7 @@ export const iconStorefrontFilled = defineIcon({
     'storefront',
     'compras y finanzas',
     'localizar una tienda física',
+    'store',
     'filled',
   ],
   variant: 'filled',

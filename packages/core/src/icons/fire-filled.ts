@@ -3,7 +3,7 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconFireFilled = defineIcon({
   name: 'fire-filled',
   category: 'status',
-  tags: ['fire', 'tiempo y energía', 'indicar fuego activo', 'filled'],
+  tags: ['fire', 'tiempo y energía', 'indicar fuego activo', 'flame', 'filled'],
   variant: 'filled',
   stroke: 'none',
   transform: 'translate(0.1481 0.5184) scale(0.0925933)',

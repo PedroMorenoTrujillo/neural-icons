@@ -1,0 +1,27 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconArrowsFromAxisDashedVertical = defineIcon({
+  name: 'arrows-from-axis-dashed-vertical',
+  category: 'navigation',
+  tags: [
+    'arrows-from-axis-dashed-vertical',
+    'unfold-horizontal',
+    'dashed',
+    'dotted',
+    'broken line',
+    'expand',
+    'unfold',
+    'navigation',
+    'lucide',
+  ],
+  paths: [
+    'M12 10V8',
+    'M12 16v-2',
+    'M12 22v-2',
+    'M12 4V2',
+    'm19 15 3-3-3-3',
+    'M22 12h-6',
+    'm5 15-3-3 3-3',
+    'M8 12H2',
+  ],
+});

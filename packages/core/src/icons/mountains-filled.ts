@@ -7,6 +7,7 @@ export const iconMountainsFilled = defineIcon({
     'mountains',
     'mapas y exterior',
     'identificar una zona de montaña',
+    'mountain',
     'filled',
   ],
   variant: 'filled',

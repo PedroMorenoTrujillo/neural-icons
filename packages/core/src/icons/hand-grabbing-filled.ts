@@ -9,6 +9,7 @@ export const iconHandGrabbingFilled = defineIcon({
     'grabbing',
     'interacción y accesibilidad',
     'agarrar y mover un objeto',
+    'hand-grab',
     'filled',
   ],
   variant: 'filled',

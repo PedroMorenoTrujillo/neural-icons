@@ -33,3 +33,7 @@ import { iconCheck } from '@neural-icons/core/icons/check';
 ```
 
 Usa la definición con el adaptador de tu framework o integra un SVG de `svg/`. Reserva `@neural-icons/core/catalog` para los casos que necesitan cargar el catálogo completo. Consulta el [catálogo](https://icons.neuralui.org/) y la [guía de instalación](https://icons.neuralui.org/guide/).
+
+## Artwork credits
+
+The package includes original Neural artwork and adaptations of Phosphor, Lucide and Feather icons. See [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md) and [LICENSE](./LICENSE) for attribution and redistribution terms.

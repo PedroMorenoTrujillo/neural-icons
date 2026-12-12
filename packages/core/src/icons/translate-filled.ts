@@ -7,6 +7,7 @@ export const iconTranslateFilled = defineIcon({
     'translate',
     'comunicación y colaboración',
     'traducir contenido',
+    'languages',
     'filled',
   ],
   variant: 'filled',

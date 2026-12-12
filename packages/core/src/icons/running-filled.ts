@@ -8,6 +8,7 @@ export const iconRunningFilled = defineIcon({
     'person-simple-run',
     'salud y actividad',
     'registrar una carrera',
+    'person-running',
     'filled',
   ],
   variant: 'filled',

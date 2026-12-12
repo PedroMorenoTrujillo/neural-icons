@@ -10,6 +10,7 @@ export const iconBrowserWindow = defineIcon({
     'panel',
     'interfaz de usuario',
     'mostrar una ventana con barra superior',
+    'app-window',
   ],
   stroke: 'none',
   transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',

@@ -8,6 +8,7 @@ export const iconRunning = defineIcon({
     'person-simple-run',
     'salud y actividad',
     'registrar una carrera',
+    'person-running',
   ],
   stroke: 'none',
   transform: 'translate(0.5153 -0.2222) scale(0.0925926)',

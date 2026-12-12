@@ -8,6 +8,7 @@ export const iconFlaskFilled = defineIcon({
     'testing',
     'interfaz de usuario',
     'identificar experimentos y pruebas',
+    'flask-conical',
     'filled',
   ],
   variant: 'filled',

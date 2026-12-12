@@ -3,7 +3,7 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconShareFilled = defineIcon({
   name: 'share-filled',
   category: 'action',
-  tags: ['share', 'action', 'export', 'filled'],
+  tags: ['share', 'action', 'export', 'share-2', 'filled'],
   paths: [
     'M17 2.5a3 3 0 1 0 0 6 3 3 0 1 0 0-6z',
     'M7 9a3 3 0 1 0 0 6 3 3 0 1 0 0-6z',

@@ -9,6 +9,7 @@ export const iconPaintBrushFilled = defineIcon({
     'brush',
     'texto y creatividad',
     'pintar con un pincel',
+    'paintbrush',
     'filled',
   ],
   variant: 'filled',

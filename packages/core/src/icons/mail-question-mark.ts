@@ -1,0 +1,24 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconMailQuestionMark = defineIcon({
+  name: 'mail-question-mark',
+  category: 'communication',
+  tags: [
+    'mail-question-mark',
+    'mail-question',
+    'email',
+    'message',
+    'letter',
+    'unread',
+    'help',
+    'communication',
+    'lucide',
+  ],
+  transform: 'translate(0 -1) scale(1.00000)',
+  paths: [
+    'M22 10.35V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12.3',
+    'm22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7',
+    'M20 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1',
+    'M20 22h.01',
+  ],
+});

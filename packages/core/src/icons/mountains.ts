@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconMountains = defineIcon({
   name: 'mountains',
   category: 'navigation',
-  tags: ['mountains', 'mapas y exterior', 'identificar una zona de montaña'],
+  tags: [
+    'mountains',
+    'mapas y exterior',
+    'identificar una zona de montaña',
+    'mountain',
+  ],
   stroke: 'none',
   transform: 'translate(2.0012 2.9380) scale(0.0781203)',
   fillRule: 'nonzero',

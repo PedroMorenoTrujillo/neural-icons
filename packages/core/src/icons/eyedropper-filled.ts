@@ -7,6 +7,7 @@ export const iconEyedropperFilled = defineIcon({
     'eyedropper',
     'texto y creatividad',
     'tomar una muestra de color',
+    'pipette',
     'filled',
   ],
   variant: 'filled',

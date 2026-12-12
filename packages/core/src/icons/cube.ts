@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconCube = defineIcon({
   name: 'cube',
   category: 'system',
-  tags: ['cube', 'desarrollo y datos', 'representar un objeto tridimensional'],
+  tags: [
+    'cube',
+    'desarrollo y datos',
+    'representar un objeto tridimensional',
+    'box',
+  ],
   stroke: 'none',
   transform: 'translate(0.5684 0.5693) scale(0.0893091)',
   fillRule: 'nonzero',

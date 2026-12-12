@@ -7,6 +7,7 @@ export const iconBasketFilled = defineIcon({
     'basket',
     'compras y finanzas',
     'identificar una cesta de compra',
+    'shopping-basket',
     'filled',
   ],
   variant: 'filled',

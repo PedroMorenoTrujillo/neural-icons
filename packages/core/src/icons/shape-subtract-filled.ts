@@ -9,6 +9,7 @@ export const iconShapeSubtractFilled = defineIcon({
     'subtract',
     'interacción y accesibilidad',
     'restar una forma a otra',
+    'squares-subtract',
     'filled',
   ],
   variant: 'filled',
