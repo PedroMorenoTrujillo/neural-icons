@@ -3,15 +3,15 @@ import { neuralIcons } from '../icons/index.js';
 import { defineIcon, NEURAL_ICON_VIEW_BOX } from './icon-definition.js';
 
 describe('Neural icon definitions', () => {
-  it('ships 536 complete outline/filled families', () => {
-    expect(neuralIcons).toHaveLength(1072);
-    expect(new Set(neuralIcons.map(({ name }) => name)).size).toBe(1072);
+  it('ships 2304 complete outline/filled families', () => {
+    expect(neuralIcons).toHaveLength(4608);
+    expect(new Set(neuralIcons.map(({ name }) => name)).size).toBe(4608);
     const outlines = neuralIcons.filter(({ variant }) => variant === 'outline');
     const filled = neuralIcons.filter(({ variant }) => variant === 'filled');
-    expect(outlines).toHaveLength(536);
-    expect(filled).toHaveLength(536);
+    expect(outlines).toHaveLength(2304);
+    expect(filled).toHaveLength(2304);
     const families = new Set(outlines.map(({ family }) => family));
-    expect(families.size).toBe(536);
+    expect(families.size).toBe(2304);
     expect(filled.every(({ family }) => families.has(family))).toBe(true);
   });
 
@@ -48,7 +48,7 @@ describe('Neural icon definitions', () => {
 
   it.each(neuralIcons)('$name has immutable, portable geometry', (icon) => {
     expect(icon.viewBox).toBe(NEURAL_ICON_VIEW_BOX);
-    expect(icon.name).toMatch(/^[a-z]+(?:-[a-z]+)*$/);
+    expect(icon.name).toMatch(/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/);
     expect(icon.family).toBe(
       icon.variant === 'filled' ? icon.name.replace(/-filled$/, '') : icon.name,
     );
@@ -111,12 +111,23 @@ describe('Neural icon definitions', () => {
       'arrow-down-left-filled',
       'hash-filled',
     ]);
+    const outlines = new Map(
+      neuralIcons.filter((icon) => icon.variant === 'outline')
+        .map((icon) => [icon.family, icon]),
+    );
     for (const icon of neuralIcons.filter(
       ({ variant }) => variant === 'filled',
     )) {
       if (strokedGlyphs.has(icon.name)) {
         expect(icon.stroke).toBe('currentColor');
+      }
+      if (icon.stroke === 'currentColor') {
         expect(icon.paths.length).toBeGreaterThan(0);
+        if (!strokedGlyphs.has(icon.name)) {
+          const outline = outlines.get(icon.family);
+          expect(icon.paths).toEqual(outline?.paths);
+          expect(icon.transform).toBe(outline?.transform);
+        }
         continue;
       }
       expect(icon.paths.every((path) => path.trim().endsWith('z'))).toBe(true);

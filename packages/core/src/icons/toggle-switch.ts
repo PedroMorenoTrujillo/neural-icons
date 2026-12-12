@@ -9,6 +9,7 @@ export const iconToggleSwitch = defineIcon({
     'switch',
     'interfaz de usuario',
     'activar un ajuste binario',
+    'toggle-right',
   ],
   stroke: 'none',
   transform: 'translate(1.3333 1.3333) scale(0.0833333)',

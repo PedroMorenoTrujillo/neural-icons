@@ -3,7 +3,13 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconIndent = defineIcon({
   name: 'indent',
   category: 'action',
-  tags: ['indent', 'text-indent', 'texto y creatividad', 'aumentar la sangría'],
+  tags: [
+    'indent',
+    'text-indent',
+    'texto y creatividad',
+    'aumentar la sangría',
+    'list-indent-increase',
+  ],
   stroke: 'none',
   transform: 'translate(-1.3326 -0.9159) scale(0.1041633)',
   fillRule: 'nonzero',

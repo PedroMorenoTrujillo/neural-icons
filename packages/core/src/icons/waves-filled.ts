@@ -3,7 +3,13 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconWavesFilled = defineIcon({
   name: 'waves-filled',
   category: 'status',
-  tags: ['waves', 'tiempo y energía', 'indicar oleaje', 'filled'],
+  tags: [
+    'waves',
+    'tiempo y energía',
+    'indicar oleaje',
+    'waves-horizontal',
+    'filled',
+  ],
   variant: 'filled',
   stroke: 'none',
   transform: 'translate(-1.3086 -1.3164) scale(0.1040341)',

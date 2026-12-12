@@ -7,6 +7,7 @@ export const iconGallery = defineIcon({
     'gallery',
     'interfaz de usuario',
     'abrir una colección de imágenes superpuestas',
+    'images',
   ],
   stroke: 'none',
   transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',

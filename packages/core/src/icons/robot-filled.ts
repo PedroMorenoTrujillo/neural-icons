@@ -7,6 +7,7 @@ export const iconRobotFilled = defineIcon({
     'robot',
     'desarrollo y datos',
     'identificar un agente automatizado',
+    'bot',
     'filled',
   ],
   variant: 'filled',

@@ -7,6 +7,7 @@ export const iconTrainFilled = defineIcon({
     'train',
     'viajes y transporte',
     'consultar un servicio ferroviario',
+    'train-front',
     'filled',
   ],
   variant: 'filled',

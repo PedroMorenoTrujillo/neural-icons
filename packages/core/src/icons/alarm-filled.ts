@@ -3,7 +3,13 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconAlarmFilled = defineIcon({
   name: 'alarm-filled',
   category: 'status',
-  tags: ['alarm', 'seguridad y estados', 'programar un despertador', 'filled'],
+  tags: [
+    'alarm',
+    'seguridad y estados',
+    'programar un despertador',
+    'alarm-clock',
+    'filled',
+  ],
   variant: 'filled',
   stroke: 'none',
   transform: 'translate(0.5716 0.5720) scale(0.0892828)',

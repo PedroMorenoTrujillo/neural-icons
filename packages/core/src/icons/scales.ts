@@ -7,6 +7,7 @@ export const iconScales = defineIcon({
     'scales',
     'compras y finanzas',
     'comparar pesos o representar justicia',
+    'scale',
   ],
   stroke: 'none',
   transform: 'translate(0.5714 0.5714) scale(0.0892856)',

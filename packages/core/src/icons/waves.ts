@@ -3,7 +3,7 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconWaves = defineIcon({
   name: 'waves',
   category: 'status',
-  tags: ['waves', 'tiempo y energía', 'indicar oleaje'],
+  tags: ['waves', 'tiempo y energía', 'indicar oleaje', 'waves-horizontal'],
   stroke: 'none',
   transform: 'translate(-1.3086 -1.3164) scale(0.1040341)',
   fillRule: 'nonzero',

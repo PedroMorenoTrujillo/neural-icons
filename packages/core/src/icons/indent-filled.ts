@@ -8,6 +8,7 @@ export const iconIndentFilled = defineIcon({
     'text-indent',
     'texto y creatividad',
     'aumentar la sangría',
+    'list-indent-increase',
     'filled',
   ],
   variant: 'filled',

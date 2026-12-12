@@ -1,0 +1,20 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconMessagesCircle = defineIcon({
+  name: 'messages-circle',
+  category: 'communication',
+  tags: [
+    'messages-circle',
+    'comment',
+    'chat',
+    'conversation',
+    'dialog',
+    'feedback',
+    'communication',
+    'lucide',
+  ],
+  paths: [
+    'M19.95 10.05a7 7 0 0 1 1.412 7.872 1 1 0 0 0-.058.787l.675 2.089a1 1 0 0 1-1.236 1.168l-2.155-.631a1 1 0 0 0-.745.06 7 7 0 0 1-7.793-1.445',
+    'M2.696 12.708a1 1 0 0 0-.058-.785 7 7 0 1 1 3.518 3.473 1 1 0 0 0-.744-.061l-2.155.63a1 1 0 0 1-1.236-1.167z',
+  ],
+});

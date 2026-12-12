@@ -7,6 +7,7 @@ export const iconBarbellFilled = defineIcon({
     'barbell',
     'salud y actividad',
     'registrar entrenamiento con pesas',
+    'dumbbell',
     'filled',
   ],
   variant: 'filled',

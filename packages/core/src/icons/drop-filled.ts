@@ -7,6 +7,7 @@ export const iconDropFilled = defineIcon({
     'drop',
     'tiempo y energía',
     'representar una gota de líquido',
+    'droplet',
     'filled',
   ],
   variant: 'filled',

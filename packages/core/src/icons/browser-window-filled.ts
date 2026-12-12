@@ -10,6 +10,7 @@ export const iconBrowserWindowFilled = defineIcon({
     'panel',
     'interfaz de usuario',
     'mostrar una ventana con barra superior',
+    'app-window',
     'filled',
   ],
   variant: 'filled',

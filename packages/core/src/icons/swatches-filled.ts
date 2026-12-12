@@ -7,6 +7,7 @@ export const iconSwatchesFilled = defineIcon({
     'swatches',
     'texto y creatividad',
     'abrir el muestrario de colores',
+    'swatch-book',
     'filled',
   ],
   variant: 'filled',

@@ -1,0 +1,26 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconSofaFilled = defineIcon({
+  name: 'sofa-filled',
+  category: 'system',
+  tags: [
+    'sofa',
+    'armchair',
+    'furniture',
+    'leisure',
+    'lounge',
+    'loveseat',
+    'system',
+    'lucide',
+    'filled',
+  ],
+  variant: 'filled',
+  paths: [
+    'M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3',
+    'M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z',
+    'M4 18v2',
+    'M20 18v2',
+    'M12 4v9',
+  ],
+  stroke: 'currentColor',
+});

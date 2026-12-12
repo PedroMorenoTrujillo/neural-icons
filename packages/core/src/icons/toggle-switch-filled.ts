@@ -9,6 +9,7 @@ export const iconToggleSwitchFilled = defineIcon({
     'switch',
     'interfaz de usuario',
     'activar un ajuste binario',
+    'toggle-right',
     'filled',
   ],
   variant: 'filled',

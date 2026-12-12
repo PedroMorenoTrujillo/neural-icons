@@ -27,6 +27,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const temporary = await mkdtemp(join(tmpdir(), 'neural-icons-package-check-'));
 const run = (file, args, cwd = temporary) =>
   execFileSync(file, args, {
+    // The Core pack manifest lists both variants of every family.
+    maxBuffer: 16 * 1024 * 1024,
     cwd,
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'pipe'],
@@ -265,6 +267,11 @@ try {
       'ONE ICON',
       `${imports(['search'])}\nconsole.log(iconSearch);`,
       ['search'],
+    ],
+    [
+      'NUMBERED FILLED ICON',
+      `${imports(['dice-6-filled'])}\nconsole.log(iconDice6Filled);`,
+      ['dice-6-filled'],
     ],
     [
       'ONE FAMILY WITH VARIANTS',

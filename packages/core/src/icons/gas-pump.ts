@@ -9,6 +9,7 @@ export const iconGasPump = defineIcon({
     'pump',
     'viajes y transporte',
     'localizar una gasolinera',
+    'fuel',
   ],
   stroke: 'none',
   transform: 'translate(-0.1429 0.5714) scale(0.0892856)',

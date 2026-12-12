@@ -10,6 +10,7 @@ export const iconShapeUnionFilled = defineIcon({
     'unite',
     'interacción y accesibilidad',
     'combinar dos formas en una',
+    'squares-unite',
     'filled',
   ],
   variant: 'filled',

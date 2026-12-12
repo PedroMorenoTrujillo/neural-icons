@@ -7,6 +7,7 @@ export const iconWheelchair = defineIcon({
     'wheelchair',
     'interacción y accesibilidad',
     'acceso para sillas de ruedas',
+    'person-wheelchair',
   ],
   stroke: 'none',
   transform: 'translate(-1.7042 0.5208) scale(0.0925828)',

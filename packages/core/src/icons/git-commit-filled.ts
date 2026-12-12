@@ -3,7 +3,13 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconGitCommitFilled = defineIcon({
   name: 'git-commit-filled',
   category: 'system',
-  tags: ['commit', 'revision', 'version control', 'filled'],
+  tags: [
+    'commit',
+    'revision',
+    'version control',
+    'git-commit-horizontal',
+    'filled',
+  ],
   paths: [
     'M3 10.875h6v2.25H3z',
     'M15 10.875h6v2.25h-6z',

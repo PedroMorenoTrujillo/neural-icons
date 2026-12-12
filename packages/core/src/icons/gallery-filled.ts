@@ -7,6 +7,7 @@ export const iconGalleryFilled = defineIcon({
     'gallery',
     'interfaz de usuario',
     'abrir una colección de imágenes superpuestas',
+    'images',
     'filled',
   ],
   variant: 'filled',

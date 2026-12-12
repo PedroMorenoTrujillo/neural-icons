@@ -1,0 +1,24 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconEngine = defineIcon({
+  name: 'engine',
+  category: 'system',
+  tags: [
+    'engine',
+    'vehicle',
+    'power',
+    'energy',
+    'drive',
+    'repair',
+    'system',
+    'lucide',
+  ],
+  transform: 'translate(0 0.5) scale(1.00000)',
+  paths: [
+    'M10 3h6',
+    'M13 3v4',
+    'M2 10v6',
+    'M2 13h4',
+    'M6 16a2 2 0 0 0 2 2h1a2 2 0 0 1 1.6.8l.3.4a2 2 0 0 0 1.6.8h2.264a2 2 0 0 0 1.789-1.106l1.67-3.341a1 1 0 0 1 .895-.553H21a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1h-3.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 7h-4a1 1 0 0 0-.8.4l-.9 1.2a1 1 0 0 1-.8.4H7a1 1 0 0 0-1 1z',
+  ],
+});

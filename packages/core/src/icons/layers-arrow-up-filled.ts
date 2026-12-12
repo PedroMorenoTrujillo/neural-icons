@@ -1,0 +1,25 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconLayersArrowUpFilled = defineIcon({
+  name: 'layers-arrow-up-filled',
+  category: 'system',
+  tags: [
+    'layers-arrow-up',
+    'stack',
+    'pile',
+    'pages',
+    'sheets',
+    'paperwork',
+    'system',
+    'lucide',
+    'filled',
+  ],
+  variant: 'filled',
+  paths: [
+    'M12 12V2',
+    'M2 17.002a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92',
+    'M7.674 8.774 2.58 11.09a1 1 0 0 0 0 1.822l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.078-2.308',
+    'm9 5 3-3 3 3',
+  ],
+  stroke: 'currentColor',
+});

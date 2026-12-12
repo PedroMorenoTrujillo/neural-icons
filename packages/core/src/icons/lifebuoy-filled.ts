@@ -7,6 +7,7 @@ export const iconLifebuoyFilled = defineIcon({
     'lifebuoy',
     'seguridad y estados',
     'mostrar un punto de salvamento',
+    'life-buoy',
     'filled',
   ],
   variant: 'filled',

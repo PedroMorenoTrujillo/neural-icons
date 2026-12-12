@@ -156,8 +156,8 @@ describe('NeuIcon', () => {
     app.unmount();
   });
 
-  it('renders all 1072 Core glyphs with unchanged paths', async () => {
-    expect(neuralIcons).toHaveLength(1072);
+  it('renders all 4608 Core glyphs with unchanged paths', async () => {
+    expect(neuralIcons).toHaveLength(4608);
     for (const icon of neuralIcons) {
       const definition: NeuralIconDefinition = icon;
       const node = svg(await markup(definition));

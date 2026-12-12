@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconTrain = defineIcon({
   name: 'train',
   category: 'navigation',
-  tags: ['train', 'viajes y transporte', 'consultar un servicio ferroviario'],
+  tags: [
+    'train',
+    'viajes y transporte',
+    'consultar un servicio ferroviario',
+    'train-front',
+  ],
   stroke: 'none',
   transform: 'translate(0.5714 -0.1429) scale(0.0892857)',
   fillRule: 'nonzero',

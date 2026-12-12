@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconBasket = defineIcon({
   name: 'basket',
   category: 'commerce',
-  tags: ['basket', 'compras y finanzas', 'identificar una cesta de compra'],
+  tags: [
+    'basket',
+    'compras y finanzas',
+    'identificar una cesta de compra',
+    'shopping-basket',
+  ],
   stroke: 'none',
   transform: 'translate(0.5715 1.6419) scale(0.0892853)',
   fillRule: 'nonzero',

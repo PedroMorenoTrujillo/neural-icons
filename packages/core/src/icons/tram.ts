@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconTram = defineIcon({
   name: 'tram',
   category: 'navigation',
-  tags: ['tram', 'viajes y transporte', 'consultar la línea de tranvía'],
+  tags: [
+    'tram',
+    'viajes y transporte',
+    'consultar la línea de tranvía',
+    'tram-front',
+  ],
   stroke: 'none',
   transform: 'translate(1.3333 1.3333) scale(0.0833333)',
   fillRule: 'nonzero',

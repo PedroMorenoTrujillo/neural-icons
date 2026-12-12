@@ -1,0 +1,12 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconVote = defineIcon({
+  name: 'vote',
+  category: 'system',
+  tags: ['vote', 'poll', 'ballot', 'political', 'social', 'system', 'lucide'],
+  paths: [
+    'm9 12 2 2 4-4',
+    'M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5z',
+    'M22 19H2',
+  ],
+});

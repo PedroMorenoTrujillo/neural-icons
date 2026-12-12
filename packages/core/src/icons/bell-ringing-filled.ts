@@ -9,6 +9,7 @@ export const iconBellRingingFilled = defineIcon({
     'ringing',
     'seguridad y estados',
     'indicar una alerta que está sonando',
+    'bell-ring',
     'filled',
   ],
   variant: 'filled',

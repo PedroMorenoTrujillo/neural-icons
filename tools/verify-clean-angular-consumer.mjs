@@ -26,6 +26,8 @@ const versions = Object.fromEntries(
 );
 const run = (file, args, cwd = directory) =>
   execFileSync(file, args, {
+    // The Core pack manifest lists both variants of every family.
+    maxBuffer: 16 * 1024 * 1024,
     cwd,
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'pipe'],

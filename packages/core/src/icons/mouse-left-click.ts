@@ -10,6 +10,7 @@ export const iconMouseLeftClick = defineIcon({
     'click',
     'dispositivos y sonido',
     'indicar clic primario',
+    'mouse-left',
   ],
   stroke: 'none',
   transform: 'translate(0.5714 0.5714) scale(0.0892857)',

@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconSwatches = defineIcon({
   name: 'swatches',
   category: 'action',
-  tags: ['swatches', 'texto y creatividad', 'abrir el muestrario de colores'],
+  tags: [
+    'swatches',
+    'texto y creatividad',
+    'abrir el muestrario de colores',
+    'swatch-book',
+  ],
   stroke: 'none',
   transform: 'translate(-1.0722 0.4639) scale(0.0961341)',
   fillRule: 'nonzero',

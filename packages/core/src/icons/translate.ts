@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconTranslate = defineIcon({
   name: 'translate',
   category: 'communication',
-  tags: ['translate', 'comunicación y colaboración', 'traducir contenido'],
+  tags: [
+    'translate',
+    'comunicación y colaboración',
+    'traducir contenido',
+    'languages',
+  ],
   stroke: 'none',
   transform: 'translate(-0.1429 0.9284) scale(0.0892874)',
   fillRule: 'nonzero',

@@ -3,7 +3,12 @@ import { defineIcon } from '../lib/icon-definition.js';
 export const iconEyedropper = defineIcon({
   name: 'eyedropper',
   category: 'action',
-  tags: ['eyedropper', 'texto y creatividad', 'tomar una muestra de color'],
+  tags: [
+    'eyedropper',
+    'texto y creatividad',
+    'tomar una muestra de color',
+    'pipette',
+  ],
   stroke: 'none',
   transform: 'translate(-1.3292 -1.3306) scale(0.1041458)',
   fillRule: 'nonzero',

@@ -30,9 +30,9 @@ const allowedCategories = new Set([
 ]);
 const pathCharacters = /^[0-9a-zA-Z.,+\-\s]+$/;
 
-if (specs.length < 30 || specs.length > 1072) {
+if (specs.length !== 4608) {
   errors.push(
-    `Expected a focused catalog of 30–1072 icons, found ${specs.length}.`,
+    `Expected 4608 icons, found ${specs.length}.`,
   );
 }
 
@@ -106,7 +106,7 @@ for (const icon of specs) {
   }
   if (
     typeof icon.name !== 'string' ||
-    !/^[a-z]+(?:-[a-z]+)*$/.test(icon.name)
+    !/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/.test(icon.name)
   ) {
     errors.push(`${String(icon.name)}: names must be lowercase kebab-case.`);
     continue;

@@ -22,6 +22,8 @@ const git = (args) =>
   execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
 const npm = (args) =>
   execFileSync('npm', args, {
+    // The Core pack manifest lists both variants of every family.
+    maxBuffer: 16 * 1024 * 1024,
     cwd: root,
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'inherit'],

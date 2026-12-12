@@ -10,6 +10,7 @@ export const iconMouseRightClickFilled = defineIcon({
     'click',
     'dispositivos y sonido',
     'indicar clic secundario',
+    'mouse-right',
     'filled',
   ],
   variant: 'filled',

@@ -8,6 +8,7 @@ export const iconOutdentFilled = defineIcon({
     'text-outdent',
     'texto y creatividad',
     'reducir la sangría',
+    'list-indent-decrease',
     'filled',
   ],
   variant: 'filled',

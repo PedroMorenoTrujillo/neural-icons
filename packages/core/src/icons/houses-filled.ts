@@ -1,0 +1,25 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconHousesFilled = defineIcon({
+  name: 'houses-filled',
+  category: 'system',
+  tags: [
+    'houses',
+    'homes',
+    'housing',
+    'estate',
+    'living',
+    'buildings',
+    'system',
+    'lucide',
+    'filled',
+  ],
+  transform: 'translate(0.045 -0.09) scale(1.00000)',
+  variant: 'filled',
+  paths: [
+    'm12.681 4.24.834-.715a1.45 1.45 0 0 1 1.88 0l5.09 4.364A1.45 1.45 0 0 1 21 9v6.546a1.45 1.45 0 0 1-1 1.381',
+    'M15.485 11.889A1.45 1.45 0 0 1 16 13v6.546A1.454 1.454 0 0 1 14.546 21H4.364a1.454 1.454 0 0 1-1.454-1.454V13a1.45 1.45 0 0 1 .515-1.111l5.09-4.364a1.45 1.45 0 0 1 1.88 0z',
+    'M7.41 20.546v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4',
+  ],
+  stroke: 'currentColor',
+});
