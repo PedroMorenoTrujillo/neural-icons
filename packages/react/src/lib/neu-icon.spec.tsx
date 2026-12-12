@@ -138,11 +138,20 @@ describe('NeuIcon', () => {
     });
   });
 
-  it('renders all 536 Core definitions without changing their paths', () => {
-    expect(neuralIcons).toHaveLength(536);
+  it('renders all 1072 Core definitions without changing their paths', () => {
+    expect(neuralIcons).toHaveLength(1072);
     for (const icon of neuralIcons) {
       const definition: NeuralIconDefinition = icon;
       const node = svg(renderToStaticMarkup(<NeuIcon icon={icon} />));
+      if (definition.elements) {
+        expect(
+          Array.from(
+            node.querySelectorAll('path,rect,circle'),
+            (el) => el.tagName,
+          ),
+        ).toEqual(definition.elements.map((el) => el.tag));
+        continue;
+      }
       const expected =
         definition.variant === 'filled' &&
         definition.stroke !== 'currentColor' &&

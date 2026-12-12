@@ -1,0 +1,21 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconSteeringWheelFilled = defineIcon({
+  name: 'steering-wheel-filled',
+  category: 'navigation',
+  tags: [
+    'steering-wheel',
+    'steering',
+    'wheel',
+    'viajes y transporte',
+    'identificar la conducción de un vehículo',
+    'filled',
+  ],
+  variant: 'filled',
+  stroke: 'none',
+  transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',
+  fillRule: 'nonzero',
+  paths: [
+    'M128 24a104 104 0 1 0 104 104A104.11 104.11 0 0 0 128 24M49.63 168h40.82l17 45.58A88.35 88.35 0 0 1 49.63 168M128 156a16 16 0 1 1 16-16a16 16 0 0 1-16 16m20.46 57.59L165.55 168h40.82a88.34 88.34 0 0 1-57.91 45.59M128 96a136.38 136.38 0 0 0-88 32.33V128a88 88 0 0 1 176 0v.33A136.38 136.38 0 0 0 128 96z',
+  ],
+});

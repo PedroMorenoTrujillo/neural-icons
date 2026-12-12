@@ -24,18 +24,12 @@ import { NEURAL_ICON_REGISTRATIONS } from './provide-neural-icons';
         [attr.width]="cssSize()"
         [attr.height]="cssSize()"
         [attr.viewBox]="definition.viewBox"
-        [attr.fill]="
-          definition.variant === 'filled' && canFill() ? 'currentColor' : 'none'
-        "
-        [attr.stroke]="
-          definition.variant === 'filled'
-            ? (definition.stroke ?? 'currentColor')
-            : 'currentColor'
-        "
+        [attr.fill]="canFill() ? 'currentColor' : 'none'"
+        [attr.stroke]="definition.stroke ?? 'currentColor'"
         [attr.stroke-width]="
           definition.variant === 'filled' ? filledStrokeWidth() : strokeWidth()
         "
-        fill-rule="evenodd"
+        [attr.fill-rule]="definition.fillRule ?? 'evenodd'"
         clip-rule="evenodd"
         stroke-linecap="round"
         stroke-linejoin="round"
@@ -44,15 +38,42 @@ import { NEURAL_ICON_REGISTRATIONS } from './provide-neural-icons';
         [attr.aria-label]="accessibleLabel()"
         [attr.aria-hidden]="accessibleLabel() ? null : 'true'"
       >
-        @if (
-          definition.variant === 'filled' &&
-          canFill() &&
-          !definition.separatePaths
-        ) {
-          <path [attr.d]="definition.paths.join(' ')" />
+        @if (definition.elements; as elements) {
+          @for (el of elements; track $index) {
+            <g
+              [attr.fill]="el.fill"
+              [attr.stroke]="el.stroke"
+              [attr.stroke-width]="el.strokeWidth"
+              [attr.stroke-linecap]="el.linecap ?? 'butt'"
+              [attr.fill-rule]="el.fillRule ?? 'nonzero'"
+            >
+              @switch (el.tag) {
+                @case ('circle') {
+                  <circle [attr.cx]="el.cx" [attr.cy]="el.cy" [attr.r]="el.r" />
+                }
+                @case ('rect') {
+                  <rect
+                    [attr.x]="el.x"
+                    [attr.y]="el.y"
+                    [attr.width]="el.width"
+                    [attr.height]="el.height"
+                    [attr.rx]="el.rx"
+                  />
+                }
+                @case ('path') {
+                  <path [attr.d]="el.d" />
+                }
+              }
+            </g>
+          }
+        } @else if (canFill() && !definition.separatePaths) {
+          <path
+            [attr.transform]="definition.transform"
+            [attr.d]="definition.paths.join(' ')"
+          />
         } @else {
           @for (path of definition.paths; track $index) {
-            <path [attr.d]="path" />
+            <path [attr.transform]="definition.transform" [attr.d]="path" />
           }
         }
       </svg>
@@ -120,6 +141,7 @@ export class NeuralIcon {
     const icon = this.resolvedIcon();
     return (
       !!icon &&
+      (icon.variant === 'filled' || icon.stroke === 'none') &&
       icon.stroke !== 'currentColor' &&
       icon.paths.every((path) => path.trim().endsWith('z'))
     );

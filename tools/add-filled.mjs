@@ -503,7 +503,8 @@ const filledOverrides = {
 const filled = outlines.map((icon) => {
   const name = `${icon.name}-filled`;
   const existingFilled = existing.find((candidate) => candidate.name === name);
-  const override = filledOverrides[icon.name] ?? existingFilled?.paths;
+  if (existingFilled) return existingFilled;
+  const override = filledOverrides[icon.name];
   if (!override)
     throw new Error(`Missing authored Filled geometry: ${icon.name}`);
 
@@ -518,8 +519,11 @@ const filled = outlines.map((icon) => {
   };
 });
 
-const nonFilled = existing.filter((icon) => icon.variant !== 'filled');
-const next = [...nonFilled, ...filled];
+const existingNames = new Set(existing.map((icon) => icon.name));
+const next = [
+  ...existing,
+  ...filled.filter((icon) => !existingNames.has(icon.name)),
+];
 
 await writeFile(manifestPath, `${JSON.stringify(next, null, 2)}\n`);
 console.log(`Generated ${filled.length} filled icon specifications.`);

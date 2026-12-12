@@ -1,0 +1,19 @@
+import { defineIcon } from '../lib/icon-definition.js';
+
+export const iconAmbulanceFilled = defineIcon({
+  name: 'ambulance-filled',
+  category: 'navigation',
+  tags: [
+    'ambulance',
+    'viajes y transporte',
+    'localizar transporte sanitario',
+    'filled',
+  ],
+  variant: 'filled',
+  stroke: 'none',
+  transform: 'translate(0.6667 0.3307) scale(0.0833333)',
+  fillRule: 'nonzero',
+  paths: [
+    'm255.43 117l-14-35a15.93 15.93 0 0 0-14.85-10H192v-8a8 8 0 0 0-8-8H32a16 16 0 0 0-16 16v112a16 16 0 0 0 16 16h17a32 32 0 0 0 62 0h50a32 32 0 0 0 62 0h17a16 16 0 0 0 16-16v-64a7.9 7.9 0 0 0-.57-3M80 208a16 16 0 1 1 16-16a16 16 0 0 1-16 16m56-80h-16v16a8 8 0 0 1-16 0v-16H88a8 8 0 0 1 0-16h16V96a8 8 0 0 1 16 0v16h16a8 8 0 0 1 0 16m56 80a16 16 0 1 1 16-16a16 16 0 0 1-16 16m0-96V88h34.58l9.6 24z',
+  ],
+});

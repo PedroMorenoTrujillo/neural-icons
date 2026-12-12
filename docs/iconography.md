@@ -45,3 +45,7 @@ Review generated SVGs at 16, 20, 24, and 32 pixels, in both light and dark conte
 4. Name, category, and at least two search tags are present.
 5. Generation, validation, unit tests, package builds, and the showcase build pass.
 6. A reviewer confirms the path was created from the Neural specification rather than copied.
+
+## Approved catalog expansion
+
+The 248 Phosphor families listed in the [Core artwork credits](../packages/core/THIRD-PARTY-NOTICES.md) preserve their approved Regular and Fill artwork under MIT. Their outline silhouettes are closed paths. Both variants use the same transform into the Neural viewport. A small number of original drawings retain SVG circles and rectangles for exact small-size rendering.
