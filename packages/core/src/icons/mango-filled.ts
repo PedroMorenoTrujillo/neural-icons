@@ -16,8 +16,7 @@ export const iconMangoFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'm17 6 3-3',
-    'M7 22a4 4 0 0 1-2.62-7.023A2 2 0 0 0 5 13.383V10a8 8 0 1 1 16 0A12 12 0 0 1 9 22z',
+    'M3 13C4 3 12 6 20 2C26 14 14 25 6 21Q2 19 3 13zM6 15H8Q8 11 12 10V8Q6 9 6 15z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

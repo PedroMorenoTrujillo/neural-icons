@@ -13,5 +13,5 @@ export const iconFishSymbol = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M2 16s9-15 20-4C11 23 2 8 2 8'],
+  paths: ['M3 6Q14 21 21 12Q14 3 3 18'],
 });

@@ -104,3 +104,7 @@ Pedro approved batches 05 and 06. The audit now guards all 1,229 approved pairs 
 ## Batch 08
 
 116 more pairs, 1478 cumulative. Drawing tools, communication, ports and shopping. Trimmed the spline at the nodes, cleared the vault spokes and differentiated the link motifs. Chromium 1,160 samples and isolated Core package validation across all 2,956 changed glyphs passed.
+
+## Batch 09
+
+104 more pairs, 1582 cumulative. Food, kitchen, plants and outdoors. Reduced the candy wrapper, cleared the wave between cake layers and improved clover and campsite separation. Chromium passed 1,040 samples on the adjusted artwork. Consumer verified 3,164 granular modules and glyph identities.

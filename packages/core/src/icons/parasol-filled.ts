@@ -14,12 +14,9 @@ export const iconParasolFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0.002 0.504) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M12.5 11.134 18.196 21',
-    'M20.425 5.299a10 10 0 0 0-16.941 9.78c.183.563.843.774 1.355.478L20.16 6.711c.512-.296.66-.973.264-1.413',
-    'M21 21H3',
+    'M1.5 12C3 1 21 1 22.5 12L13.25 12L13.25 19L16 19Q17 19 17 20L17 21Q17 22 16 22L8 22Q7 22 7 21L7 20Q7 19 8 19L10.75 19L10.75 12L1.5 12zM9 10Q10.5 5.5 12 5.5Q13.5 5.5 15 10L9 10z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

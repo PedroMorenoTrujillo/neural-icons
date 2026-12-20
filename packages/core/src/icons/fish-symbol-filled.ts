@@ -15,6 +15,8 @@ export const iconFishSymbolFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M2 16s9-15 20-4C11 23 2 8 2 8'],
-  stroke: 'currentColor',
+  paths: [
+    'M3 4L7 9C13 4 19 6 22 12C19 18 13 20 7 15L3 20L1 18L5 12L1 6zM9 12Q15 18 19 12Q15 6 9 12z',
+  ],
+  stroke: 'none',
 });

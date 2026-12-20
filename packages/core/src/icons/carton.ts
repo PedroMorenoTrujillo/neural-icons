@@ -13,8 +13,5 @@ export const iconCarton = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M13 22V10a2 2 0 0 1 .539-1.367L16 6H8L5.539 8.633A2 2 0 0 0 5 10v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-.539-1.367L16 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3',
-    'M5 10h8',
-  ],
+  paths: ['M5 8L8 4V3H17V5L20 9V21H5zM5 9H20M12 9L15 5L18 9M12 9V21'],
 });

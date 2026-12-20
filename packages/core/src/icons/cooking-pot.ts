@@ -10,10 +10,5 @@ export const iconCookingPot = defineIcon({
     'comida y hostelería',
     'identificar cocina preparada',
   ],
-  stroke: 'none',
-  transform: 'translate(1.9996 3.2498) scale(0.0781265)',
-  fillRule: 'nonzero',
-  paths: [
-    'M88 48V16a8 8 0 0 1 16 0v32a8 8 0 0 1-16 0m40 8a8 8 0 0 0 8-8V16a8 8 0 0 0-16 0v32a8 8 0 0 0 8 8m32 0a8 8 0 0 0 8-8V16a8 8 0 0 0-16 0v32a8 8 0 0 0 8 8m92.8 46.4L224 124v60a32 32 0 0 1-32 32H64a32 32 0 0 1-32-32v-60L3.2 102.4a8 8 0 0 1 9.6-12.8L32 104V80a8 8 0 0 1 8-8h176a8 8 0 0 1 8 8v24l19.2-14.4a8 8 0 0 1 9.6 12.8M208 88H48v96a16 16 0 0 0 16 16h128a16 16 0 0 0 16-16z',
-  ],
+  paths: ['M5 10H19V18Q19 21 16 21H8Q5 21 5 18zM3 10H21M5 6H19M10 6V3H14V6'],
 });

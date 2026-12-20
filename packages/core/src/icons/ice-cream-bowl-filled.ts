@@ -17,9 +17,7 @@ export const iconIceCreamBowlFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M12 17c5 0 8-2.69 8-6H4c0 3.31 3 6 8 6m-4 4h8m-4-3v3M5.14 11a3.5 3.5 0 1 1 6.71 0',
-    'M12.14 11a3.5 3.5 0 1 1 6.71 0',
-    'M15.5 6.5a3.5 3.5 0 1 0-7 0',
+    'M2 10H22Q21 19 12 19T2 10zM8 20H16V22H8zM3 8Q4 4 8 5Q12 -1 16 5Q20 4 21 8z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

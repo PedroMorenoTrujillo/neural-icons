@@ -13,8 +13,5 @@ export const iconMango = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'm17 6 3-3',
-    'M7 22a4 4 0 0 1-2.62-7.023A2 2 0 0 0 5 13.383V10a8 8 0 1 1 16 0A12 12 0 0 1 9 22z',
-  ],
+  paths: ['M4 13C5 3 12 7 19 3C25 14 14 23 7 20Q3 18 4 13zM8 15Q7 11 11 10'],
 });

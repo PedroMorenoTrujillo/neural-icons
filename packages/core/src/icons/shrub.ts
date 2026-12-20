@@ -12,10 +12,7 @@ export const iconShrub = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0.023 -0.5) scale(1.00000)',
   paths: [
-    'M12 22v-5.172a2 2 0 0 0-.586-1.414L9.5 13.5',
-    'M14.5 14.5 12 17',
-    'M17 8.8A6 6 0 0 1 13.8 20H10A6.5 6.5 0 0 1 7 8a5 5 0 0 1 10 0z',
+    'M8 19Q1 19 3 13Q3 10 6 10C5 2 19 2 18 10Q21 10 21 14Q21 19 16 19zM12 19V11M8 13L12 16L16 13',
   ],
 });
