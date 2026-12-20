@@ -13,11 +13,5 @@ export const iconListCollapse = defineIcon({
     'file',
     'lucide',
   ],
-  paths: [
-    'M10 5h11',
-    'M10 12h11',
-    'M10 19h11',
-    'm3 10 3-3-3-3',
-    'm3 20 3-3-3-3',
-  ],
+  paths: ['M3 4H21M3 20H21M11 12H21M3 9L6 12L3 15'],
 });

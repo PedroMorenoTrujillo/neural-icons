@@ -14,12 +14,6 @@ export const iconNotepadText = defineIcon({
     'lucide',
   ],
   paths: [
-    'M8 2v4',
-    'M12 2v4',
-    'M16 2v4',
-    'M6 4H18a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H6a2 2 0 0 1 -2 -2V6a2 2 0 0 1 2 -2z',
-    'M8 10h6',
-    'M8 14h8',
-    'M8 18h5',
+    'M6 5H18q2 0 2 2v12q0 2 -2 2h-12q-2 0 -2 -2v-12q0 -2 2 -2zM8 3V7M12 3V7M16 3V7M8 11H16M8 15H13',
   ],
 });

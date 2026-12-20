@@ -57,10 +57,12 @@ for (const icon of baseline) {
   if (!historical.has(key)) historical.set(key, []);
   historical.get(key).push(icon.name);
 }
+const approvedIcons = indexed(snapshot('80cf3ed'));
 const fresh = new Set();
 for (const icon of current) {
   const { name, paths, stroke, fillRule, transform, elements, separatePaths, ...meta } = icon;
   const previous = base.get(name);
+  if (['01','02','03','04'].includes(batch.get(family(name)))) assert.deepEqual(icon, approvedIcons.get(name), name);
   if (!batch.has(family(name))) {
     assert.deepEqual(icon, previous, name);
     continue;
@@ -88,7 +90,8 @@ for (const name of [...base.keys()].filter(n => n === family(n)).sort()) {
   const credit = credits.get(name) ?? 'unlisted';
   const special = brandReview.has(name) || credit === 'Lucide legacy';
   if (special || pre.has(name)) assert.ok(!batch.has(name), name);
-  const status = batch.has(name) ? 'redrawn-awaiting-review' : special ? 'separate-review'
+  const approved = ['01','02','03','04'].includes(batch.get(name));
+  const status = approved ? 'redrawn-approved' : batch.has(name) ? 'redrawn-awaiting-review' : special ? 'separate-review'
     : pre.has(name) ? 'outside-batches' : 'pending';
   const matches = pair.flatMap(n => historical.get(shape(base.get(n))).filter(m => family(m) !== name));
   if (!credits.has(name) && matches.some(m => credits.has(family(m)))) crossCredit++;

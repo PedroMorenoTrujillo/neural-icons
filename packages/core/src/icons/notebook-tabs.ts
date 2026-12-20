@@ -13,16 +13,7 @@ export const iconNotebookTabs = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(1 0) scale(1.00000)',
   paths: [
-    'M2 6h4',
-    'M2 10h4',
-    'M2 14h4',
-    'M2 18h4',
-    'M6 2H18a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H6a2 2 0 0 1 -2 -2V4a2 2 0 0 1 2 -2z',
-    'M15 2v20',
-    'M15 7h5',
-    'M15 12h5',
-    'M15 17h5',
+    'M7 3H18q2 0 2 2v14q0 2 -2 2h-11q-2 0 -2 -2v-14q0 -2 2 -2zM3 7H7M3 12H7M3 17H7M17 3V21M17 9H20M17 15H20',
   ],
 });

@@ -16,11 +16,7 @@ export const iconListCollapseFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M10 5h11',
-    'M10 12h11',
-    'M10 19h11',
-    'm3 10 3-3-3-3',
-    'm3 20 3-3-3-3',
+    'M2 3 22 3 22 5.5 2 5.5zM2 18.5 22 18.5 22 21 2 21zM10 10.75 22 10.75 22 13.25 10 13.25zM2.13 8.72L3.565 7.285L8.28 12L3.565 16.715L2.13 15.28L5.41 12L2.13 8.72z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

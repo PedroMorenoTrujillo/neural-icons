@@ -13,6 +13,5 @@ export const iconListFilterPlus = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0 1.5) scale(1.00000)',
-  paths: ['M12 5H2', 'M6 12h12', 'M9 19h6', 'M16 5h6', 'M19 8V2'],
+  paths: ['M3 5H21M5 11H15M7 17H10M18 14V20M15 17H21'],
 });

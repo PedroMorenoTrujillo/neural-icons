@@ -4,8 +4,9 @@ export const iconReplyFilled = defineIcon({
   name: 'reply-filled',
   category: 'communication',
   tags: ['reply', 'email', 'communication', 'lucide', 'filled'],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   variant: 'filled',
-  paths: ['M20 18v-2a4 4 0 0 0-4-4H4', 'm9 17-5-5 5-5'],
-  stroke: 'currentColor',
+  paths: [
+    'M2.55 10.88L10.65 4.16L10.65 9.2Q21.45 8.64 20.775 17.6Q17.4 12.28 10.65 12.56L10.65 17.6L2.55 10.88z',
+  ],
+  stroke: 'none',
 });

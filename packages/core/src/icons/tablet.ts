@@ -14,7 +14,6 @@ export const iconTablet = defineIcon({
     'lucide',
   ],
   paths: [
-    'M6 2H18a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H6a2 2 0 0 1 -2 -2V4a2 2 0 0 1 2 -2z',
-    'M12 18L12.01 18',
+    'M6.5 3H17.5q2 0 2 2v14q0 2 -2 2h-11q-2 0 -2 -2v-14q0 -2 2 -2zM11 17.75H13',
   ],
 });

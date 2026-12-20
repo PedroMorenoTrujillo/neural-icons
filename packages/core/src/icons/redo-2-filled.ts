@@ -6,8 +6,7 @@ export const iconRedo2Filled = defineIcon({
   tags: ['redo-2', 'undo', 'rerun', 'history', 'action', 'lucide', 'filled'],
   variant: 'filled',
   paths: [
-    'm15 14 5-5-5-5',
-    'M20 9H9.5A5.5 5.5 0 0 0 4 14.5 5.5 5.5 0 0 0 9.5 20H13',
+    'M21.8 9.75L13.4 2.25L13.4 7.875Q2.2 7.25 2.9 17.25Q6.4 11.313 13.4 11.625L13.4 17.25L21.8 9.75z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

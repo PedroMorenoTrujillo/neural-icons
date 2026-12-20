@@ -10,10 +10,7 @@ export const iconMemoryModule = defineIcon({
     'dispositivos y sonido',
     'identificar la memoria ram',
   ],
-  stroke: 'none',
-  transform: 'translate(1.3333 1.0000) scale(0.0833333)',
-  fillRule: 'nonzero',
   paths: [
-    'M232 56H24A16 16 0 0 0 8 72v128a8 8 0 0 0 16 0v-16h16v16a8 8 0 0 0 16 0v-16h16v16a8 8 0 0 0 16 0v-16h16v16a8 8 0 0 0 16 0v-16h16v16a8 8 0 0 0 16 0v-16h16v16a8 8 0 0 0 16 0v-16h16v16a8 8 0 0 0 16 0v-16h16v16a8 8 0 0 0 16 0V72a16 16 0 0 0-16-16M24 72h208v96H24Zm88 80a8 8 0 0 0 8-8V96a8 8 0 0 0-8-8H48a8 8 0 0 0-8 8v48a8 8 0 0 0 8 8Zm-56-48h48v32H56Zm88 48h64a8 8 0 0 0 8-8V96a8 8 0 0 0-8-8h-64a8 8 0 0 0-8 8v48a8 8 0 0 0 8 8m8-48h48v32h-48z',
+    'M4.5 6H19.5q1.5 0 1.5 1.5v7q0 1.5 -1.5 1.5h-15q-1.5 0 -1.5 -1.5v-7q0 -1.5 1.5 -1.5zM6 16 6 20M10 16 10 20M14 16 14 20M18 16 18 20M7.5 9H16.5q0.5 0 0.5 0.5v3q0 0.5 -0.5 0.5h-9q-0.5 0 -0.5 -0.5v-3q0 -0.5 0.5 -0.5z',
   ],
 });

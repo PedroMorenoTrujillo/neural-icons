@@ -14,13 +14,9 @@ export const iconCalendarFoldFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M16 2v3',
-    'M21 15V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10v-5a1 1 0 0 1 1-1za2.4 2.4 0 0 1-.706 1.706l-3.588 3.588A2.4 2.4 0 0 1 15 21',
-    'M3 9h18',
-    'M8 2v3',
+    'M7.5 2L7.75 2Q8.75 2 8.75 3L8.75 4L15.25 4L15.25 3Q15.25 2 16.25 2L16.5 2Q17.5 2 17.5 3L17.5 4L19 4Q21.5 4 21.5 6.5L21.5 7.4L2.5 7.4L2.5 6.5Q2.5 4 5 4L6.5 4L6.5 3Q6.5 2 7.5 2zM2.5 9L21.5 9L21.5 13L13 13L13 21.5L5 21.5Q2.5 21.5 2.5 19L2.5 9zM15 15 20 15 15 20z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

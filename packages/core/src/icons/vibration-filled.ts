@@ -11,10 +11,8 @@ export const iconVibrationFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(1.3333 1.3333) scale(0.0833333)',
-  fillRule: 'nonzero',
   paths: [
-    'M184 56v144a24 24 0 0 1-24 24H96a24 24 0 0 1-24-24V56a24 24 0 0 1 24-24h64a24 24 0 0 1 24 24m24 24a8 8 0 0 0-8 8v80a8 8 0 0 0 16 0V88a8 8 0 0 0-8-8m32 16a8 8 0 0 0-8 8v48a8 8 0 0 0 16 0v-48a8 8 0 0 0-8-8M48 80a8 8 0 0 0-8 8v80a8 8 0 0 0 16 0V88a8 8 0 0 0-8-8M16 96a8 8 0 0 0-8 8v48a8 8 0 0 0 16 0v-48a8 8 0 0 0-8-8z',
+    'M4 6Q-1 12 4 18L6 16Q2 12 6 8zM8 3Q2 12 8 21L10 19Q5 12 10 5zM20 6Q25 12 20 18L18 16Q22 12 18 8zM16 3Q22 12 16 21L14 19Q19 12 14 5zM11.75 7H12.25q1 0 1 1v8q0 1 -1 1h-0.5q-1 0 -1 -1v-8q0 -1 1 -1z',
   ],
+  stroke: 'none',
 });

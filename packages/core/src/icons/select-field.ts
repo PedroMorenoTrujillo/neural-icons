@@ -11,7 +11,6 @@ export const iconSelectField = defineIcon({
     'desplegar opciones dentro de un campo',
   ],
   paths: [
-    'M5 6h14a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2z',
-    'M6 12h4M14 11l2 2 2-2',
+    'M4.5 7H19.5q1.5 0 1.5 1.5v7q0 1.5 -1.5 1.5h-15q-1.5 0 -1.5 -1.5v-7q0 -1.5 1.5 -1.5zM6 12H10M14 11L16 13L18 11',
   ],
 });

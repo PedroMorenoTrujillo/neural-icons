@@ -5,10 +5,6 @@ export const iconScreenShare = defineIcon({
   category: 'system',
   tags: ['screen-share', 'host', 'desktop', 'monitor', 'system', 'lucide'],
   paths: [
-    'M13 3H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3',
-    'M8 21h8',
-    'M12 17v4',
-    'm17 8 5-5',
-    'M17 3h5v5',
+    'M5 4H19q2 0 2 2v9q0 2 -2 2h-14q-2 0 -2 -2v-9q0 -2 2 -2zM12 17V20.5M8 20.5H16M7.16 9.62L12.88 9.62Q16.84 9.62 16.84 14.02M10.68 6.1L7.16 9.62L10.68 13.14',
   ],
 });

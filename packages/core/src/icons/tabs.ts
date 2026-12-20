@@ -4,14 +4,7 @@ export const iconTabs = defineIcon({
   name: 'tabs',
   category: 'system',
   tags: ['tabs', 'interfaz de usuario', 'cambiar de panel mediante pestañas'],
-  paths: ['M3 9V5.5h7v4h11v9H3ZM12.5 6H20v3.5'],
-  elements: [
-    {
-      tag: 'path',
-      fill: 'none',
-      stroke: 'currentColor',
-      strokeWidth: 1.75,
-      d: 'M3 9V5.5h7v4h11v9H3ZM12.5 6H20v3.5',
-    },
+  paths: [
+    'M4.5 7H19.5q1.5 0 1.5 1.5v10q0 1.5 -1.5 1.5h-15q-1.5 0 -1.5 -1.5v-10q0 -1.5 1.5 -1.5zM4 7V4H10V7M13 7V5H19V7',
   ],
 });

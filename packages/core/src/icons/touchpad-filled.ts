@@ -6,9 +6,7 @@ export const iconTouchpadFilled = defineIcon({
   tags: ['touchpad', 'trackpad', 'cursor', 'system', 'lucide', 'filled'],
   variant: 'filled',
   paths: [
-    'M4 4H20a2 2 0 0 1 2 2V18a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V6a2 2 0 0 1 2 -2z',
-    'M2 14h20',
-    'M12 20v-6',
+    'M4 3H20q2 0 2 2v7q0 2 -2 2h-16q-2 0 -2 -2v-7q0 -2 2 -2zM3 15.75H10q1 0 1 1v3.25q0 1 -1 1h-7q-1 0 -1 -1v-3.25q0 -1 1 -1zM14 15.75H21q1 0 1 1v3.25q0 1 -1 1h-7q-1 0 -1 -1v-3.25q0 -1 1 -1z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

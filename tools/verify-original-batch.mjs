@@ -8,7 +8,7 @@ const dir = mkdtempSync(join(tmpdir(), 'neural-artwork-'));
 try {
   const pkg = JSON.parse(readFileSync('packages/core/icons/icons.json', 'utf8'));
   const names = readFileSync('docs/qa/catalog-artwork.csv', 'utf8').split('\n')
-    .filter(row => row.includes(',redrawn-awaiting-review,')).map(row => row.split(',')[0]);
+    .filter(row => row.includes(',redrawn-')).map(row => row.split(',')[0]);
   const expected = pkg.filter(i => names.includes(i.name.replace(/-filled$/, '')));
   writeFileSync(join(dir, 'expected.json'), JSON.stringify(expected));
   writeFileSync(join(dir, 'package.json'), '{"private":true}');

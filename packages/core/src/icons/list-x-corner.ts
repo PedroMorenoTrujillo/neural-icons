@@ -13,6 +13,8 @@ export const iconListXCorner = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0.5 -1) scale(1.00000)',
-  paths: ['m15 16 5 5', 'M16 12H3', 'M16 5H3', 'm20 16-5 5', 'M3 19h8.5'],
+  paths: [
+    'M3.5 6 4 6M8 6 20.5 6M3.5 12 4 12M8 12L14.31 12M3.5 18 4 18M8 18L11.053 18',
+    'M14.95 14.95L20.55 20.55M14.95 20.55L20.55 14.95',
+  ],
 });

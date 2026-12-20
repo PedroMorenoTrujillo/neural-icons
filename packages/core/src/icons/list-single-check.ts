@@ -14,6 +14,5 @@ export const iconListSingleCheck = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
-  paths: ['M16 5H3', 'M16 12H3', 'M11 19H3', 'm15 18 2 2 4-4'],
+  paths: ['M3 5H21M3 12H10M3 19H9M13.3 15L15.89 17.59L20.7 12.78'],
 });

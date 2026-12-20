@@ -16,8 +16,7 @@ export const iconUndo2Filled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M9 14 4 9l5-5',
-    'M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11',
+    'M2.2 9.75L10.6 2.25L10.6 7.875Q21.8 7.25 21.1 17.25Q17.6 11.313 10.6 11.625L10.6 17.25L2.2 9.75z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

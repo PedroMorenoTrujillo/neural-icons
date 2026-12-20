@@ -13,5 +13,7 @@ export const iconListChevronsUpDown = defineIcon({
     'file',
     'lucide',
   ],
-  paths: ['M3 5h8', 'M3 12h8', 'M3 19h8', 'm15 8 3-3 3 3', 'm15 16 3 3 3-3'],
+  paths: [
+    'M13 5H21M13 12H21M13 19H21M3.514 9.667L6 6.413L8.486 9.667M8.486 14.333L6 17.587L3.514 14.333',
+  ],
 });

@@ -12,30 +12,8 @@ export const iconModalWindowFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  separatePaths: true,
   paths: [
-    'M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2Z M6.5 7.5h11v9h-11z',
-    'M8.6 9h6.8a0.6 0.6 0 0 1 0.6 0.6v0.8a0.6 0.6 0 0 1 -0.6 0.6h-6.8a0.6 0.6 0 0 1 -0.6 -0.6v-0.8a0.6 0.6 0 0 1 0.6 -0.6z',
+    'M4.5 3H19.5q2.5 0 2.5 2.5v13q0 2.5 -2.5 2.5h-15q-2.5 0 -2.5 -2.5v-13q0 -2.5 2.5 -2.5zM6.5 6H17.5q1.5 0 1.5 1.5v9q0 1.5 -1.5 1.5h-11q-1.5 0 -1.5 -1.5v-9q0 -1.5 1.5 -1.5zM8 8H16q1 0 1 1v6q0 1 -1 1h-8q-1 0 -1 -1v-6q0 -1 1 -1zM9.5 10H14.5q0.5 0 0.5 0.5v1q0 0.5 -0.5 0.5h-5q-0.5 0 -0.5 -0.5v-1q0 -0.5 0.5 -0.5z',
   ],
-  elements: [
-    {
-      tag: 'path',
-      fill: 'currentColor',
-      stroke: 'none',
-      fillRule: 'evenodd',
-      d: 'M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2Z M6.5 7.5h11v9h-11Z',
-    },
-    {
-      tag: 'rect',
-      fill: 'currentColor',
-      stroke: 'none',
-      fillRule: 'evenodd',
-      x: 8,
-      y: 9,
-      width: 8,
-      height: 2,
-      rx: 0.6,
-    },
-  ],
+  stroke: 'none',
 });

@@ -13,7 +13,6 @@ export const iconLaptopMinimal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M5 4H19a2 2 0 0 1 2 2V14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V6a2 2 0 0 1 2 -2z',
-    'M2 20L22 20',
+    'M6.5 5H17.5q1.5 0 1.5 1.5v8q0 1.5 -1.5 1.5h-11q-1.5 0 -1.5 -1.5v-8q0 -1.5 1.5 -1.5zM5 16L2 19H22L19 16',
   ],
 });

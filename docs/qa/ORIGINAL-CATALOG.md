@@ -1,6 +1,6 @@
 # Catalog artwork review
 
-Local candidate for visual review. See the ledger for the status of each pair. A redrawn pair still needs owner review.
+Local candidate for visual review. See the ledger for the status of each pair. Pedro approved batches 01–04 (931 pairs at 80cf3ed). Subsequent batches are pending owner review.
 
 ## Scope and evidence
 
@@ -86,3 +86,7 @@ pixel-diff baseline. Neither command publishes anything.
 ## Batch 04
 
 259 more pairs, 931 cumulative. Layout, grids, charts, typography, direction and geometry. Checked charts with and without axes, tallies of signal bars, layout orientation, counters and dashed contours. Repositioned low signal levels and increased the zero signal mark for small sizes.
+
+## Batch 05
+
+178 more pairs, 1109 cumulative. Disabled states, devices, fields, folders, calls and history. Repaired the mouse click perimeter, separated dots on undo and redo and offset composite device symbols. All 20 previously unlisted additions now have replacement pairs. Only the first four batches are approved.

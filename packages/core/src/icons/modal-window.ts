@@ -11,7 +11,6 @@ export const iconModalWindow = defineIcon({
     'distinguir un diálogo superpuesto de la ventana principal',
   ],
   paths: [
-    'M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2z',
-    'M8 8h8a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1z',
+    'M5 4H19q2 0 2 2v12q0 2 -2 2h-14q-2 0 -2 -2v-12q0 -2 2 -2zM8 8H16q1 0 1 1v6q0 1 -1 1h-8q-1 0 -1 -1v-6q0 -1 1 -1zM10 11H14',
   ],
 });

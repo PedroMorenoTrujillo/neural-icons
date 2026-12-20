@@ -14,10 +14,8 @@ export const iconBrowserWindowFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',
-  fillRule: 'nonzero',
   paths: [
-    'M216 40H40a16 16 0 0 0-16 16v144a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m0 16v32H40V56z',
+    'M4.5 3H19.5q2.5 0 2.5 2.5v13q0 2.5 -2.5 2.5h-15q-2.5 0 -2.5 -2.5v-13q0 -2.5 2.5 -2.5zM5 9H19q1 0 1 1v8q0 1 -1 1h-14q-1 0 -1 -1v-8q0 -1 1 -1zM4.9 6a1.1 1.1 0 1 1 2.2 0a1.1 1.1 0 1 1 -2.2 0zM8.9 6a1.1 1.1 0 1 1 2.2 0a1.1 1.1 0 1 1 -2.2 0z',
   ],
+  stroke: 'none',
 });
