@@ -1,5 +1,7 @@
 # Third-party artwork
 
+The lists below retain the credits of the 1.4.0 catalog. Both variants of backpack, coffee, gift, cassette-tape, microwave and washing-machine have new drawings in this candidate. Their entries below document the earlier artwork.
+
 The following families use Phosphor Icons Regular and Fill artwork, version 2.1.1, scaled and centered in a 24-unit viewport. The upstream family name appears in parentheses. Both variants retain the upstream copyright and MIT license reproduced in LICENSE.
 
 https://github.com/phosphor-icons/core
