@@ -11,8 +11,5 @@ export const iconNavigationVertical = defineIcon({
     'navigation',
     'lucide',
   ],
-  transform: 'translate(0.006 0.5) scale(1.00000)',
-  paths: [
-    'M5.43 20.9a1 1 0 0 1-1.36-1.28l7-17a1 1 0 0 1 1.85 0l7 17a1 1 0 0 1-1.35 1.28l-5.28-2.5a3 3 0 0 0-2.58 0z',
-  ],
+  paths: ['M3 21L12 3L21 21L12 16z'],
 });

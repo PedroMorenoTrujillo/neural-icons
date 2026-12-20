@@ -11,13 +11,8 @@ export const iconBriefcaseMedical = defineIcon({
     'commerce',
     'lucide',
   ],
-  transform: 'translate(0 1) scale(1.00000)',
   paths: [
-    'M12 11v4',
-    'M14 13h-4',
-    'M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2',
-    'M18 6v14',
-    'M6 6v14',
-    'M4 6H20a2 2 0 0 1 2 2V18a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V8a2 2 0 0 1 2 -2z',
+    'M5 6H19Q21 6 21 8V18Q21 20 19 20H5Q3 20 3 18V8Q3 6 5 6zM8 6V3H16V6',
+    'M9 9L15 9Q16 9 16 10L16 16Q16 17 15 17L9 17Q8 17 8 16L8 10Q8 9 9 9zM12 11L12 15M10 13L14 13',
   ],
 });

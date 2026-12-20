@@ -14,13 +14,6 @@ export const iconRulerDimensionLine = defineIcon({
     'lucide',
   ],
   paths: [
-    'M10 15v-3',
-    'M14 15v-3',
-    'M18 15v-3',
-    'M2 8V4',
-    'M22 6H2',
-    'M22 8V4',
-    'M6 15v-3',
-    'M4 12H20a2 2 0 0 1 2 2V18a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V14a2 2 0 0 1 2 -2z',
+    'M3 12L21 12L21 20L3 20L3 12zM7 12L7 16M12 12L12 15M17 12L17 16M3 3V9M21 3V9M3 6H21',
   ],
 });

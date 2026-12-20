@@ -14,12 +14,9 @@ export const iconGemFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M10.5 3 8 9l4 13 4-13-2.5-6',
-    'M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z',
-    'M2 9h20',
+    'M1 9L6.5 3H10L6.5 9zM9 9L12 3L15 9zM17.5 9L14 3H17.5L23 9zM1.5 11H6.5L10 20.5zM8.5 11H15.5L12 22zM17.5 11H22.5L14 20.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

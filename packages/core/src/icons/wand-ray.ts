@@ -14,16 +14,5 @@ export const iconWandRay = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(-0.5 0.5) scale(1.00000)',
-  paths: [
-    'M15 4V2',
-    'M15 16v-2',
-    'M8 9h2',
-    'M20 9h2',
-    'M17.8 11.8 19 13',
-    'M15 9h.01',
-    'M17.8 6.2 19 5',
-    'm3 21 9-9',
-    'M12.2 6.2 11 5',
-  ],
+  paths: ['M3 18L14 7L17 10L6 21zM11 10L14 13M9 3V5M18 3L17 5M19 14H21M5 8H3'],
 });

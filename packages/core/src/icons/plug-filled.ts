@@ -5,10 +5,8 @@ export const iconPlugFilled = defineIcon({
   category: 'system',
   tags: ['plug', 'desarrollo y datos', 'conectar a la red eléctrica', 'filled'],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(-0.2215 0.5195) scale(0.0925867)',
-  fillRule: 'nonzero',
   paths: [
-    'M237.66 77.66L203.31 112l26.35 26.34a8 8 0 0 1-11.32 11.32l-6.34-6.35l-53 53a40 40 0 0 1-56.57 0l-15.68-15.74l-49.09 49.09a8 8 0 0 1-11.32-11.32l49.09-49.09l-15.71-15.71a40 40 0 0 1 0-56.57l53-53l-6.35-6.34a8 8 0 0 1 11.32-11.32L144 52.69l34.34-34.35a8 8 0 1 1 11.32 11.32L155.31 64L192 100.69l34.34-34.35a8 8 0 0 1 11.32 11.32z',
+    'M7 2L9.4 2L9.4 7L14.6 7L14.6 2L17 2L17 7L20 7L20 11Q20 17 13.5 18L13.5 22L10.5 22L10.5 18Q4 17 4 11L4 7L7 7L7 2z',
   ],
+  stroke: 'none',
 });

@@ -13,10 +13,5 @@ export const iconStrokeLineJoinBevel = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M11 21v-2.002',
-    'M3 3h8.002a2.4 2.4 0 0 1 1.704.706l7.588 7.588A2.4 2.4 0 0 1 21 12.998V21',
-    'M5 13H3',
-    'M9 13h1a1 1 0 0 1 1 1v1',
-  ],
+  paths: ['M4 11L11 4H20V10H10V20H4zM14 14L20 20'],
 });

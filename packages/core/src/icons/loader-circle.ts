@@ -14,5 +14,5 @@ export const iconLoaderCircle = defineIcon({
     'status',
     'lucide',
   ],
-  paths: ['M21 12a9 9 0 1 1-6.219-8.56'],
+  paths: ['M20.5 12A8.5 8.5 0 1 1 12 3.5'],
 });

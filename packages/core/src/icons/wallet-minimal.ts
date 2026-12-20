@@ -14,7 +14,6 @@ export const iconWalletMinimal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M17 14h.01',
-    'M7 7h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14',
+    'M20 7L6 7Q3 7 3 5L3 17Q3 20 6 20L20 20L20 7zM3 5Q3 3 6 3L17 3L17 7M20 11L15 11L15 16L20 16',
   ],
 });

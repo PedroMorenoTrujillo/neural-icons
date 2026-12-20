@@ -100,3 +100,7 @@ Pedro approved batches 05 and 06. The audit now guards all 1,229 approved pairs 
 ## Batch 07
 
 133 more pairs, 1362 cumulative. Git branches, flow and code, type controls, geometry and selection. Removed holes at arrow joins, kept the lower binary digit upright, separated the scale arrow and checked the orientation of insertion commands. Chromium 1,330 samples, Core build and 2,724 granular package identities passed.
+
+## Batch 08
+
+116 more pairs, 1478 cumulative. Drawing tools, communication, ports and shopping. Trimmed the spline at the nodes, cleared the vault spokes and differentiated the link motifs. Chromium 1,160 samples and isolated Core package validation across all 2,956 changed glyphs passed.

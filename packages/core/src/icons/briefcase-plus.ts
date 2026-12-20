@@ -13,11 +13,8 @@ export const iconBriefcasePlus = defineIcon({
     'commerce',
     'lucide',
   ],
-  transform: 'translate(0 1) scale(1.00000)',
   paths: [
-    'M13.354 20H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3.354',
-    'M16 11.354V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16',
-    'M16 17h6',
-    'M19 14v6',
+    'M5 6H19Q21 6 21 8V18Q21 20 19 20H5Q3 20 3 18V8Q3 6 5 6zM8 6V3H16V6',
+    'M8 13L16 13M12 9L12 17',
   ],
 });

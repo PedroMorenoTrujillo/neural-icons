@@ -5,10 +5,6 @@ export const iconCurrency = defineIcon({
   category: 'commerce',
   tags: ['currency', 'finance', 'money', 'commerce', 'lucide'],
   paths: [
-    'M20 12a8 8 0 1 0 -16 0a8 8 0 1 0 16 0z',
-    'M3 3L6 6',
-    'M21 3L18 6',
-    'M3 21L6 18',
-    'M21 21L18 18',
+    'M5 12a7 7 0 1 1 14 0a7 7 0 1 1 -14 0zM7 7L4 4M17 17L20 20M7 17L4 20M17 7L20 4',
   ],
 });

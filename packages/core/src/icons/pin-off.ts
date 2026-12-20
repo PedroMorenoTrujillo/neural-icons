@@ -5,9 +5,7 @@ export const iconPinOff = defineIcon({
   category: 'status',
   tags: ['pin-off', 'save', 'map', 'lock', 'fix', 'off', 'status', 'lucide'],
   paths: [
-    'M12 17v5',
-    'M15 9.34V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H7.89',
-    'm2 2 20 20',
-    'M9 9v1.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h11',
+    'M7.678 4L17 4M9 4L9 5.322M7.852 11.53L6 14L10.322 14M17.678 14L18 14L15 10L15 4M12 15.678L12 21',
+    'M3 3L21 21',
   ],
 });

@@ -14,9 +14,7 @@ export const iconShareUpFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M12 2v13',
-    'm16 6-4-4-4 4',
-    'M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8',
+    'M2.5 10H5.5V18.5H18.5V10H21.5V21.5H2.5zM10.75 15.435L10.75 7.596L8.5 10.17L6.9 8.298L12 2.331L17.1 8.298L15.5 10.17L13.25 7.596L13.25 15.435L10.75 15.435z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

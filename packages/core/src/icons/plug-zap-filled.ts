@@ -15,14 +15,9 @@ export const iconPlugZapFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(1 -0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z',
-    'm2 22 3-3',
-    'M7.5 13.5 10 11',
-    'M10.5 16.5 13 14',
-    'm18 3-4 4h6l-4 4',
+    'M9.4 2L7 2L7 7L4 7L4 11Q4 17 10.5 18L10.5 22L13.5 22L13.5 18Q20 17 20 11L20 7L17 7L17 2L14.6 2L14.6 7L9.4 7L9.4 2zM8.242 12.876L12.626 7.865L12.626 10.997L15.758 10.997L10.747 16.635L11.374 12.876L8.242 12.876z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

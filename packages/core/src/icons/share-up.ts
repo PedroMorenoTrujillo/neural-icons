@@ -4,9 +4,5 @@ export const iconShareUp = defineIcon({
   name: 'share-up',
   category: 'action',
   tags: ['share-up', 'share', 'network', 'connections', 'action', 'lucide'],
-  paths: [
-    'M12 2v13',
-    'm16 6-4-4-4 4',
-    'M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8',
-  ],
+  paths: ['M4 11V20H20V11M12 14.85L12 3.15M8 7.83L12 3.15L16 7.83'],
 });

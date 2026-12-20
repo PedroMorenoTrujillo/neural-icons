@@ -13,13 +13,5 @@ export const iconShoppingCartMinus = defineIcon({
     'commerce',
     'lucide',
   ],
-  transform: 'translate(-0.025 -0.011) scale(1.00000)',
-  paths: [
-    'M16 5h6',
-    'm2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18',
-    'M4.564 5H12',
-    'M6.25 14h12.712a2 2 0 0 0 1.991-1.57l.514-3.113',
-    'M20 20a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-    'M10 20a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-  ],
+  paths: ['M3 4H5L8 16H18L21 7M9 20h0.1M17 20h0.1', 'M9.9 10.75L16.1 10.75'],
 });
