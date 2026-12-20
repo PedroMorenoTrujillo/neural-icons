@@ -10,10 +10,5 @@ export const iconPianoKeys = defineIcon({
     'dispositivos y sonido',
     'instrumentos de teclado',
   ],
-  stroke: 'none',
-  transform: 'translate(-1.3333 -1.3333) scale(0.1041667)',
-  fillRule: 'nonzero',
-  paths: [
-    'M208 32H48a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16M80 48h24v88H80Zm32 104a8 8 0 0 0 8-8V48h16v96a8 8 0 0 0 8 8h8v56h-48v-56Zm40-16V48h24v88ZM48 48h16v96a8 8 0 0 0 8 8h16v56H48Zm160 160h-40v-56h16a8 8 0 0 0 8-8V48h16z',
-  ],
+  paths: ['M3 4H21V20H3zM9 14V20M15 14V20M7.5 4V13H10.5V4M13.5 4V13H16.5V4'],
 });

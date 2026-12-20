@@ -12,10 +12,8 @@ export const iconPianoKeysFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(-1.3333 -1.3333) scale(0.1041667)',
-  fillRule: 'nonzero',
   paths: [
-    'M208 32H48a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16M88 208H48V48h24v96a8 8 0 0 0 8 8h8Zm64 0h-48v-56h8a8 8 0 0 0 8-8V48h16v96a8 8 0 0 0 8 8h8Zm56 0h-40v-56h8a8 8 0 0 0 8-8V48h24z',
+    'M6.75 13L8 13L8 21L3.75 21Q2 21 2 19.25L2 4.75Q2 3 3.75 3L6.75 3L6.75 13zM13.25 3L10.75 3L10.75 13L9.5 13L9.5 21L14.5 21L14.5 13L13.25 13L13.25 3zM16 13L16 21L20.25 21Q22 21 22 19.25L22 4.75Q22 3 20.25 3L17.25 3L17.25 13L16 13z',
   ],
+  stroke: 'none',
 });

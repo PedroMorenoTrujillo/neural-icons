@@ -12,10 +12,8 @@ export const iconVinylRecordFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',
-  fillRule: 'nonzero',
   paths: [
-    'M128 24a104 104 0 1 0 104 104A104.11 104.11 0 0 0 128 24M72 128a8 8 0 0 1-16 0a72.08 72.08 0 0 1 72-72a8 8 0 0 1 0 16a56.06 56.06 0 0 0-56 56m32 0a24 24 0 1 1 24 24a24 24 0 0 1-24-24m24 72a8 8 0 0 1 0-16a56.06 56.06 0 0 0 56-56a8 8 0 0 1 16 0a72.08 72.08 0 0 1-72 72z',
+    'M2 12a10 10 0 1 1 20 0a10 10 0 1 1 -20 0zM7 12a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM10.25 12a1.75 1.75 0 1 1 3.5 0a1.75 1.75 0 1 1 -3.5 0z',
   ],
+  stroke: 'none',
 });

@@ -14,8 +14,6 @@ export const iconClosedCaption = defineIcon({
     'lucide',
   ],
   paths: [
-    'M10 9.17a3 3 0 1 0 0 5.66',
-    'M17 9.17a3 3 0 1 0 0 5.66',
-    'M4 5H20a2 2 0 0 1 2 2V17a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V7a2 2 0 0 1 2 -2z',
+    'M5 5H19q2 0 2 2v10q0 2 -2 2h-14q-2 0 -2 -2v-10q0 -2 2 -2zM10 10Q6 8 6 12T10 14M18 10Q14 8 14 12T18 14',
   ],
 });

@@ -90,3 +90,7 @@ pixel-diff baseline. Neither command publishes anything.
 ## Batch 05
 
 178 more pairs, 1109 cumulative. Disabled states, devices, fields, folders, calls and history. Repaired the mouse click perimeter, separated dots on undo and redo and offset composite device symbols. All 20 previously unlisted additions now have replacement pairs. Only the first four batches are approved.
+
+## Batch 06
+
+120 more pairs, 1229 cumulative. Weather, plants, audio, video, wireless signals and timekeeping. Corrected the return contours of filled waves, cloud spacing, clock hands and microphone supports. The waveform and radar marks are distinct from the radio signal and recording media.

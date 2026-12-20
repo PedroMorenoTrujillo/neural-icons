@@ -14,8 +14,5 @@ export const iconEighthNote = defineIcon({
     'media',
     'lucide',
   ],
-  paths: [
-    'm19 6-5.2-3.9a.5.5 0 0 0-.8.4V18',
-    'M13 18a4 4 0 1 0 -8 0a4 4 0 1 0 8 0z',
-  ],
+  paths: ['M4 17a4 3 0 1 1 8 0a4 3 0 1 1 -8 0zM12 17V3L19 6V10'],
 });

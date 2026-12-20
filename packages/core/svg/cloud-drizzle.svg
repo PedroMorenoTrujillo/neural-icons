@@ -1,9 +1,3 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
-  <path transform="translate(-0.002 -0.501) scale(1.00000)" d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/>
-  <path transform="translate(-0.002 -0.501) scale(1.00000)" d="M8 19v1"/>
-  <path transform="translate(-0.002 -0.501) scale(1.00000)" d="M8 14v1"/>
-  <path transform="translate(-0.002 -0.501) scale(1.00000)" d="M16 19v1"/>
-  <path transform="translate(-0.002 -0.501) scale(1.00000)" d="M16 14v1"/>
-  <path transform="translate(-0.002 -0.501) scale(1.00000)" d="M12 21v1"/>
-  <path transform="translate(-0.002 -0.501) scale(1.00000)" d="M12 16v1"/>
+  <path d="M6.28 13.96C1.275 13.96 1.275 6.52 6.638 6.52C7.71 0.32 17.72 0.94 17.72 7.76C23.082 7.76 22.725 13.96 17.72 13.96L6.28 13.96zM7 16L6.5 17M12 17L11.5 18M17 16L16.5 17M8 20L7.5 21M16 20L15.5 21"/>
 </svg>

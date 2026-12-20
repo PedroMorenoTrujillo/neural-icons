@@ -16,7 +16,7 @@ export const iconAudioWaveformFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2',
+    'M2 10.75H5L8 3H10L12.25 14L14.25 6H16L19 10.75H22V13.25H17.5L15.5 10L13 21H11L8.75 8L6.5 13.25H2z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

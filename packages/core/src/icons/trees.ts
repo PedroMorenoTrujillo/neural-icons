@@ -4,11 +4,7 @@ export const iconTrees = defineIcon({
   name: 'trees',
   category: 'system',
   tags: ['trees', 'tree', 'forest', 'park', 'nature', 'system', 'lucide'],
-  transform: 'translate(0.32 -0.5) scale(1.00000)',
   paths: [
-    'M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0',
-    'M7 16v6',
-    'M13 19v3',
-    'M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5',
+    'M7 2.45L2.98 9.1L4.99 9.1L1.64 15.75L12.36 15.75L9.01 9.1L11.02 9.1L7 2.45zM7 15.75L7 19.55M17 7.52L13.88 12.56L15.44 12.56L12.84 17.6L21.16 17.6L18.56 12.56L20.12 12.56L17 7.52zM17 17.6L17 20.48',
   ],
 });

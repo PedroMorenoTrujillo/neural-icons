@@ -13,5 +13,7 @@ export const iconAudioLines = defineIcon({
     'media',
     'lucide',
   ],
-  paths: ['M2 10v3', 'M6 6v11', 'M10 3v18', 'M14 8v7', 'M18 5v13', 'M22 10v3'],
+  paths: [
+    'M3 10.5 3 13.5M6 8 6 16M9 5 9 19M12 7.5 12 16.5M15 4 15 20M18 9 18 15M21 11 21 13',
+  ],
 });
