@@ -13,10 +13,7 @@ export const iconRedoDot = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   paths: [
-    'M13 17a1 1 0 1 0 -2 0a1 1 0 1 0 2 0z',
-    'M21 7v6h-6',
-    'M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7',
+    'M19.7 9.75L10.6 9.75Q4.3 9.75 4.3 16M14.1 4.75L19.7 9.75L14.1 14.75M16.5 19.5a1.5 1.5 0 1 1 3 0a1.5 1.5 0 1 1 -3 0z',
   ],
 });

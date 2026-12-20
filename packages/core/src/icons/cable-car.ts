@@ -14,13 +14,6 @@ export const iconCableCar = defineIcon({
     'lucide',
   ],
   paths: [
-    'M10 3h.01',
-    'M14 2h.01',
-    'm2 9 20-5',
-    'M12 12V6.5',
-    'M7 12H17a3 3 0 0 1 3 3V19a3 3 0 0 1 -3 3H7a3 3 0 0 1 -3 -3V15a3 3 0 0 1 3 -3z',
-    'M9 12v5',
-    'M15 12v5',
-    'M4 17h16',
+    'M3 7L21 3M12 5V9M8 9H16q3 0 3 3v6q0 3 -3 3h-8q-3 0 -3 -3v-6q0 -3 3 -3zM5 16H19M12 9V16',
   ],
 });

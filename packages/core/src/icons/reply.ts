@@ -4,6 +4,7 @@ export const iconReply = defineIcon({
   name: 'reply',
   category: 'communication',
   tags: ['reply', 'email', 'communication', 'lucide'],
-  transform: 'translate(0 -0.5) scale(1.00000)',
-  paths: ['M20 18v-2a4 4 0 0 0-4-4H4', 'm9 17-5-5 5-5'],
+  paths: [
+    'M4.025 10.9L13.45 10.9Q19.975 10.9 19.975 16.4M9.825 6.5L4.025 10.9L9.825 15.3',
+  ],
 });

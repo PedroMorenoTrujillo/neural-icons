@@ -12,8 +12,8 @@ export const iconChartPyramidFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
   paths: [
-    'M12 2.5 8.3 9.4h7.4ZM7.2 11.4l-1.8 3.3h13.2l-1.8-3.3ZM4.3 16.7l-2 3.8h19.4l-2-3.8z',
+    'M12 2L15.5 8.5H8.5zM7.5 10.5H16.5L18.75 14.5H5.25zM4.25 16.5H19.75L22.25 21H1.75z',
   ],
+  stroke: 'none',
 });

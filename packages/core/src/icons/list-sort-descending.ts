@@ -13,5 +13,7 @@ export const iconListSortDescending = defineIcon({
     'file',
     'lucide',
   ],
-  paths: ['M15 12H3', 'M3 5h18', 'M9 19H3'],
+  paths: [
+    'M3 6H12M3 12H10M3 18H8M18 4.75L18 19.25M21.6 13.45L18 19.25L14.4 13.45',
+  ],
 });

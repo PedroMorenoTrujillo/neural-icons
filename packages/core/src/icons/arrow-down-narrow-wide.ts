@@ -13,5 +13,7 @@ export const iconArrowDownNarrowWide = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['m3 16 4 4 4-4', 'M7 20V4', 'M11 4h4', 'M11 8h7', 'M11 12h10'],
+  paths: [
+    'M6.25 4.25L6.25 19.75M9.77 13.55L6.25 19.75L2.73 13.55M13 5H15M13 12H18M13 19H21',
+  ],
 });

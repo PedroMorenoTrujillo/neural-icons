@@ -10,10 +10,7 @@ export const iconTextInput = defineIcon({
     'interfaz de usuario',
     'indicar dónde introducir texto',
   ],
-  stroke: 'none',
-  transform: 'translate(1.3333 1.3333) scale(0.0833333)',
-  fillRule: 'nonzero',
   paths: [
-    'M112 40a8 8 0 0 0-8 8v16H24A16 16 0 0 0 8 80v96a16 16 0 0 0 16 16h80v16a8 8 0 0 0 16 0V48a8 8 0 0 0-8-8M24 176V80h80v96Zm224-96v96a16 16 0 0 1-16 16h-88a8 8 0 0 1 0-16h88V80h-88a8 8 0 0 1 0-16h88a16 16 0 0 1 16 16M88 112a8 8 0 0 1-8 8h-8v24a8 8 0 0 1-16 0v-24h-8a8 8 0 0 1 0-16h32a8 8 0 0 1 8 8z',
+    'M4.75 6H19.25q1.75 0 1.75 1.75v8.5q0 1.75 -1.75 1.75h-14.5q-1.75 0 -1.75 -1.75v-8.5q0 -1.75 1.75 -1.75zM7.5 9V15',
   ],
 });

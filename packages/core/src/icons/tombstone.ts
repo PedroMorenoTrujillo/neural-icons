@@ -13,5 +13,5 @@ export const iconTombstone = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M11 10h2', 'M19 21V10a7 7 0 0 0-14 0v11', 'M2 21h20', 'M9 14h6'],
+  paths: ['M4 21H20M6 21V10C6 1 18 1 18 10V21M9 11H15M12 8V16'],
 });

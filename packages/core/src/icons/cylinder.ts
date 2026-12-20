@@ -13,5 +13,7 @@ export const iconCylinder = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M21 5a9 3 0 1 0 -18 0a9 3 0 1 0 18 0z', 'M3 5v14a9 3 0 0 0 18 0V5'],
+  paths: [
+    'M4.5 6a7.5 3 0 1 1 15 0a7.5 3 0 1 1 -15 0zM4.5 6V18C4.5 22 19.5 22 19.5 18V6',
+  ],
 });

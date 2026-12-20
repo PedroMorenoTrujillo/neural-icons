@@ -16,11 +16,7 @@ export const iconSofaFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3',
-    'M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z',
-    'M4 18v2',
-    'M20 18v2',
-    'M12 4v9',
+    'M3 9V7Q3 4 7 4H11V13H8Q8 9 3 9zM21 9V7Q21 4 17 4H13V13H16Q16 9 21 9zM1 12C1 10 6 10 6 12V15H18V12C18 10 23 10 23 12V19H21V21H18V19H6V21H3V19H1z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

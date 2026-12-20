@@ -13,10 +13,5 @@ export const iconStrokeLineJoinMiter = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M11 21v-2.002',
-    'M3 3h16a2 2 0 0 1 2 2v16',
-    'M5 13H3',
-    'M9 13h1a1 1 0 0 1 1 1v1',
-  ],
+  paths: ['M4 4H20V10H10V20H4zM14 14L20 20'],
 });

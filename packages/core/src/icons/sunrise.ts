@@ -5,13 +5,6 @@ export const iconSunrise = defineIcon({
   category: 'system',
   tags: ['sunrise', 'weather', 'time', 'morning', 'day', 'system', 'lucide'],
   paths: [
-    'M12 3v6',
-    'M16 17a4 4 0 0 0-8 0',
-    'm19.07 9.93-1.41 1.41',
-    'M2 17h2',
-    'M20 17h2',
-    'M22 21H2',
-    'm4.93 9.93 1.41 1.41',
-    'm9 6 3-3 3 3',
+    'M4 16A8 8 0 0 1 7 10M17 10A8 8 0 0 1 20 16M3 16H21M6 20H18M12 9.4L12 2.6M9.28 5.32L12 2.6L14.72 5.32',
   ],
 });

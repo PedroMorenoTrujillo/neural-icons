@@ -13,5 +13,5 @@ export const iconDot = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M13 12a1 1 0 1 0 -2 0a1 1 0 1 0 2 0z'],
+  paths: ['M9.75 12a2.25 2.25 0 1 1 4.5 0a2.25 2.25 0 1 1 -4.5 0z'],
 });

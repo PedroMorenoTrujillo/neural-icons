@@ -13,5 +13,5 @@ export const iconParentheses = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M8 21s-4-3-4-9 4-9 4-9', 'M16 3s4 3 4 9-4 9-4 9'],
+  paths: ['M8 3Q1 12 8 21M16 3Q23 12 16 21'],
 });

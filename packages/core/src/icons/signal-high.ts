@@ -13,6 +13,5 @@ export const iconSignalHigh = defineIcon({
     'status',
     'lucide',
   ],
-  transform: 'translate(2.5 -2) scale(1.00000)',
-  paths: ['M2 20h.01', 'M7 20v-4', 'M12 20v-8', 'M17 20V8'],
+  paths: ['M4.5 18L4.5 15M9.5 18L9.5 11M14.5 18L14.5 7M19.5 18L19.5 17.9'],
 });

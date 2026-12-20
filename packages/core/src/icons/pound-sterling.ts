@@ -13,6 +13,7 @@ export const iconPoundSterling = defineIcon({
     'commerce',
     'lucide',
   ],
-  transform: 'translate(1 0) scale(1.00000)',
-  paths: ['M17 18a2 2 0 0 1-2 2H5a3 3 0 0 0 3-3V8a4 4 0 0 1 8 0', 'M6 12h7'],
+  paths: [
+    'M17.92 6.08C14.96 2.232 7.93 4.23 8.67 9.04L9.41 14.96Q9.78 17.92 5.71 19.4L18.29 19.4M5.34 12.74L14.96 12.74',
+  ],
 });

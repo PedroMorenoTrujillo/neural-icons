@@ -16,8 +16,7 @@ export const iconSquaresExcludeFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M16 12v2a2 2 0 0 1-2 2H9a1 1 0 0 0-1 1v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2',
-    'M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-5a2 2 0 0 0-2 2v2',
+    'M13 2L4 2Q2 2 2 4L2 13Q2 15 4 15L8 15L8 8L15 8L15 4Q15 2 13 2zM9 16L9 20Q9 22 11 22L20 22Q22 22 22 20L22 11Q22 9 20 9L16 9L16 16L9 16z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

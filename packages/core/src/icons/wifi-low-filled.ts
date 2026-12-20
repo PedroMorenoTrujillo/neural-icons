@@ -13,8 +13,9 @@ export const iconWifiLowFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -5.5) scale(1.00000)',
   variant: 'filled',
-  paths: ['M12 20h.01', 'M8.5 16.429a5 5 0 0 1 7 0'],
-  stroke: 'currentColor',
+  paths: [
+    'M5 12.5Q12 5 19 12.5L17 14.5Q12 9 7 14.5zM10 18a2 2 0 1 1 4 0a2 2 0 1 1 -4 0z',
+  ],
+  stroke: 'none',
 });

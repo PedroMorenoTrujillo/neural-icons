@@ -12,10 +12,5 @@ export const iconAxis3d = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M13.5 10.5 15 9',
-    'M4 4v15a1 1 0 0 0 1 1h15',
-    'M4.293 19.707 6 18',
-    'm9 15 1.5-1.5',
-  ],
+  paths: ['M12 2.88L12 13.52L4.4 19.6M12 13.52L19.6 18.08'],
 });

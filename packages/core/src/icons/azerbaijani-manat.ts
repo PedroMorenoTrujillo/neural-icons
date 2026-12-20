@@ -13,5 +13,5 @@ export const iconAzerbaijaniManat = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 4v16', 'M18 20v-8a6 6 0 0 0-12 0v8'],
+  paths: ['M4 20V15Q4 6 12 6T20 15V20M12 3V20'],
 });

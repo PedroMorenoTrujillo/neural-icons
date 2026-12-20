@@ -1,6 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
-  <path d="M10 13a3 3 0 0 1-2.121-5.121"/>
-  <path d="M15.606 14.204c-3.5 1.5-5.899 4.503-8.899 7.503A1 1 0 0 1 6 22c-2 0-4-2-4-4a1 1 0 0 1 .293-.707c1.911-1.911 3.823-3.578 5.347-5.441"/>
-  <path d="M16.573 14.737A4 4 0 0 1 14 11"/>
-  <path d="M7.14 10.907a4 4 0 1 1 2.756-7.43A4 4 0 0 1 16.7 4.48a2 2 0 0 1 2.82 2.82 4 4 0 0 1 1.002 6.805 4 4 0 1 1-7.51 1.59"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+  <path d="M6.559 14.167C0.12 15.199 0.134 5.522 6.6 6.6C6.6 0.12 17.4 0.12 17.4 6.6C23.866 5.522 23.88 15.199 17.441 14.167Q15.227 16.59 16 22L8 22Q8.773 16.59 6.559 14.167zM12.707 14.707L15.707 11.707Q16.414 11 15.707 10.293Q15 9.586 14.293 10.293L12 12.586L9.707 10.293Q9 9.586 8.293 10.293Q7.939 10.646 7.939 11Q7.939 11.354 8.293 11.707L11.293 14.707Q12 15.414 12.707 14.707z"/>
 </svg>

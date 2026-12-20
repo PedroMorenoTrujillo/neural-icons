@@ -16,9 +16,7 @@ export const iconTowelRackFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M22 7h-2',
-    'M6.5 3h11A2.5 2.5 0 0 1 20 5.5V20a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V5.5a1 1 0 0 0-5 0V17a1 1 0 0 0 1 1h4',
-    'M9 7H2',
+    'M2.5 4.5L21.5 4.5Q22 4.5 22 5L22 7Q22 7.5 21.5 7.5L20.5 7.5L20.5 17L18 17L18 7.5L16 7.5L16 15L5 15L5 7.5L2.5 7.5Q2 7.5 2 7L2 5Q2 4.5 2.5 4.5zM5 17L5 15L4 15L4 17L5 17zM16 17L16 15L17 15L17 17L16 17zM16 17L5 17L5 21L16 21L16 17z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

@@ -4,9 +4,7 @@ export const iconFolderClosed = defineIcon({
   name: 'folder-closed',
   category: 'file',
   tags: ['folder-closed', 'directory', 'closed', 'file', 'lucide'],
-  transform: 'translate(0 0.5) scale(1.00000)',
   paths: [
-    'M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z',
-    'M2 10h20',
+    'M3 6Q3 4 5 4H10L12.5 7H19Q21 7 21 9V18Q21 20 19 20H5Q3 20 3 18zM3 9.5H21',
   ],
 });

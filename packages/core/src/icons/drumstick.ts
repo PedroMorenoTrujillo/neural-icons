@@ -5,7 +5,6 @@ export const iconDrumstick = defineIcon({
   category: 'media',
   tags: ['drumstick', 'food', 'chicken', 'meat', 'media', 'lucide'],
   paths: [
-    'M15.4 15.63a7.875 6 135 1 1 6.23-6.23 4.5 3.43 135 0 0-6.23 6.23',
-    'm8.29 12.71-2.6 2.6a2.5 2.5 0 1 0-1.65 4.65A2.5 2.5 0 1 0 8.7 18.3l2.59-2.59',
+    'M8 13C7 9 11 3 16 3C25 3 21 16 11 16zM8 13L6 15C2 13 1 19 5 19C5 23 11 22 9 18L11 16',
   ],
 });

@@ -14,7 +14,6 @@ export const iconBlend = defineIcon({
     'lucide',
   ],
   paths: [
-    'M22 9a7 7 0 1 0 -14 0a7 7 0 1 0 14 0z',
-    'M16 15a7 7 0 1 0 -14 0a7 7 0 1 0 14 0z',
+    'M2.5 12a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM9.5 12a6 6 0 1 1 12 0a6 6 0 1 1 -12 0z',
   ],
 });

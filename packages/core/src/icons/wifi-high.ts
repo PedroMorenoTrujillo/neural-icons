@@ -12,10 +12,7 @@ export const iconWifiHigh = defineIcon({
     'status',
     'lucide',
   ],
-  transform: 'translate(0 -3) scale(1.00000)',
   paths: [
-    'M12 20h.01',
-    'M5 12.859a10 10 0 0 1 14 0',
-    'M8.5 16.429a5 5 0 0 1 7 0',
+    'M2.75 8Q12 0.5 21.25 8M5.5 11.5Q12 6 18.5 11.5M8.5 15Q12 11.75 15.5 15M12 19h0.1',
   ],
 });

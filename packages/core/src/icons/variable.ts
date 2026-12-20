@@ -13,10 +13,5 @@ export const iconVariable = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M8 21s-4-3-4-9 4-9 4-9',
-    'M16 3s4 3 4 9-4 9-4 9',
-    'M15 9L9 15',
-    'M9 9L15 15',
-  ],
+  paths: ['M8 3Q1 12 8 21M16 3Q23 12 16 21M9 8.25L15 15.75M9 15.75L15 8.25'],
 });

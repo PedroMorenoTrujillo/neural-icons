@@ -13,11 +13,7 @@ export const iconZodiacScorpio = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(-0.25 -0.5) scale(1.00000)',
   paths: [
-    'M10 19V5.5a1 1 0 0 1 5 0V17a2 2 0 0 0 2 2h5l-3-3',
-    'm22 19-3 3',
-    'M5 19V5.5a1 1 0 0 1 5 0',
-    'M5 5.5A2.5 2.5 0 0 0 2.5 3',
+    'M3 4Q5 4 5 8V17M5 8C5 3 10 3 10 8V17M10 8C10 3 15 3 15 8V15M15 14Q15 20 21 17M21 13V17L17 21',
   ],
 });

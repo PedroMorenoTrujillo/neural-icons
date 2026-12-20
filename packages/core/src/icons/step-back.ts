@@ -13,8 +13,5 @@ export const iconStepBack = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M13.971 4.285A2 2 0 0 1 17 6v12a2 2 0 0 1-3.029 1.715l-9.997-5.998a2 2 0 0 1-.003-3.432z',
-    'M21 20V4',
-  ],
+  paths: ['M19 19L9 12L19 5L19 19zM5 19L5 5'],
 });

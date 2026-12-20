@@ -16,14 +16,7 @@ export const iconBrickWallFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M12 9v6',
-    'M16 15v6',
-    'M16 3v6',
-    'M3 15h18',
-    'M3 9h18',
-    'M8 15v6',
-    'M8 3v6',
+    'M4 3L11 3L11 8L2 8L2 5Q2 3 4 3zM22 8L13 8L13 3L20 3Q22 3 22 5L22 8zM15 10L9 10L9 14L15 14L15 10zM17 14L22 14L22 10L17 10L17 14zM2 10L7 10L7 14L2 14L2 10zM11 16L2 16L2 19Q2 21 4 21L11 21L11 16zM13 21L20 21Q22 21 22 19L22 16L13 16L13 21z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

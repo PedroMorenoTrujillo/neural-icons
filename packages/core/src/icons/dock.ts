@@ -14,8 +14,6 @@ export const iconDock = defineIcon({
     'lucide',
   ],
   paths: [
-    'M2 8h20',
-    'M4 4H20a2 2 0 0 1 2 2V18a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V6a2 2 0 0 1 2 -2z',
-    'M6 16h12',
+    'M5 5H19q2 0 2 2v10q0 2 -2 2h-14q-2 0 -2 -2v-10q0 -2 2 -2zM3 13H21M7 16h0.1M12 16h0.1M17 16h0.1',
   ],
 });

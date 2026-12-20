@@ -5,10 +5,7 @@ export const iconGamepad = defineIcon({
   category: 'system',
   tags: ['gamepad', 'console', 'system', 'lucide'],
   paths: [
-    'M6 12L10 12',
-    'M8 10L8 14',
-    'M15 13L15.01 13',
-    'M18 11L18.01 11',
-    'M4 6H20a2 2 0 0 1 2 2V16a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V8a2 2 0 0 1 2 -2z',
+    'M4 9Q5 5 9 6L12 7L15 6Q19 5 20 9L22 17Q21 21 17 18L15 15H9L7 18Q3 21 2 17z',
+    'M5.6 11L10.4 11M8 8.6L8 13.4M15 12L15.05 12M18 9.5L18.05 9.5',
   ],
 });

@@ -14,13 +14,6 @@ export const iconBrickWall = defineIcon({
     'lucide',
   ],
   paths: [
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M12 9v6',
-    'M16 15v6',
-    'M16 3v6',
-    'M3 15h18',
-    'M3 9h18',
-    'M8 15v6',
-    'M8 3v6',
+    'M4 4L20 4Q21 4 21 5L21 19Q21 20 20 20L4 20Q3 20 3 19L3 5Q3 4 4 4zM3 9L21 9M3 15L21 15M12 4L12 9M8 9L8 15M16 9L16 15M12 15L12 20',
   ],
 });

@@ -12,13 +12,7 @@ export const iconCarFront = defineIcon({
     'navigation',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   paths: [
-    'm21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8',
-    'M7 14h.01',
-    'M17 14h.01',
-    'M5 10H19a2 2 0 0 1 2 2V16a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V12a2 2 0 0 1 2 -2z',
-    'M5 18v2',
-    'M19 18v2',
+    'M3 17L3 12L6 5L18 5L21 12L21 17L3 17zM3 12L21 12M6 17L6 20M18 17L18 20M7 14.5L7.2 14.5M17 14.5L17.2 14.5',
   ],
 });

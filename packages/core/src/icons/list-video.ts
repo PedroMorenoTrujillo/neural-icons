@@ -13,11 +13,7 @@ export const iconListVideo = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(-0.501 0) scale(1.00000)',
   paths: [
-    'M21 5H3',
-    'M10 12H3',
-    'M10 19H3',
-    'M15 12.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997a1 1 0 0 1-1.517-.86z',
+    'M3 5H21M3 12H10M3 19H9M14.78 11.855L20.515 15L14.78 18.145L14.78 11.855z',
   ],
 });

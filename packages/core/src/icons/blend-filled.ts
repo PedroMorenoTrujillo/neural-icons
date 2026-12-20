@@ -16,8 +16,7 @@ export const iconBlendFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M22 9a7 7 0 1 0 -14 0a7 7 0 1 0 14 0z',
-    'M16 15a7 7 0 1 0 -14 0a7 7 0 1 0 14 0z',
+    'M1.5 12a7 7 0 1 1 14 0a7 7 0 1 1 -14 0zM8.5 12a7 7 0 1 1 14 0a7 7 0 1 1 -14 0z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

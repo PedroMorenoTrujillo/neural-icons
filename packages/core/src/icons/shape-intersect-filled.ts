@@ -13,10 +13,9 @@ export const iconShapeIntersectFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.5740 0.5740) scale(0.0892653)',
-  fillRule: 'nonzero',
   paths: [
-    'M174.63 81.37a80 80 0 1 0-93.26 93.26a80 80 0 1 0 93.26-93.26M32 96a64 64 0 0 1 126-16a80.08 80.08 0 0 0-77.95 78A64.11 64.11 0 0 1 32 96m128 128a64.11 64.11 0 0 1-62-48a80.08 80.08 0 0 0 78-78a64 64 0 0 1-16 126z',
+    'M4 2L13 2Q15 2 15 4L4 4L4 15Q2 15 2 13L2 4Q2 2 4 2zM20 9L20 20L9 20Q9 22 11 22L20 22Q22 22 22 20L22 11Q22 9 20 9z',
+    'M9.25 9.25 14.75 9.25 14.75 14.75 9.25 14.75z',
   ],
+  stroke: 'none',
 });

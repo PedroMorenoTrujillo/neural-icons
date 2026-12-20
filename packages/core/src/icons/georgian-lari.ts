@@ -13,6 +13,5 @@ export const iconGeorgianLari = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
-  paths: ['M10 10V3', 'M14 10V3', 'M19 13a7 7 0 1 0-7 7', 'M5 20h14'],
+  paths: ['M20 11C20 2 5 3 5 13Q5 20 12 20H20M10 3V11M15 3V11'],
 });

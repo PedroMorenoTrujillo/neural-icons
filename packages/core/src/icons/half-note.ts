@@ -14,5 +14,5 @@ export const iconHalfNote = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M16 18a4 4 0 1 0 -8 0a4 4 0 1 0 8 0z', 'M16 18V2'],
+  paths: ['M5.5 17a4.5 3 0 1 1 9 0a4.5 3 0 1 1 -9 0zM14.5 17V3'],
 });

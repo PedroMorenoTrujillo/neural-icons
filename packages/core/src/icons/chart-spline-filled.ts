@@ -16,8 +16,7 @@ export const iconChartSplineFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M3 3v16a2 2 0 0 0 2 2h16',
-    'M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7',
+    'M2.5 2.5H4.6V19.4H22V21.5H2.5zM6.5 14C10.25 14 8 4 13 4S17.5 11 21.5 8.5V12C15.5 14.5 16 7 13 7S13 17 6.5 17z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

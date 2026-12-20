@@ -16,13 +16,7 @@ export const iconBalconyFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M12 8v14',
-    'M16 15v7',
-    'M18 15V8A6 6 0 0 0 6 8h12',
-    'M20 15v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5',
-    'M3 15h18',
-    'M6 8v7',
-    'M8 15v7',
+    'M5 3L5 10L7.5 10L7.5 5.5L11 5.5L11 10L13 10L13 5.5L16.5 5.5L16.5 10L19 10L19 3L5 3zM2 11L22 11L22 13.5L20 13.5L20 19L22 19L22 21.5L2 21.5L2 19L4 19L4 13.5L2 13.5L2 11zM6 19L6 13.5L9 13.5L9 19L6 19zM13 19L13 13.5L11 13.5L11 19L13 19zM15 19L15 13.5L18 13.5L18 19L15 19z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

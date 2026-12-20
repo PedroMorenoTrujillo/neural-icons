@@ -13,8 +13,5 @@ export const iconLineSquiggle = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(-0.105 -0.071) scale(1.00000)',
-  paths: [
-    'M7 3.5c5-2 7 2.5 3 4C1.5 10 2 15 5 16c5 2 9-10 14-7s.5 13.5-4 12c-5-2.5.5-11 6-2',
-  ],
+  paths: ['M3 15C5 15 6 5 9 5C13 5 8 19 12 19C15 19 15 9 18 9Q20 9 21 13'],
 });

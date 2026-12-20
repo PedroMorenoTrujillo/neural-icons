@@ -11,7 +11,6 @@ export const iconBottomSheet = defineIcon({
     'representar el panel que emerge desde la base del móvil',
   ],
   paths: [
-    'M7 2.5h10a2 2 0 0 1 2 2v15a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-15a2 2 0 0 1 2 -2z',
-    'M5 12h14M10 15h4',
+    'M6 3H18q2 0 2 2v14q0 2 -2 2h-12q-2 0 -2 -2v-14q0 -2 2 -2zM4 13Q4 10 7 10H17Q20 10 20 13M10 14H14',
   ],
 });

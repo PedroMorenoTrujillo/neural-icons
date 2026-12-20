@@ -11,10 +11,8 @@ export const iconBathtubFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(1.3333 1.6667) scale(0.0833333)',
-  fillRule: 'nonzero',
   paths: [
-    'M240 96h-24a8 8 0 0 0-8-8h-72a8 8 0 0 0-8 8H64V52a12 12 0 0 1 12-12a12.44 12.44 0 0 1 12.16 9.59a8 8 0 0 0 15.68-3.18A28.32 28.32 0 0 0 76 24a28 28 0 0 0-28 28v44H16a8 8 0 0 0-8 8v40a56.06 56.06 0 0 0 56 56v16a8 8 0 0 0 16 0v-16h96v16a8 8 0 0 0 16 0v-16a56.06 56.06 0 0 0 56-56v-40a8 8 0 0 0-8-8m-40 8v40h-56v-40z',
+    'M6.5 11L22 11L20 19L19 19L19 22L16 22L16 19L8 19L8 22L5 22L5 19L4 19L2 11L4 11L4 6C4 0 11 2 13 7L11 9Q8.144 4.557 7.1 4.948Q6.5 5.174 6.5 7L6.5 11z',
   ],
+  stroke: 'none',
 });

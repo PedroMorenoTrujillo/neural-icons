@@ -16,8 +16,7 @@ export const iconCartonFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M13 22V10a2 2 0 0 1 .539-1.367L16 6H8L5.539 8.633A2 2 0 0 0 5 10v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-.539-1.367L16 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3',
-    'M5 10h8',
+    'M6 2H17V5H6zM6 6.5H13L11 9H4zM4 11H11V22H4zM13 10L17 6L21 10V22H13z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

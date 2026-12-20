@@ -14,8 +14,7 @@ export const iconTicketPlus = defineIcon({
     'lucide',
   ],
   paths: [
-    'M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z',
-    'M9 12h6',
-    'M12 9v6',
+    'M3 5H21V9A3 3 0 0 0 21 15V19H3V15A3 3 0 0 0 3 9z',
+    'M7.85 12L16.15 12M12 7.85L12 16.15',
   ],
 });

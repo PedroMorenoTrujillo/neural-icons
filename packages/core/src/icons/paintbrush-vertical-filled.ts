@@ -15,13 +15,9 @@ export const iconPaintbrushVerticalFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 0.05) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M10 2v2',
-    'M14 2v4',
-    'M17 2a1 1 0 0 1 1 1v9H6V3a1 1 0 0 1 1-1z',
-    'M6 12a1 1 0 0 0-1 1v1a2 2 0 0 0 2 2h2a1 1 0 0 1 1 1v2.9a2 2 0 1 0 4 0V17a1 1 0 0 1 1-1h2a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1',
+    'M7 11C7 8 9 8 9 5C9 1 15 1 15 5C15 8 17 8 17 11L7 11zM6 13L18 13L20 22L12 22L11 17L9 22L4 22L6 13z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

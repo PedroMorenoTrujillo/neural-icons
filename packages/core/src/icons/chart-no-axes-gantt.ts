@@ -14,5 +14,5 @@ export const iconChartNoAxesGantt = defineIcon({
     'commerce',
     'lucide',
   ],
-  paths: ['M6 5h12', 'M4 12h10', 'M12 19h8'],
+  paths: ['M3 5H12M8 12H20M5 19H15'],
 });

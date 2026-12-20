@@ -13,10 +13,5 @@ export const iconZodiacGemini = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M16 4.525v14.948',
-    'M20 3A17 17 0 0 1 4 3',
-    'M4 21a17 17 0 0 1 16 0',
-    'M8 4.525v14.948',
-  ],
+  paths: ['M4 3Q12 7 20 3M4 21Q12 17 20 21M8 5V19M16 5V19'],
 });

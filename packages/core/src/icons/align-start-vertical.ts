@@ -14,8 +14,6 @@ export const iconAlignStartVertical = defineIcon({
     'lucide',
   ],
   paths: [
-    'M8 14H13a2 2 0 0 1 2 2V18a2 2 0 0 1 -2 2H8a2 2 0 0 1 -2 -2V16a2 2 0 0 1 2 -2z',
-    'M8 4H20a2 2 0 0 1 2 2V8a2 2 0 0 1 -2 2H8a2 2 0 0 1 -2 -2V6a2 2 0 0 1 2 -2z',
-    'M2 2v20',
+    'M21 4L3 4M18 8L18 19Q18 20 17 20L15 20Q14 20 14 19L14 8Q14 7 15 7L17 7Q18 7 18 8zM10 8L10 13Q10 14 9 14L7 14Q6 14 6 13L6 8Q6 7 7 7L9 7Q10 7 10 8z',
   ],
 });

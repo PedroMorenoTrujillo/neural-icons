@@ -16,11 +16,7 @@ export const iconEvChargerFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0v-6.998a2 2 0 0 0-.59-1.42L18 5',
-    'M14 21V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16',
-    'M2 21h13',
-    'M3 7h11',
-    'm9 11-2 3h3l-2 3',
+    'M2 22V19H4V3H15V19H17V22zM10.105 6.935L5.871 12.724L8.895 12.724L8.29 17.065L13.129 10.553L10.105 10.553L10.105 6.935zM14 9Q18 9 18 14Q18 17 20 15V9L17 6L19 4L22 7V16Q19 22 16 16Q16 12 14 12z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

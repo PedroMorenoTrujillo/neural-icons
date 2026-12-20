@@ -15,11 +15,9 @@ export const iconSquareCheckBigFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(-0.5 0) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344',
-    'm9 11 3 3L22 4',
+    'M11 17L5 11L7 9L11 13L20.27 2.888Q19.579 2.5 18.5 2.5L5.5 2.5Q2.5 2.5 2.5 5.5L2.5 18.5Q2.5 21.5 5.5 21.5L18.5 21.5Q21.5 21.5 21.5 18.5L21.5 6.5L11 17z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

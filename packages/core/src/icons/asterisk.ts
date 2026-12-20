@@ -13,5 +13,5 @@ export const iconAsterisk = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 5v14', 'm18.065 8.496-12.125 7', 'm5.94 8.504 12.125 7'],
+  paths: ['M12 3.12L12 20.88M4.6 7.56L19.4 16.44M4.6 16.44L19.4 7.56'],
 });

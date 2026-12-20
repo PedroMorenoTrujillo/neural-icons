@@ -11,16 +11,6 @@ export const iconCircleFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
+  paths: ['M2.375 12a9.625 9.625 0 1 1 19.25 0a9.625 9.625 0 1 1 -19.25 0z'],
   stroke: 'none',
-  paths: ['M21.875 12a9.875 9.875 0 1 1 -19.75 0a9.875 9.875 0 1 1 19.75 0z'],
-  elements: [
-    {
-      tag: 'circle',
-      fill: 'currentColor',
-      stroke: 'none',
-      cx: 12,
-      cy: 12,
-      r: 9.875,
-    },
-  ],
 });

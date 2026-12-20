@@ -14,10 +14,9 @@ export const iconLineSquiggleFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(-0.105 -0.071) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M7 3.5c5-2 7 2.5 3 4C1.5 10 2 15 5 16c5 2 9-10 14-7s.5 13.5-4 12c-5-2.5.5-11 6-2',
+    'M2 14C5 14 5 3.5 9 3.5C14 3.5 10 17 12 17C14 17 13.5 7.5 18 7.5Q21 7.5 22 13L19.5 14Q18 7 16 15C14 23 8 22 9 14C10 2 8 9 6 14Q5 17 2 17z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

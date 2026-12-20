@@ -4,10 +4,5 @@ export const iconNonBinary = defineIcon({
   name: 'non-binary',
   category: 'system',
   tags: ['non-binary', 'gender', 'nonbinary', 'enby', 'system', 'lucide'],
-  paths: [
-    'M12 2v10',
-    'm8.5 4 7 4',
-    'm8.5 8 7-4',
-    'M17 17a5 5 0 1 0 -10 0a5 5 0 1 0 10 0z',
-  ],
+  paths: ['M6 15a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM12 3 12 9M8 4 16 7M8 7 16 4'],
 });

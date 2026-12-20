@@ -12,6 +12,5 @@ export const iconWifiLow = defineIcon({
     'status',
     'lucide',
   ],
-  transform: 'translate(0 -5.5) scale(1.00000)',
-  paths: ['M12 20h.01', 'M8.5 16.429a5 5 0 0 1 7 0'],
+  paths: ['M6 13Q12 7 18 13M12 18v0.1'],
 });

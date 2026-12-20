@@ -13,8 +13,5 @@ export const iconEqualApproximately = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M5 15a6.5 6.5 0 0 1 7 0 6.5 6.5 0 0 0 7 0',
-    'M5 9a6.5 6.5 0 0 1 7 0 6.5 6.5 0 0 0 7 0',
-  ],
+  paths: ['M3.5 9C8 3 16 14 20.5 8M3.5 16C8 10 16 21 20.5 15'],
 });

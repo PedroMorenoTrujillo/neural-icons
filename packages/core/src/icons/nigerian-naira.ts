@@ -13,9 +13,5 @@ export const iconNigerianNaira = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M4 10h16',
-    'M4 14h16',
-    'M6 20V4.25a.25.25 0 0 1 .455-.143l11.09 15.786a.25.25 0 0 0 .455-.144V4',
-  ],
+  paths: ['M6.88 18.55L6.88 5.45L17.12 18.55L17.12 5.45M4 10 20 10M4 14 20 14'],
 });

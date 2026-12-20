@@ -13,11 +13,5 @@ export const iconStrokeLineCapButt = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M14 12h2',
-    'M2 12h2',
-    'M2 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2',
-    'M20 12h2',
-    'M8 12h2',
-  ],
+  paths: ['M6 9 18 9 18 15 6 15z', 'M6 5V7M6 17V19M18 5V7M18 17V19'],
 });

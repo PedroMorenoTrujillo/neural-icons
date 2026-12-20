@@ -14,14 +14,6 @@ export const iconPanelTopBottomDashed = defineIcon({
     'lucide',
   ],
   paths: [
-    'M14 15h1',
-    'M14 9h1',
-    'M19 15h2',
-    'M19 9h2',
-    'M3 15h2',
-    'M3 9h2',
-    'M9 15h1',
-    'M9 9h1',
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
+    'M20 5L20 19Q20 21 18 21L6 21Q4 21 4 19L4 5Q4 3 6 3L18 3Q20 3 20 5zM20 8L18 8M14 8L10 8M6 8L4 8M20 16L18 16M14 16L10 16M6 16L4 16',
   ],
 });

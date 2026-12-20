@@ -13,12 +13,5 @@ export const iconListStart = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0 1.5) scale(1.00000)',
-  paths: [
-    'M3 5h6',
-    'M3 12h13',
-    'M3 19h13',
-    'm16 8-3-3 3-3',
-    'M21 19V7a2 2 0 0 0-2-2h-6',
-  ],
+  paths: ['M3 12L21 12M3 18L21 18M9 6L21 6M3 4L5 6L3 8'],
 });

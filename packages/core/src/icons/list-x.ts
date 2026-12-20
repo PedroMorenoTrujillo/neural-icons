@@ -13,6 +13,7 @@ export const iconListX = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0.25 0) scale(1.00000)',
-  paths: ['M16 5H3', 'M11 12H3', 'M16 19H3', 'm15.5 9.5 5 5', 'm20.5 9.5-5 5'],
+  paths: [
+    'M3 5H21M3 12H10M3 19H9M14.04 12.04L19.96 17.96M14.04 17.96L19.96 12.04',
+  ],
 });

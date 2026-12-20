@@ -14,5 +14,7 @@ export const iconSignalZero = defineIcon({
     'status',
     'lucide',
   ],
-  paths: ['M14.1 12a2.1 2.1 0 1 0 -4.2 0a2.1 2.1 0 1 0 4.2 0z'],
+  paths: [
+    'M4.5 11.75L4.5 13.75M9.5 11.75L9.5 13.75M14.5 11.75L14.5 13.75M19.5 11.75L19.5 13.75',
+  ],
 });

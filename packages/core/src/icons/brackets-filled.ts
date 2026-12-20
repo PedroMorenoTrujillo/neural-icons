@@ -16,8 +16,7 @@ export const iconBracketsFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M16 3h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-3',
-    'M8 21H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h3',
+    'M10 2.75H3.5V21.25H10V18.5H6.5V5.5H10zM14 2.75L20.5 2.75L20.5 21.25L14 21.25L14 18.5L17.5 18.5L17.5 5.5L14 5.5L14 2.75z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

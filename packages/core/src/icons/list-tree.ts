@@ -13,11 +13,5 @@ export const iconListTree = defineIcon({
     'file',
     'lucide',
   ],
-  paths: [
-    'M8 5h13',
-    'M13 12h8',
-    'M13 19h8',
-    'M3 10a2 2 0 0 0 2 2h3',
-    'M3 5v12a2 2 0 0 0 2 2h3',
-  ],
+  paths: ['M4 4V18H9M4 10H9M9 4H20M13 10H20M13 18H20'],
 });

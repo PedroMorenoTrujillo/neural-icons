@@ -13,13 +13,7 @@ export const iconTrailer = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   paths: [
-    'M10 11.341V10',
-    'M14 13v-3',
-    'M18 17V8a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2',
-    'M22 15v1a1 1 0 0 1-1 1H10',
-    'M6 11.341V10',
-    'M10 17a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
+    'M5.25 17a2.75 2.75 0 1 1 5.5 0a2.75 2.75 0 1 1 -5.5 0zM5 17H3V7H17V17H11M17 17H21V14',
   ],
 });

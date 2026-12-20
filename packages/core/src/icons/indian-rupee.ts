@@ -13,5 +13,7 @@ export const iconIndianRupee = defineIcon({
     'commerce',
     'lucide',
   ],
-  paths: ['m14 20-8-8h4c5.333 0 5.333-8 0-8', 'M6 4h12', 'M6 8h12'],
+  paths: [
+    'M6.08 4.6L17.92 4.6M6.08 9.04L17.92 9.04M9.04 4.6C17.18 4.6 17.18 13.48 9.04 13.48L6.08 13.48L14.22 20.51',
+  ],
 });

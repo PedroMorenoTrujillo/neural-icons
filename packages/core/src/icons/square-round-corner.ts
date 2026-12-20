@@ -13,8 +13,5 @@ export const iconSquareRoundCorner = defineIcon({
     'action',
     'lucide',
   ],
-  paths: [
-    'M21 11a8 8 0 0 0-8-8',
-    'M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4',
-  ],
+  paths: ['M3 8V4H7M3 12V20H12M16 20H21V16M10 4Q20 4 20 13'],
 });

@@ -13,5 +13,5 @@ export const iconEllipse = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M22 12a10 6 0 1 0 -20 0a10 6 0 1 0 20 0z'],
+  paths: ['M2.75 12a9.25 6.25 0 1 1 18.5 0a9.25 6.25 0 1 1 -18.5 0z'],
 });

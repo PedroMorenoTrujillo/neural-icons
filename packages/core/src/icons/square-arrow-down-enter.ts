@@ -14,8 +14,6 @@ export const iconSquareArrowDownEnter = defineIcon({
     'lucide',
   ],
   paths: [
-    'M12 3v10',
-    'M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3',
-    'm8 9 4 4 4-4',
+    'M6 8L5.5 8Q4 8 4 9.5L4 19Q4 21 6 21L18 21Q20 21 20 19L20 9.5Q20 8 18 8L18 8M12 3L12 15M8 11L12 15L16 11',
   ],
 });

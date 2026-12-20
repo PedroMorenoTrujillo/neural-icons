@@ -14,8 +14,6 @@ export const iconGalleryVerticalEnd = defineIcon({
     'lucide',
   ],
   paths: [
-    'M7 2h10',
-    'M5 6h14',
-    'M5 10H19a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V12a2 2 0 0 1 2 -2z',
+    'M20 12.25L20 19.75Q20 21 18.75 21L5.25 21Q4 21 4 19.75L4 12.25Q4 11 5.25 11L18.75 11Q20 11 20 12.25zM18 3L6 3M18 7L6 7',
   ],
 });

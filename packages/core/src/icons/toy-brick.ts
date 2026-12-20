@@ -14,8 +14,6 @@ export const iconToyBrick = defineIcon({
     'lucide',
   ],
   paths: [
-    'M4 8H20a1 1 0 0 1 1 1V19a1 1 0 0 1 -1 1H4a1 1 0 0 1 -1 -1V9a1 1 0 0 1 1 -1z',
-    'M10 8V5c0-.6-.4-1-1-1H6a1 1 0 0 0-1 1v3',
-    'M19 8V5c0-.6-.4-1-1-1h-3a1 1 0 0 0-1 1v3',
+    'M4 8H20q1 0 1 1v10q0 1 -1 1h-16q-1 0 -1 -1v-10q0 -1 1 -1zM6 8V4H10V8M14 8V4H18V8M3 13H21',
   ],
 });

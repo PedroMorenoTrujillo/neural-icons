@@ -16,7 +16,7 @@ export const iconOmegaFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M3 20h4.5a.5.5 0 0 0 .5-.5v-.282a.52.52 0 0 0-.247-.437 8 8 0 1 1 8.494-.001.52.52 0 0 0-.247.438v.282a.5.5 0 0 0 .5.5H21',
+    'M2.75 16H5.5V18.7H8.5V18A8.5 8.5 0 1 1 15.5 18V18.7H18.5V16H21.25V21.25H12.5V16Q18 14.25 17.5 10C17 3 7 3 6.5 10Q6 14.25 11.5 16V21.25H2.75z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

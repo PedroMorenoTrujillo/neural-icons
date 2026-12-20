@@ -13,11 +13,5 @@ export const iconDoorStairwell = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M12 17v-3a1 1 0 0 1 1-1h6',
-    'M19 17h-9a1 1 0 0 0-1 1v3',
-    'M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16',
-    'M19 9h-3a1 1 0 0 0-1 1v3',
-    'M22 21H2',
-  ],
+  paths: ['M4 21V3H18V8M4 21H21M9 21V17H13V13H17V10H21V21'],
 });

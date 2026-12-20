@@ -13,5 +13,5 @@ export const iconZodiacAries = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 7.5a4.5 4.5 0 1 1 5 4.5', 'M7 12a4.5 4.5 0 1 1 5-4.5V21'],
+  paths: ['M12 21C12 0 2 0 3 8Q3 10 5 11M12 21C12 0 22 0 21 8Q21 10 19 11'],
 });

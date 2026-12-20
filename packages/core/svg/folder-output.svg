@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
-  <path transform="translate(0 0.5) scale(1.00000)" d="M2 13h8"/>
-  <path transform="translate(0 0.5) scale(1.00000)" d="M2 7.37V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-1.796-1"/>
-  <path transform="translate(0 0.5) scale(1.00000)" d="m5 10-3 3 3 3"/>
+  <path d="M3 6L3.02 5.62L3.08 5.28L3.18 4.98L3.32 4.72L3.5 4.5L3.72 4.32L3.98 4.18L4.28 4.08L4.62 4.02L5 4L10 4L12.5 7L19 7L19.38 7.02L19.72 7.08L20.02 7.18L20.28 7.32L20.5 7.5L20.68 7.72L20.82 7.98L20.92 8.28L20.98 8.62L21 9L21 18L20.98 18.38L20.92 18.72L20.82 19.02L20.68 19.28L20.5 19.5L20.28 19.68L20.02 19.82L19.72 19.92L19.38 19.98L19 20L10.821 20M3 7.794L3 6"/>
+  <path d="M10.75 14L2.75 14M5.95 17.2L2.75 14L5.95 10.8"/>
 </svg>

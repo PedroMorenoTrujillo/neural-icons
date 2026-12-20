@@ -1,5 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
-  <path transform="translate(0 1) scale(1.00000)" d="M15 11h4.5a1 1 0 0 1 0 5h-4a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h3a1 1 0 0 1 0 5"/>
-  <path transform="translate(0 1) scale(1.00000)" d="m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16"/>
-  <path transform="translate(0 1) scale(1.00000)" d="M3.304 13h6.392"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+  <path d="M1.825 18.957L5.438 5.043L7.563 5.043L11.175 18.957L9.05 18.957L8.37 15.932L4.63 15.932L3.95 18.957L1.825 18.957zM5.183 13.512L7.817 13.512L6.5 7.765L5.183 13.512zM13.86 5.043L18.92 5.043C23.06 5.043 23.52 9.883 21.22 11.697C24.21 13.512 23.06 18.957 18.92 18.957L13.86 18.957L13.86 5.043zM16.16 7.463L16.16 10.79L18.92 10.79Q21.45 9.156 18.92 7.463L16.16 7.463zM16.16 13.21L16.16 16.538L19.15 16.538Q22.14 14.844 19.15 13.21L16.16 13.21z"/>
 </svg>

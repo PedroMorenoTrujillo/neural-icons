@@ -14,12 +14,6 @@ export const iconBriefcaseConveyorBelt = defineIcon({
     'lucide',
   ],
   paths: [
-    'M10 20v2',
-    'M14 20v2',
-    'M18 20v2',
-    'M21 20H3',
-    'M6 20v2',
-    'M8 16V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v12',
-    'M6 6H18a2 2 0 0 1 2 2V14a2 2 0 0 1 -2 2H6a2 2 0 0 1 -2 -2V8a2 2 0 0 1 2 -2z',
+    'M6 6H18q1 0 1 1v6q0 1 -1 1h-12q-1 0 -1 -1v-6q0 -1 1 -1zM9 6V3H15V6M5 17H19q2 0 2 2v0q0 2 -2 2h-14q-2 0 -2 -2v0q0 -2 2 -2z',
   ],
 });

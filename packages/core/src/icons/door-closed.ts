@@ -13,5 +13,5 @@ export const iconDoorClosed = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16', 'M2 21h20', 'M9 12h.01'],
+  paths: ['M5 21L5 3L19 3L19 21L5 21zM15 12L15.2 12'],
 });

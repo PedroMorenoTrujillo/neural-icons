@@ -13,10 +13,5 @@ export const iconRockingChair = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'm15 13 3.708 7.416',
-    'M3 19a15 15 0 0 0 18 0',
-    'm3 2 3.21 9.633A2 2 0 0 0 8.109 13H18',
-    'm9 13-3.708 7.416',
-  ],
+  paths: ['M5 3L8 14H18M6 9H16L18 14M10 14L8 19M16 14L18 19M3 18Q12 23 21 18'],
 });

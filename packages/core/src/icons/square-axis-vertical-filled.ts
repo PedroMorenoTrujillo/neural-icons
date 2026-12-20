@@ -18,9 +18,7 @@ export const iconSquareAxisVerticalFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M12 2v20',
-    'M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3',
-    'M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3',
+    'M21.5 18.5L21.5 5.5Q21.5 2.5 18.5 2.5L13.25 2.5L13.25 21.5L18.5 21.5Q21.5 21.5 21.5 18.5zM10.75 21.5L10.75 2.5L5.5 2.5Q2.5 2.5 2.5 5.5L2.5 18.5Q2.5 21.5 5.5 21.5L10.75 21.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

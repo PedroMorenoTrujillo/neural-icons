@@ -16,6 +16,10 @@ export const iconChartNoAxesColumnFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M5 21v-6', 'M12 21V3', 'M19 21V9'],
-  stroke: 'currentColor',
+  paths: [
+    'M3.5 9.9H6.75q1 0 1 1v9.6q0 1 -1 1h-3.25q-1 0 -1 -1v-9.6q0 -1 1 -1z',
+    'M10.35 2.9H13.6q1 0 1 1v16.6q0 1 -1 1h-3.25q-1 0 -1 -1v-16.6q0 -1 1 -1z',
+    'M17.2 12.9H20.45q1 0 1 1v6.6q0 1 -1 1h-3.25q-1 0 -1 -1v-6.6q0 -1 1 -1z',
+  ],
+  stroke: 'none',
 });

@@ -14,8 +14,6 @@ export const iconFishingRod = defineIcon({
     'lucide',
   ],
   paths: [
-    'M4 11h1',
-    'M8 15a2 2 0 0 1-4 0V3a1 1 0 0 1 1-1h.5C14 2 20 9 20 18v4',
-    'M20 18a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
+    'M4 21Q5 3 19 3V16Q19 20 15 18M4 17L7 12M6.6 15a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0z',
   ],
 });

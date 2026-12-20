@@ -13,5 +13,5 @@ export const iconCornerRightDown = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['m10 15 5 5 5-5', 'M4 4h7a4 4 0 0 1 4 4v12'],
+  paths: ['M4 4L13 4Q16 4 16 7L16 20M21 15L16 20L11 15'],
 });

@@ -13,5 +13,5 @@ export const iconLetterJ = defineIcon({
     'action',
     'lucide',
   ],
-  paths: ['M17 4v11a5 5 0 0 1-10 0'],
+  paths: ['M8.96 4.4L16.56 4.4L16.56 14.28C16.56 21.5 6.68 21.5 5.92 15.8'],
 });

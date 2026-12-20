@@ -5,10 +5,6 @@ export const iconTextCursorInput = defineIcon({
   category: 'action',
   tags: ['text-cursor-input', 'select', 'action', 'lucide'],
   paths: [
-    'M12 20h-1a2 2 0 0 1-2-2 2 2 0 0 1-2 2H6',
-    'M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7',
-    'M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1',
-    'M6 4h1a2 2 0 0 1 2 2 2 2 0 0 1 2-2h1',
-    'M9 6v12',
+    'M8 4Q12 4 12 7V17Q12 20 8 20M16 4Q12 4 12 7M16 20Q12 20 12 17M8 12H16M6 7H3V17H6M18 7H21V17H18',
   ],
 });

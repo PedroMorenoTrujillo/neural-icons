@@ -13,12 +13,5 @@ export const iconEyeClosed = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 -1) scale(1.00000)',
-  paths: [
-    'm15 18-.722-3.25',
-    'M2 8a10.645 10.645 0 0 0 20 0',
-    'm20 15-1.726-2.05',
-    'm4 15 1.726-2.05',
-    'm9 18 .722-3.25',
-  ],
+  paths: ['M3 9Q12 20 21 9M6 12L4 15M10 14L9 17M14 14L15 17M18 12L20 15'],
 });

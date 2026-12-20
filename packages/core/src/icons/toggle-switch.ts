@@ -11,10 +11,7 @@ export const iconToggleSwitch = defineIcon({
     'activar un ajuste binario',
     'toggle-right',
   ],
-  stroke: 'none',
-  transform: 'translate(1.3333 1.3333) scale(0.0833333)',
-  fillRule: 'nonzero',
   paths: [
-    'M176 56H80a72 72 0 0 0 0 144h96a72 72 0 0 0 0-144m0 128H80a56 56 0 0 1 0-112h96a56 56 0 0 1 0 112m0-96a40 40 0 1 0 40 40a40 40 0 0 0-40-40m0 64a24 24 0 1 1 24-24a24 24 0 0 1-24 24z',
+    'M8 7H16q5 0 5 5v0q0 5 -5 5h-8q-5 0 -5 -5v0q0 -5 5 -5zM14 12a2 2 0 1 1 4 0a2 2 0 1 1 -4 0z',
   ],
 });

@@ -13,5 +13,5 @@ export const iconArrowUpToLine = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['M5 3h14', 'm18 13-6-6-6 6', 'M12 7v14'],
+  paths: ['M12 20L12 8M6.6 12.8L12 8L17.4 12.8M5 4L19 4'],
 });

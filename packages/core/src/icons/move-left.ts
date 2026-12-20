@@ -13,5 +13,5 @@ export const iconMoveLeft = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['m6 8-4 4 4 4', 'M2 12h20'],
+  paths: ['M20 12L4 12M10.4 17.4L4 12L10.4 6.6'],
 });

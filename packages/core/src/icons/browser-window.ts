@@ -12,10 +12,7 @@ export const iconBrowserWindow = defineIcon({
     'mostrar una ventana con barra superior',
     'app-window',
   ],
-  stroke: 'none',
-  transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',
-  fillRule: 'nonzero',
   paths: [
-    'M216 40H40a16 16 0 0 0-16 16v144a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m0 16v32H40V56Zm0 144H40v-96h176z',
+    'M4.75 4H19.25q1.75 0 1.75 1.75v12.5q0 1.75 -1.75 1.75h-14.5q-1.75 0 -1.75 -1.75v-12.5q0 -1.75 1.75 -1.75zM3 9H21M6.5 6.5h0.1M10 6.5h0.1',
   ],
 });

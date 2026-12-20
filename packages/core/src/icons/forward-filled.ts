@@ -13,8 +13,9 @@ export const iconForwardFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   variant: 'filled',
-  paths: ['m15 17 5-5-5-5', 'M4 18v-2a4 4 0 0 1 4-4h12'],
-  stroke: 'currentColor',
+  paths: [
+    'M21.45 10.88L13.35 4.16L13.35 9.2Q2.55 8.64 3.225 17.6Q6.6 12.28 13.35 12.56L13.35 17.6L21.45 10.88z',
+  ],
+  stroke: 'none',
 });

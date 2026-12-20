@@ -13,13 +13,5 @@ export const iconUtilityPole = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M12 2v20',
-    'M2 5h20',
-    'M3 3v2',
-    'M7 3v2',
-    'M17 3v2',
-    'M21 3v2',
-    'm19 5-7 7-7-7',
-  ],
+  paths: ['M12 3V21M4 8H20M7 8V5M17 8V5M7 12H17'],
 });

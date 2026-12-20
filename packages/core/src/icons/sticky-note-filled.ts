@@ -16,8 +16,7 @@ export const iconStickyNoteFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M21 9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z',
-    'M15 3v5a1 1 0 0 0 1 1h5',
+    'M2.5 5.5Q2.5 2.5 5.5 2.5H18.5Q21.5 2.5 21.5 5.5V13H14.5Q13 13 13 14.5V21.5H5.5Q2.5 21.5 2.5 18.5zM15 15H21L15 21z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

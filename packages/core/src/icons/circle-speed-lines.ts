@@ -14,9 +14,6 @@ export const iconCircleSpeedLines = defineIcon({
     'lucide',
   ],
   paths: [
-    'M6 12H2',
-    'M7.338 17H4',
-    'M7.338 7H3.5',
-    'M22 12a6 6 0 1 0 -12 0a6 6 0 1 0 12 0z',
+    'M7.75 12a6.75 6.75 0 1 1 13.5 0a6.75 6.75 0 1 1 -13.5 0zM3 7H5M2 12H5M3 17H5',
   ],
 });

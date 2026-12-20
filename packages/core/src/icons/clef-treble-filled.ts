@@ -16,7 +16,7 @@ export const iconClefTrebleFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M10.586 21.414a2 2 0 0 0 3.378-1.791L11.036 4.377a2 2 0 1 1 3.378 1.037C12.414 7.414 7 8 7 13a5 5 0 0 0 5 5 5 4 0 0 0 5-4 3 3 0 0 0-3-3 3 2 0 0 0-3 2',
+    'M12 16C7 11 19 8 18 15Q17 19 12 19C1 18 5 11 11 7Q11 2 14 1Q19 5 13 9L15 19Q16 24 9 22V20Q14 22 13 18L11 10C5 13 7 18 14 16C18 14 13 12 13 16z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

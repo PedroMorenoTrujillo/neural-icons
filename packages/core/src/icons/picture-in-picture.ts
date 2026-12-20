@@ -13,12 +13,7 @@ export const iconPictureInPicture = defineIcon({
     'media',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   paths: [
-    'M2 10h6V4',
-    'm2 4 6 6',
-    'M21 10V7a2 2 0 0 0-2-2h-7',
-    'M3 14v2a2 2 0 0 0 2 2h3',
-    'M13 14H21a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H13a1 1 0 0 1 -1 -1V15a1 1 0 0 1 1 -1z',
+    'M5 5H19q2 0 2 2v10q0 2 -2 2h-14q-2 0 -2 -2v-10q0 -2 2 -2zM13.25 11H16.75q1 0 1 1v2q0 1 -1 1h-3.5q-1 0 -1 -1v-2q0 -1 1 -1z',
   ],
 });

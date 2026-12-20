@@ -4,12 +4,12 @@ export const iconCloverFilled = defineIcon({
   name: 'clover-filled',
   category: 'system',
   tags: ['clover', 'leaf', 'luck', 'plant', 'system', 'lucide', 'filled'],
-  transform: 'translate(0.503 -0.503) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M16.17 7.83 2 22',
-    'M4.02 12a2.827 2.827 0 1 1 3.81-4.17A2.827 2.827 0 1 1 12 4.02a2.827 2.827 0 1 1 4.17 3.81A2.827 2.827 0 1 1 19.98 12a2.827 2.827 0 1 1-3.81 4.17A2.827 2.827 0 1 1 12 19.98a2.827 2.827 0 1 1-4.17-3.81A1 1 0 1 1 4 12',
-    'm7.83 7.83 8.34 8.34',
+    'M12 11C5 7 8 0 12 3C16 0 19 7 12 11z',
+    'M13 12C17 5 24 8 21 12C24 16 17 19 13 12z',
+    'M12 13C19 17 16 24 12 21C8 24 5 17 12 13z',
+    'M11 12C7 19 0 16 3 12C0 8 7 5 11 12z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

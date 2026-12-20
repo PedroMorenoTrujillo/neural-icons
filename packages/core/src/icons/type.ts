@@ -13,5 +13,5 @@ export const iconType = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 4v16', 'M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2', 'M9 20h6'],
+  paths: ['M4.8 4L19.2 4M12 4L12 20'],
 });

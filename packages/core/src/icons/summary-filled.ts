@@ -14,14 +14,9 @@ export const iconSummaryFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -1) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M15 4H7',
-    'm18 16 3 3-3 3',
-    'M3 4v13a2 2 0 0 0 2 2h16',
-    'M7 14h7',
-    'M7 9h12',
+    'M21 4L3 4L3 6L21 6L21 4zM5 8L3 8L3 21L13 21L13 19L5 19L5 8zM21 8L7 8L7 10L21 10L21 8zM7 12L21 12L21 14L7 14L7 12zM17 16L7 16L7 18L17 18L17 16z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

@@ -13,8 +13,5 @@ export const iconHole = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M2.57 14a10 6 0 0 1 18.86 0',
-    'M22 12a10 6 0 1 0 -20 0a10 6 0 1 0 20 0z',
-  ],
+  paths: ['M3 12a9 4 0 1 1 18 0a9 4 0 1 1 -18 0zM5 13.5Q12 9 19 13.5'],
 });

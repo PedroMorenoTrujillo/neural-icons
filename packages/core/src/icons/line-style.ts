@@ -13,5 +13,7 @@ export const iconLineStyle = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M11 5h2', 'M15 12h6', 'M19 5h2', 'M3 12h6', 'M3 19h18', 'M3 5h2'],
+  paths: [
+    'M3 6H21M3 12H7M11 12H13M17 12H21M3 18h0.1M9 18h0.1M15 18h0.1M21 18h0.1',
+  ],
 });

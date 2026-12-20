@@ -14,10 +14,7 @@ export const iconAppWindowMinus = defineIcon({
     'lucide',
   ],
   paths: [
-    'M13.354 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7',
-    'M14 4v4',
-    'M16 17h6',
-    'M18 4v4',
-    'M22 8H2',
+    'M5 4H19q2 0 2 2v12q0 2 -2 2h-14q-2 0 -2 -2v-12q0 -2 2 -2zM3 8.75H21',
+    'M8.5 14.75L15.5 14.75',
   ],
 });

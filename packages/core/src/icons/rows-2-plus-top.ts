@@ -13,11 +13,7 @@ export const iconRows2PlusTop = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   paths: [
-    'M12 2v6',
-    'M18.464 3H19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h.535',
-    'M21 12H3',
-    'M9 5h6',
+    'M4 18.5L4 12Q4 10.5 5.5 10.5L18.5 10.5Q20 10.5 20 12L20 18.5Q20 20 18.5 20L5.5 20Q4 20 4 18.5zM4 15.25L20 15.25M9 5L15 5M12 7.5L12 2.5',
   ],
 });

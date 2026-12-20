@@ -16,10 +16,7 @@ export const iconLayoutArrowRightFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M4 3H9a1 1 0 0 1 1 1V9a1 1 0 0 1 -1 1H4a1 1 0 0 1 -1 -1V4a1 1 0 0 1 1 -1z',
-    'M15 3H20a1 1 0 0 1 1 1V9a1 1 0 0 1 -1 1H15a1 1 0 0 1 -1 -1V4a1 1 0 0 1 1 -1z',
-    'M3 18h18',
-    'm18 21 3-3-3-3',
+    'M4 3L9 3Q11 3 11 5L11 19Q11 21 9 21L4 21Q2 21 2 19L2 5Q2 3 4 3zM11.83 10.825L18.128 10.825L16.06 8.71L17.564 7.206L22.358 12L17.564 16.794L16.06 15.29L18.128 13.175L11.83 13.175L11.83 10.825z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

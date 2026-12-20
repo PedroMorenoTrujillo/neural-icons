@@ -14,5 +14,5 @@ export const iconCircleCheckBig = defineIcon({
     'status',
     'lucide',
   ],
-  paths: ['M21.801 10A10 10 0 1 1 17 3.335', 'm9 11 3 3L22 4'],
+  paths: ['M20.75 12A8.75 8.75 0 1 1 13 3.25M7 11L11 15L21 5'],
 });

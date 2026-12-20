@@ -5,7 +5,6 @@ export const iconEggFried = defineIcon({
   category: 'system',
   tags: ['egg-fried', 'food', 'breakfast', 'system', 'lucide'],
   paths: [
-    'M15 12.5a3.5 3.5 0 1 0 -7 0a3.5 3.5 0 1 0 7 0z',
-    'M3 8c0-3.5 2.5-6 6.5-6 5 0 4.83 3 7.5 5s5 2 5 6c0 4.5-2.5 6.5-7 6.5-2.5 0-2.5 2.5-6 2.5s-7-2-7-5.5c0-3 1.5-3 1.5-5C3.5 10 3 9 3 8',
+    'M3 15C2 11 6 10 7 6C9 0 18 4 18 8C18 11 25 14 19 18S4 22 3 15zM9 12a3 3 0 1 1 6 0a3 3 0 1 1 -6 0z',
   ],
 });

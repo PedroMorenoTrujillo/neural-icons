@@ -12,6 +12,7 @@ export const iconForward = defineIcon({
     'communication',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
-  paths: ['m15 17 5-5-5-5', 'M4 18v-2a4 4 0 0 1 4-4h12'],
+  paths: [
+    'M19.975 10.9L10.55 10.9Q4.025 10.9 4.025 16.4M14.175 6.5L19.975 10.9L14.175 15.3',
+  ],
 });

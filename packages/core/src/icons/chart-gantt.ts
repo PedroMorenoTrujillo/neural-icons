@@ -10,9 +10,5 @@ export const iconChartGantt = defineIcon({
     'visualización de datos',
     'representar tareas con inicio y duración',
   ],
-  paths: [
-    'M4 4h7a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-7a1 1 0 0 1 -1 -1v-1a1 1 0 0 1 1 -1z',
-    'M8 10.5h9a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-9a1 1 0 0 1 -1 -1v-1a1 1 0 0 1 1 -1z',
-    'M14 17h6a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1v-1a1 1 0 0 1 1 -1z',
-  ],
+  paths: ['M3.5 3.5V20.5H21M7 6H14M11 11H20M8 16H13'],
 });

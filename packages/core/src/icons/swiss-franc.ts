@@ -13,5 +13,7 @@ export const iconSwissFranc = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M10 10h7', 'M10 20V5a1 1 0 0 1 1-1h7', 'M6 16h9'],
+  paths: [
+    'M9.04 19.4L9.04 4.6L17.92 4.6M9.04 10.52L16.44 10.52M5.34 15.7L14.59 15.7',
+  ],
 });

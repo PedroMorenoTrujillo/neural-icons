@@ -6,10 +6,7 @@ export const iconScalingFilled = defineIcon({
   tags: ['scaling', 'scale', 'resize', 'design', 'system', 'lucide', 'filled'],
   variant: 'filled',
   paths: [
-    'M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7',
-    'M14 15H9v-5',
-    'M16 3h5v5',
-    'M21 3 9 15',
+    'M12.5 2H22V11.5H19V7L13.5 12.5L11.5 10.5L17 5H12.5zM3.5 12H10.5q1.5 0 1.5 1.5v7q0 1.5 -1.5 1.5h-7q-1.5 0 -1.5 -1.5v-7q0 -1.5 1.5 -1.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

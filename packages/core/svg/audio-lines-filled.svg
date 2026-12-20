@@ -1,8 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
-  <path d="M2 10v3"/>
-  <path d="M6 6v11"/>
-  <path d="M10 3v18"/>
-  <path d="M14 8v7"/>
-  <path d="M18 5v13"/>
-  <path d="M22 10v3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+  <path d="M2.98 9.5H3.02q1.15 0 1.15 1.15v2.7q0 1.15 -1.15 1.15h-0.04q-1.15 0 -1.15 -1.15v-2.7q0 -1.15 1.15 -1.15zM5.98 7H6.02q1.15 0 1.15 1.15v7.7q0 1.15 -1.15 1.15h-0.04q-1.15 0 -1.15 -1.15v-7.7q0 -1.15 1.15 -1.15zM8.98 4H9.02q1.15 0 1.15 1.15v13.7q0 1.15 -1.15 1.15h-0.04q-1.15 0 -1.15 -1.15v-13.7q0 -1.15 1.15 -1.15zM11.98 6.5H12.02q1.15 0 1.15 1.15v8.7q0 1.15 -1.15 1.15h-0.04q-1.15 0 -1.15 -1.15v-8.7q0 -1.15 1.15 -1.15zM14.98 3H15.02q1.15 0 1.15 1.15v15.7q0 1.15 -1.15 1.15h-0.04q-1.15 0 -1.15 -1.15v-15.7q0 -1.15 1.15 -1.15zM17.98 8H18.02q1.15 0 1.15 1.15v5.7q0 1.15 -1.15 1.15h-0.04q-1.15 0 -1.15 -1.15v-5.7q0 -1.15 1.15 -1.15zM20.98 10H21.02q1.15 0 1.15 1.15v1.7q0 1.15 -1.15 1.15h-0.04q-1.15 0 -1.15 -1.15v-1.7q0 -1.15 1.15 -1.15z"/>
 </svg>

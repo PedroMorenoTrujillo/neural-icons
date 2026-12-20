@@ -13,10 +13,7 @@ export const iconUndoDot = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   paths: [
-    'M21 17a9 9 0 0 0-15-6.7L3 13',
-    'M3 7v6h6',
-    'M13 17a1 1 0 1 0 -2 0a1 1 0 1 0 2 0z',
+    'M4.3 9.75L13.4 9.75Q19.7 9.75 19.7 16M9.9 4.75L4.3 9.75L9.9 14.75M4.5 19.5a1.5 1.5 0 1 1 3 0a1.5 1.5 0 1 1 -3 0z',
   ],
 });

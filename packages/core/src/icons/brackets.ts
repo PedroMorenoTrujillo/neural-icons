@@ -13,8 +13,5 @@ export const iconBrackets = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M16 3h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-3',
-    'M8 21H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h3',
-  ],
+  paths: ['M9 4H5V20H9M15 4L19 4L19 20L15 20'],
 });

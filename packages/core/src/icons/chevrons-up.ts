@@ -13,5 +13,5 @@ export const iconChevronsUp = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['m17 11-5-5-5 5', 'm17 18-5-5-5 5'],
+  paths: ['M6.69 17.6L12 13.4L17.31 17.6M6.69 10.6L12 6.4L17.31 10.6'],
 });

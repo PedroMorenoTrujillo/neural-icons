@@ -4,8 +4,5 @@ export const iconSlice = defineIcon({
   name: 'slice',
   category: 'system',
   tags: ['slice', 'cutter', 'scalpel', 'knife', 'system', 'lucide'],
-  transform: 'translate(0.004 0.496) scale(1.00000)',
-  paths: [
-    'M11 16.586V19a1 1 0 0 1-1 1H2L18.37 3.63a1 1 0 1 1 3 3l-9.663 9.663a1 1 0 0 1-1.414 0L8 14',
-  ],
+  paths: ['M3 13L18 4Q21 6 21 13V20H3zM3 13H21M8 10Q7 6 11 5Q15 6 14 8'],
 });

@@ -14,14 +14,9 @@ export const iconCctvFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0.309 -0.495) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97',
-    'M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z',
-    'M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15',
-    'M2 21v-4',
-    'M7 9h.01',
+    'M2.5 7L16.75 2L22 10L8 16zM12.5 16Q17 22 21 13zM2 14H4V17L6 15L7.5 17L4 20V22H2z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

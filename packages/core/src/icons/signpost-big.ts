@@ -13,9 +13,6 @@ export const iconSignpostBig = defineIcon({
     'lucide',
   ],
   paths: [
-    'M10 9H4L2 7l2-2h6',
-    'M14 5h6l2 2-2 2h-6',
-    'M10 22V4a2 2 0 1 1 4 0v18',
-    'M8 22h8',
+    'M4 4.06L17 4.06L21 6.78L17 9.5L4 9.5L4 4.06zM20 13.06L7 13.06L3 15.78L7 18.5L20 18.5L20 13.06zM12 9 12 13.75M12 17 12 21',
   ],
 });

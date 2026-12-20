@@ -13,5 +13,5 @@ export const iconMoveUp = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['m8 6 4-4 4 4', 'M12 2v20'],
+  paths: ['M12 20L12 4M6.6 10.4L12 4L17.4 10.4'],
 });

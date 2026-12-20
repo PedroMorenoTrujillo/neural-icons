@@ -16,8 +16,7 @@ export const iconConeFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'm20.9 18.55-8-15.98a1 1 0 0 0-1.8 0l-8 15.98',
-    'M21 19a9 3 0 1 0 -18 0a9 3 0 1 0 18 0z',
+    'M4 14L12 2L20 14Q12 11.5 4 14zM3 18a9 3.5 0 1 1 18 0a9 3.5 0 1 1 -18 0z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

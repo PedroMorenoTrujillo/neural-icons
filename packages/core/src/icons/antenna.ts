@@ -13,12 +13,5 @@ export const iconAntenna = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M2 12 7 2',
-    'm7 12 5-10',
-    'm12 12 5-10',
-    'm17 12 5-10',
-    'M4.5 7h15',
-    'M12 16v6',
-  ],
+  paths: ['M6 4L18 16M18 4L6 16M12 10V21M4 20H20'],
 });

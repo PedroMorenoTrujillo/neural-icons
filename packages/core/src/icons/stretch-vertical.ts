@@ -13,7 +13,6 @@ export const iconStretchVertical = defineIcon({
     'lucide',
   ],
   paths: [
-    'M6 2H8a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H6a2 2 0 0 1 -2 -2V4a2 2 0 0 1 2 -2z',
-    'M16 2H18a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H16a2 2 0 0 1 -2 -2V4a2 2 0 0 1 2 -2z',
+    'M18 3L6 3M18 21L6 21M12 6.5L12 17.5M15.5 10L12 6.5L8.5 10M15.5 14L12 17.5L8.5 14',
   ],
 });

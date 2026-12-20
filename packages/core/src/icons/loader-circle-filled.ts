@@ -16,6 +16,6 @@ export const iconLoaderCircleFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M21 12a9 9 0 1 1-6.219-8.56'],
-  stroke: 'currentColor',
+  paths: ['M22 12A10 10 0 1 1 12 2V5.25A6.75 6.75 0 1 0 18.75 12z'],
+  stroke: 'none',
 });

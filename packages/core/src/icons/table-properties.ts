@@ -14,9 +14,6 @@ export const iconTableProperties = defineIcon({
     'lucide',
   ],
   paths: [
-    'M15 3v18',
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M21 9H3',
-    'M21 15H3',
+    'M5 4H19q2 0 2 2v12q0 2 -2 2h-14q-2 0 -2 -2v-12q0 -2 2 -2zM3 9H21M9 9V20M3 14.5H21',
   ],
 });

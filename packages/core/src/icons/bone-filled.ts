@@ -5,10 +5,8 @@ export const iconBoneFilled = defineIcon({
   category: 'status',
   tags: ['bone', 'salud y actividad', 'identificar traumatología', 'filled'],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.5684 0.5759) scale(0.0892403)',
-  fillRule: 'nonzero',
   paths: [
-    'M231.12 107.72a35.91 35.91 0 0 1-46.19 6.8a.14.14 0 0 0-.1 0l-70.35 70.36v.08a36 36 0 1 1-66.37 22.92a36 36 0 1 1 22.92-66.37a.14.14 0 0 0 .1 0l70.35-70.36v-.08a36 36 0 1 1 66.37-22.92a36 36 0 0 1 23.27 59.57z',
+    'M7.6 10.9L13.1 5.4C10.9 1 17.5 -0.1 17.5 4.3C21.9 2.1 24.1 9.8 18.6 9.8L12 16.4C14.2 21.9 6.5 24.1 6.5 19.7C1 21.9 -0.1 14.2 5.4 14.2L7.6 10.9z',
   ],
+  stroke: 'none',
 });

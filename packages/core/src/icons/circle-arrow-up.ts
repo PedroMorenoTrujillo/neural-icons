@@ -15,8 +15,7 @@ export const iconCircleArrowUp = defineIcon({
     'lucide',
   ],
   paths: [
-    'M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z',
-    'm16 12-4-4-4 4',
-    'M12 16V8',
+    'M3.25 12a8.75 8.75 0 1 1 17.5 0a8.75 8.75 0 1 1 -17.5 0z',
+    'M12 17L12 7M8 11L12 7L16 11',
   ],
 });

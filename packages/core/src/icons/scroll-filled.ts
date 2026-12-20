@@ -16,8 +16,7 @@ export const iconScrollFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M19 17V5a2 2 0 0 0-2-2H4',
-    'M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3',
+    'M5 16L5 6Q5 2 9 2L18 2L18 18Q18 22 14 22L12 16L5 16zM2 18L10 18L12 22L6 22Q2 22 2 18zM19.5 2Q22 2 22 8L19.5 8L19.5 2z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

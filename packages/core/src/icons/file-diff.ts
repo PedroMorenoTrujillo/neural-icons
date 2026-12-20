@@ -5,9 +5,7 @@ export const iconFileDiff = defineIcon({
   category: 'file',
   tags: ['file-diff', 'document', 'diff', 'patch', 'file', 'lucide'],
   paths: [
-    'M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z',
-    'M9 10h6',
-    'M12 13V7',
-    'M9 17h6',
+    'M5 5Q5 3 7 3H14L19 8V19Q19 21 17 21H7Q5 21 5 19zM14 3V8H19',
+    'M8.2 12.24L12.52 12.24M10.36 10.08L10.36 14.4M11.08 17.28L15.4 17.28',
   ],
 });

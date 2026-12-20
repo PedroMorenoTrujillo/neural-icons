@@ -13,12 +13,7 @@ export const iconListTodo = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   paths: [
-    'M13 5h8',
-    'M13 12h8',
-    'M13 19h8',
-    'm3 17 2 2 4-4',
-    'M4 4H8a1 1 0 0 1 1 1V9a1 1 0 0 1 -1 1H4a1 1 0 0 1 -1 -1V5a1 1 0 0 1 1 -1z',
+    'M3 6L4.5 7.5L7 4M3 12L4.5 13.5L7 10M11 6H21M11 12H21M11 18H21M3.5 17H6.5q0.5 0 0.5 0.5v2q0 0.5 -0.5 0.5h-3q-0.5 0 -0.5 -0.5v-2q0 -0.5 0.5 -0.5z',
   ],
 });

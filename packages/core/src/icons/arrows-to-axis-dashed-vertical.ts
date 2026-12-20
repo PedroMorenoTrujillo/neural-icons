@@ -15,13 +15,6 @@ export const iconArrowsToAxisDashedVertical = defineIcon({
     'lucide',
   ],
   paths: [
-    'M12 10V8',
-    'M12 16v-2',
-    'M12 22v-2',
-    'M12 4V2',
-    'M16 12h6',
-    'm19 15-3-3 3-3',
-    'M2 12h6',
-    'm5 15 3-3-3-3',
+    'M12 3.5L12 6.5M12 10.5L12 13.5M12 17.5L12 20.5M4.1 8L7.9 12L4.1 16M3 12L7 12M19.9 8L16.1 12L19.9 16M21 12L17 12',
   ],
 });

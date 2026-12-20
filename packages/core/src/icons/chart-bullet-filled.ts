@@ -12,10 +12,8 @@ export const iconChartBulletFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  separatePaths: true,
   paths: [
-    'M3.5 6.5h17q1 0 1 1v9q0 1-1 1h-17q-1 0-1-1v-9q0-1 1-1ZM5 9v6h14V9z',
-    'M4.5 10.5h8v3h-8zM15 4h2.5v16H15z',
+    'M3 7H12q1 0 1 1v8q0 1 -1 1h-9q-1 0 -1 -1v-8q0 -1 1 -1zM15.5 4H17.2q0.5 0 0.5 0.5v15q0 0.5 -0.5 0.5h-1.7q-0.5 0 -0.5 -0.5v-15q0 -0.5 0.5 -0.5zM20 7H21.5q0.5 0 0.5 0.5v9q0 0.5 -0.5 0.5h-1.5q-0.5 0 -0.5 -0.5v-9q0 -0.5 0.5 -0.5zM3.4 11H10.4q0.5 0 0.5 0.5v1q0 0.5 -0.5 0.5h-7q-0.5 0 -0.5 -0.5v-1q0 -0.5 0.5 -0.5z',
   ],
+  stroke: 'none',
 });

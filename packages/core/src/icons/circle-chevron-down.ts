@@ -14,5 +14,8 @@ export const iconCircleChevronDown = defineIcon({
     'action',
     'lucide',
   ],
-  paths: ['M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z', 'm16 10-4 4-4-4'],
+  paths: [
+    'M3.25 12a8.75 8.75 0 1 1 17.5 0a8.75 8.75 0 1 1 -17.5 0z',
+    'M16 10L12 14L8 10',
+  ],
 });

@@ -6,13 +6,7 @@ export const iconDamFilled = defineIcon({
   tags: ['dam', 'electricity', 'energy', 'water', 'system', 'lucide', 'filled'],
   variant: 'filled',
   paths: [
-    'M11 11.31c1.17.56 1.54 1.69 3.5 1.69 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1',
-    'M11.75 18c.35.5 1.45 1 2.75 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1',
-    'M2 10h4',
-    'M2 14h4',
-    'M2 18h4',
-    'M2 6h4',
-    'M7 3a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1L10 4a1 1 0 0 0-1-1z',
+    'M5.2 7L18.8 7L18 3L6 3L5.2 7zM5 8L3 18Q6.206 16.077 9 16.208L9 11L11 11L11 16.583Q11.508 16.754 12 17Q12.492 16.754 13 16.583L13 11L15 11L15 16.208Q17.794 16.077 21 18L19 8L19 9L5 9L5 8zM3 20Q7 17 12 20T21 20V22Q17 24 12 22T3 22z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

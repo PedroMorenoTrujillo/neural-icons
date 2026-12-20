@@ -5,11 +5,6 @@ export const iconCirclePile = defineIcon({
   category: 'action',
   tags: ['circle-pile', 'off', 'zero', 'record', 'shape', 'action', 'lucide'],
   paths: [
-    'M14 19a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-    'M14 5a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-    'M18 12a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-    'M22 19a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-    'M6 19a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-    'M10 12a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
+    'M8.2 7a3.8 3.8 0 1 1 7.6 0a3.8 3.8 0 1 1 -7.6 0zM3.2 16a3.8 3.8 0 1 1 7.6 0a3.8 3.8 0 1 1 -7.6 0zM13.2 16a3.8 3.8 0 1 1 7.6 0a3.8 3.8 0 1 1 -7.6 0z',
   ],
 });

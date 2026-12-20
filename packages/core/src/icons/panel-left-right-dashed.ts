@@ -14,14 +14,6 @@ export const iconPanelLeftRightDashed = defineIcon({
     'lucide',
   ],
   paths: [
-    'M15 10V9',
-    'M15 15v-1',
-    'M15 21v-2',
-    'M15 5V3',
-    'M9 10V9',
-    'M9 15v-1',
-    'M9 21v-2',
-    'M9 5V3',
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
+    'M5 4L19 4Q21 4 21 6L21 18Q21 20 19 20L5 20Q3 20 3 18L3 6Q3 4 5 4zM8 4L8 6M8 10L8 14M8 18L8 20M16 4L16 6M16 10L16 14M16 18L16 20',
   ],
 });

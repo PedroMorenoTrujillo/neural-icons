@@ -14,7 +14,6 @@ export const iconToggleLeft = defineIcon({
     'lucide',
   ],
   paths: [
-    'M12 12a3 3 0 1 0 -6 0a3 3 0 1 0 6 0z',
-    'M9 5H15a7 7 0 0 1 7 7V12a7 7 0 0 1 -7 7H9a7 7 0 0 1 -7 -7V12a7 7 0 0 1 7 -7z',
+    'M8 7H16q5 0 5 5v0q0 5 -5 5h-8q-5 0 -5 -5v0q0 -5 5 -5zM6 12a2 2 0 1 1 4 0a2 2 0 1 1 -4 0z',
   ],
 });

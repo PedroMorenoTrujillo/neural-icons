@@ -1,4 +1,3 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
-  <path d="M10 13a5 5 0 0 0 7.54.54l2-2a5 5 0 0 0-7.07-7.07l-.72.71"/>
-  <path d="M14 11a5 5 0 0 0-7.54-.54l-2 2a5 5 0 0 0 7.07 7.07l.71-.71"/>
+  <path d="M13.45 10.496L11.654 6.644Q9.964 3.019 6.338 4.71Q2.713 6.4 4.404 10.025L5.672 12.744Q7.362 16.369 10.081 15.102M10.55 13.504L12.346 17.356Q14.036 20.981 17.662 19.29Q21.287 17.6 19.596 13.975L18.328 11.256Q16.638 7.631 13.919 8.898"/>
 </svg>

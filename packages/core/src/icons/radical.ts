@@ -13,8 +13,5 @@ export const iconRadical = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 -0.479) scale(1.00000)',
-  paths: [
-    'M3 12h3.28a1 1 0 0 1 .948.684l2.298 7.934a.5.5 0 0 0 .96-.044L13.82 4.771A1 1 0 0 1 14.792 4H21',
-  ],
+  paths: ['M3.12 12L6.08 12L10.52 19.4L14.96 4.6L20.88 4.6'],
 });

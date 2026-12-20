@@ -5,10 +5,8 @@ export const iconShapesFilled = defineIcon({
   category: 'action',
   tags: ['shapes', 'texto y creatividad', 'elegir una forma básica', 'filled'],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.5186 0.8889) scale(0.0925923)',
-  fillRule: 'nonzero',
   paths: [
-    'M111.59 181.47A8 8 0 0 1 104 192H24a8 8 0 0 1-7.59-10.53l40-120a8 8 0 0 1 15.18 0ZM208 76a52 52 0 1 0-52 52a52.06 52.06 0 0 0 52-52m16 68h-88a8 8 0 0 0-8 8v56a8 8 0 0 0 8 8h88a8 8 0 0 0 8-8v-56a8 8 0 0 0-8-8z',
+    'M3.92 13.63L9.08 13.63Q10.37 13.63 10.37 14.92L10.37 20.08Q10.37 21.37 9.08 21.37L3.92 21.37Q2.63 21.37 2.63 20.08L2.63 14.92Q2.63 13.63 3.92 13.63zM13.15 17.5a4.35 4.35 0 1 1 8.7 0a4.35 4.35 0 1 1 -8.7 0zM12 1.5L18.5 11H5.5z',
   ],
+  stroke: 'none',
 });

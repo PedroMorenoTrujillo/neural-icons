@@ -13,6 +13,7 @@ export const iconRussianRuble = defineIcon({
     'commerce',
     'lucide',
   ],
-  transform: 'translate(1 0) scale(1.00000)',
-  paths: ['M4 16h6', 'M7 20V5a1 1 0 0 1 1-1h6a4 4 0 0 1 0 8H4'],
+  paths: [
+    'M7.84 18.55L7.84 5.45L12.96 5.45Q17.76 5.45 17.76 9.707Q17.76 13.965 12.96 13.965L7.84 13.965M5 15 15 15M5 12 9 12',
+  ],
 });

@@ -14,6 +14,7 @@ export const iconMove3d = defineIcon({
     'navigation',
     'lucide',
   ],
-  transform: 'translate(0.5 -0.5) scale(1.00000)',
-  paths: ['M5 3v16h16', 'm5 19 6-6', 'm2 6 3-3 3 3', 'm18 16 3 3-3 3'],
+  paths: [
+    'M12 13V3M9 6L12 3L15 6M12 13L3 18M3 14V18H7M12 13L21 18M17 18H21V14',
+  ],
 });

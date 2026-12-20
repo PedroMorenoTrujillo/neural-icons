@@ -14,13 +14,9 @@ export const iconHouseArrowLeftFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M12.343 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v2.354',
-    'm18 15-3 3',
-    'M21 18h-6l3 3',
-    'M9 21v-8a1 1 0 0 1 1-.999h4a1 1 0 0 1 .857.485',
+    'M12 2L1.75 10.75L4 11L4 21L20 21L20 11L22.25 10.75L12 2zM11.064 14.375L16.29 14.375L16.29 12.425L11.064 12.425L12.78 10.67L11.532 9.422L7.554 13.4L11.532 17.378L12.78 16.13L11.064 14.375z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

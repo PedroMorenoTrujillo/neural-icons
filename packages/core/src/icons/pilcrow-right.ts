@@ -13,12 +13,7 @@ export const iconPilcrowRight = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   paths: [
-    'M10 3v11',
-    'M10 9H7a1 1 0 0 1 0-6h8',
-    'M14 3v11',
-    'm18 14 4 4H2',
-    'm22 18-4 4',
+    'M11.02 4L5.66 4C0.3 4 0.3 14 5.66 14L6.33 14M6.33 4L6.33 20M9.68 4L9.68 20M14.6 13L21.9 13M18.98 10.08L21.9 13L18.98 15.92',
   ],
 });

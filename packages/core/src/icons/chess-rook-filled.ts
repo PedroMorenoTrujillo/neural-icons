@@ -14,13 +14,7 @@ export const iconChessRookFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M5 20a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z',
-    'M10 2v2',
-    'M14 2v2',
-    'm17 18-1-9',
-    'M6 2v5a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2',
-    'M6 4h12',
-    'm7 18 1-9',
+    'M5 19.675L19 19.675Q20.325 19.675 20.325 21L20.325 21Q20.325 22.325 19 22.325L5 22.325Q3.675 22.325 3.675 21L3.675 21Q3.675 19.675 5 19.675zM5 18L7 11L5 9V3H10V6H14V3H19V9L17 11L19 18z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

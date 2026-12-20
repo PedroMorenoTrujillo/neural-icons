@@ -16,11 +16,7 @@ export const iconChocolateBarFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M12 2v10',
-    'M17 12V4.4a.4.4 0 0 0-.4-.4A1.6 1.6 0 0 1 15 2.4a.4.4 0 0 0-.4-.4H9a2 2 0 0 0-2 2v8',
-    'M5 14a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1 2 2 0 0 1-.9-.203l-1.2-.594a2 2 0 0 0-1.8 0l-1.2.594a2 2 0 0 1-1.8 0l-1.2-.594a2 2 0 0 0-1.8 0l-1.2.594a2 2 0 0 1-.9.198A1 1 0 0 1 5 16z',
-    'M7 16.748V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3.252',
-    'M7 7h10',
+    'M5 2H11V7H5zM13 2H19V7H13zM5 9H11V13L5 11zM13 9H19V16L13 14zM5 13L19 18V22H5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

@@ -13,8 +13,5 @@ export const iconOption = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M14 3h7',
-    'M3 3h5.28a1 1 0 0 1 .948.684l5.544 16.632a1 1 0 0 0 .949.684H21',
-  ],
+  paths: ['M3 5H8L16 19H21M15 5H21'],
 });

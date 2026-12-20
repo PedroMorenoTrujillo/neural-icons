@@ -6,9 +6,7 @@ export const iconMergeFilled = defineIcon({
   tags: ['merge', 'combine', 'join', 'unite', 'system', 'lucide', 'filled'],
   variant: 'filled',
   paths: [
-    'm8 6 4-4 4 4',
-    'M12 2v10.3a4 4 0 0 1-1.172 2.872L4 22',
-    'm20 22-5-5',
+    'M5 21L3 19L10 12L3 5L5 3L12.5 10.5L16 10.5L13.5 8L15.5 6L21.5 12L15.5 18L13.5 16L16 13.5L12.5 13.5L5 21z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

@@ -16,9 +16,7 @@ export const iconStoneFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M11.264 2.205A4 4 0 0 0 6.42 4.211l-4 8a4 4 0 0 0 1.359 5.117l6 4a4 4 0 0 0 4.438 0l6-4a4 4 0 0 0 1.576-4.592l-2-6a4 4 0 0 0-2.53-2.53z',
-    'M11.99 22 14 12l7.822 3.184',
-    'M14 12 8.47 2.302',
+    'M2 16L5 8L10 13L8 20H5zM7 6L16 3L22 12L11 11zM12 13L22 14L19 20H10z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

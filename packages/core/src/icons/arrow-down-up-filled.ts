@@ -15,6 +15,8 @@ export const iconArrowDownUpFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['m3 16 4 4 4-4', 'M7 20V4', 'm21 8-4-4-4 4', 'M17 4v16'],
-  stroke: 'currentColor',
+  paths: [
+    'M6.75 3L6.75 17L4.5 14.75L2.75 16.5L8.25 22L9.25 21L9.25 3L6.75 3zM17.25 21L17.25 7L19.5 9.25L21.25 7.5L15.75 2L14.75 3L14.75 21L17.25 21z',
+  ],
+  stroke: 'none',
 });

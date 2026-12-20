@@ -14,8 +14,6 @@ export const iconVibrate = defineIcon({
     'lucide',
   ],
   paths: [
-    'm2 8 2 2-2 2 2 2-2 2',
-    'm22 8-2 2 2 2-2 2 2 2',
-    'M10 5H14a2 2 0 0 1 2 2V17a2 2 0 0 1 -2 2H10a2 2 0 0 1 -2 -2V7a2 2 0 0 1 2 -2z',
+    'M9 4H15q2 0 2 2v12q0 2 -2 2h-6q-2 0 -2 -2v-12q0 -2 2 -2zM3 8V16M21 8V16',
   ],
 });

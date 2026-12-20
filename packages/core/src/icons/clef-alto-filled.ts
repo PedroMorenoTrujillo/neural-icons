@@ -14,12 +14,9 @@ export const iconClefAltoFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(-0.5 0) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M10 4v16',
-    'M14 4.764a3 3 0 1 1-.152 4.327A4 4 0 0 1 10 12a4 4 0 0 1 3.848 2.909A3 3 0 1 1 14 19.236',
-    'M6 4v16',
+    'M3 2H6V22H3zM8 2H10V22H8zM12 3C21 0 23 9 17 12C23 15 21 24 12 21V18Q19 20 17 15L12 12L17 9Q19 4 12 6z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

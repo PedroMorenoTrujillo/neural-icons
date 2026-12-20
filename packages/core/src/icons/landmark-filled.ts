@@ -16,12 +16,7 @@ export const iconLandmarkFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M10 18v-7',
-    'M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z',
-    'M14 18v-7',
-    'M18 18v-7',
-    'M3 22h18',
-    'M6 18v-7',
+    'M1 9L12 2L23 9zM2 19H22V22H2zM4.35 11 7.65 11 7.65 17.5 4.35 17.5zM10.35 11 13.65 11 13.65 17.5 10.35 17.5zM16.35 11 19.65 11 19.65 17.5 16.35 17.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

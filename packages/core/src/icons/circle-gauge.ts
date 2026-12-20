@@ -14,10 +14,7 @@ export const iconCircleGauge = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0.021 -0.021) scale(1.00000)',
   paths: [
-    'M15.6 2.7a10 10 0 1 0 5.7 5.7',
-    'M14 12a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-    'M13.4 10.6 19 5',
+    'M3.25 12a8.75 8.75 0 1 1 17.5 0a8.75 8.75 0 1 1 -17.5 0zM6.5 12A5.5 5.5 0 0 1 12 6.5M12 13L16 9M10.5 13a1.5 1.5 0 1 1 3 0a1.5 1.5 0 1 1 -3 0z',
   ],
 });

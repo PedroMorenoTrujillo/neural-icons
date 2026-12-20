@@ -16,9 +16,7 @@ export const iconLayoutFreeformFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M4 3H9a1 1 0 0 1 1 1V9a1 1 0 0 1 -1 1H4a1 1 0 0 1 -1 -1V4a1 1 0 0 1 1 -1z',
-    'M15 4H20a1 1 0 0 1 1 1V10a1 1 0 0 1 -1 1H15a1 1 0 0 1 -1 -1V5a1 1 0 0 1 1 -1z',
-    'M5 14H10a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H5a1 1 0 0 1 -1 -1V15a1 1 0 0 1 1 -1z',
+    'M3.5 2H8.5q1.5 0 1.5 1.5v6q0 1.5 -1.5 1.5h-5q-1.5 0 -1.5 -1.5v-6q0 -1.5 1.5 -1.5zM12.5 7a4.5 4.5 0 1 1 9 0a4.5 4.5 0 1 1 -9 0zM11.5 13H19.5q1.5 0 1.5 1.5v5q0 1.5 -1.5 1.5h-8q-1.5 0 -1.5 -1.5v-5q0 -1.5 1.5 -1.5zM2 17.5a3 3 0 1 1 6 0a3 3 0 1 1 -6 0z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

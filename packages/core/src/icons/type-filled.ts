@@ -15,6 +15,8 @@ export const iconTypeFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M12 4v16', 'M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2', 'M9 20h6'],
-  stroke: 'currentColor',
+  paths: [
+    'M3.2 2.8L20.8 2.8L20.8 6.4L14 6.4L14 21.2L10 21.2L10 6.4L3.2 6.4L3.2 2.8z',
+  ],
+  stroke: 'none',
 });

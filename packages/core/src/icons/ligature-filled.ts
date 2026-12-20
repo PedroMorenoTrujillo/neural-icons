@@ -16,11 +16,7 @@ export const iconLigatureFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M14 12h2v8',
-    'M14 20h4',
-    'M6 12h4',
-    'M6 20h4',
-    'M8 20V8a4 4 0 0 1 7.464-2',
+    'M3.6 21V8Q3.6 2.6 10 2.6H16.4V18.5H21V21.4H13.6V12.4H6.4V21zM6.4 9.6H13.6V5.4H10Q6.4 5.4 6.4 8z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

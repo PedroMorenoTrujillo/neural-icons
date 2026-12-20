@@ -1,11 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
-  <path d="m13 8 .95-.95"/>
-  <path d="M13.95 16.95 13 16"/>
-  <path d="M22 12h-9"/>
-  <path d="M4 12H2"/>
-  <path d="M4.05 16.95 5 16"/>
-  <path d="m5 8-.95-.95"/>
-  <path d="M9 12h.01"/>
-  <path d="M9 19v-2"/>
-  <path d="M9 7V5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+  <path d="M14 2L14 5Q14 6 15 6Q16 6 16 5L16 2Q16 1 15 1Q14 1 14 2zM21.293 2.293L19.293 4.293Q18.586 5 19.293 5.707Q20 6.414 20.707 5.707L22.707 3.707Q23.414 3 22.707 2.293Q22 1.586 21.293 2.293zM15 16.4L15 11.662L18.831 7.831Q19.247 7.415 19.247 7Q19.247 6.585 18.831 6.169Q18.416 5.753 18 5.753Q17.584 5.753 17.169 6.169L13.338 10L2.6 10Q2 10 2 10.6L2 16.4Q2 17 2.6 17L14.4 17Q15 17 15 16.4zM20.707 8.293L22.707 10.293Q23.414 11 22.707 11.707Q22 12.414 21.293 11.707L19.293 9.707Q18.586 9 19.293 8.293Q20 7.586 20.707 8.293z"/>
 </svg>

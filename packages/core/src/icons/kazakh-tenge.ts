@@ -13,5 +13,5 @@ export const iconKazakhTenge = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 8v12', 'M6 4h12', 'M6 8h12'],
+  paths: ['M5.52 7.8L18.48 7.8M12 7.8L12 20.2M5 3.5 19 3.5'],
 });

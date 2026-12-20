@@ -12,5 +12,5 @@ export const iconCircleSmall = defineIcon({
     'action',
     'lucide',
   ],
-  paths: ['M18 12a6 6 0 1 0 -12 0a6 6 0 1 0 12 0z'],
+  paths: ['M6.5 12a5.5 5.5 0 1 1 11 0a5.5 5.5 0 1 1 -11 0z'],
 });

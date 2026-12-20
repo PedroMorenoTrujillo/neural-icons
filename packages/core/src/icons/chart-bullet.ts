@@ -11,7 +11,6 @@ export const iconChartBullet = defineIcon({
     'comparar una medida con una meta',
   ],
   paths: [
-    'M4 7h16a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1z',
-    'M3 12h10M16 5v14',
+    'M4 8H20q1 0 1 1v6q0 1 -1 1h-16q-1 0 -1 -1v-6q0 -1 1 -1zM3 12H12M16 5V19',
   ],
 });

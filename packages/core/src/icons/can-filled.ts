@@ -14,13 +14,9 @@ export const iconCanFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 0.227) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M21 10.5a9 2.5 0 0 1-18 0v8a9 2.5 0 0 0 18 0z',
-    'M21 10.5A9 2.5 25.32 0 0 4.59 3.47 9 2.5 25.32 0 0 21 10.5',
-    'M3 10.5a9 2.5 0 0 1 6.527-2.405',
-    'M9 16.858a31 31 0 0 0 6 0',
+    'M5.6 2L18.4 2Q19 2 19 2.6L19 3.7Q19 4.3 18.4 4.3L5.6 4.3Q5 4.3 5 3.7L5 2.6Q5 2 5.6 2L5.6 2zM7 6L17 6Q19 6 19 8L19 20Q19 22 17 22L7 22Q5 22 5 20L5 8Q5 6 7 6z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

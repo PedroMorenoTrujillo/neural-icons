@@ -13,9 +13,7 @@ export const iconArrowBigUpDash = defineIcon({
     'navigation',
     'lucide',
   ],
-  transform: 'translate(0 0.25) scale(1.00000)',
   paths: [
-    'M14 16a1 1 0 0 0 1-1v-2a1 1 0 0 1 1-1h3.293a.707.707 0 0 0 .5-1.207l-6.939-6.939a1.207 1.207 0 0 0-1.708 0l-6.94 6.94a.707.707 0 0 0 .5 1.206H8a1 1 0 0 1 1 1v2a1 1 0 0 0 1 1z',
-    'M9 20h6',
+    'M9 17.47L9 10.5L4 10.5L12 3.53L20 10.5L15 10.5L15 17.47L9 17.47zM9.5 21L14.5 21',
   ],
 });

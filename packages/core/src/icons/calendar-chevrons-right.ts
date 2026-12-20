@@ -13,13 +13,8 @@ export const iconCalendarChevronsRight = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(-0.5 0.5) scale(1.00000)',
   paths: [
-    'm13 21 3-3-3-3',
-    'M16 2v3',
-    'm19 21 3-3-3-3',
-    'M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4',
-    'M3 9h18',
-    'M8 2v3',
+    'M5.5 5H18.5q2 0 2 2v11.75q0 2 -2 2h-13q-2 0 -2 -2v-11.75q0 -2 2 -2zM3.5 9H20.5M7.5 3V6.25M16.5 3V6.25',
+    'M9.08 12.66L11.27 14.85L9.08 17.04M12.73 12.66L14.92 14.85L12.73 17.04',
   ],
 });

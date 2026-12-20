@@ -4,10 +4,7 @@ export const iconTimer = defineIcon({
   name: 'timer',
   category: 'status',
   tags: ['timer', 'seguridad y estados', 'iniciar un temporizador'],
-  stroke: 'none',
-  transform: 'translate(0.5714 1.2857) scale(0.0892857)',
-  fillRule: 'nonzero',
   paths: [
-    'M128 40a96 96 0 1 0 96 96a96.11 96.11 0 0 0-96-96m0 176a80 80 0 1 1 80-80a80.09 80.09 0 0 1-80 80m45.66-125.66a8 8 0 0 1 0 11.32l-40 40a8 8 0 0 1-11.32-11.32l40-40a8 8 0 0 1 11.32 0M96 16a8 8 0 0 1 8-8h48a8 8 0 0 1 0 16h-48a8 8 0 0 1-8-8z',
+    'M4.5 13.5a7.5 7.5 0 1 1 15 0a7.5 7.5 0 1 1 -15 0zM10 3H14M12 3V6M18 8L20 6M12 14L15 10',
   ],
 });

@@ -5,11 +5,6 @@ export const iconMove = defineIcon({
   category: 'navigation',
   tags: ['move', 'arrows', 'navigation', 'lucide'],
   paths: [
-    'M12 2v20',
-    'm15 19-3 3-3-3',
-    'm19 9 3 3-3 3',
-    'M2 12h20',
-    'm5 9-3 3 3 3',
-    'm9 5 3-3 3 3',
+    'M12 3V21M3 12H21M9 6L12 3L15 6M9 18L12 21L15 18M6 9L3 12L6 15M18 9L21 12L18 15',
   ],
 });

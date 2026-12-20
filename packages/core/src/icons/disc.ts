@@ -5,7 +5,6 @@ export const iconDisc = defineIcon({
   category: 'media',
   tags: ['disc', 'album', 'music', 'songs', 'format', 'cd', 'media', 'lucide'],
   paths: [
-    'M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z',
-    'M14 12a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
+    'M3 12a9 9 0 1 1 18 0a9 9 0 1 1 -18 0zM9.5 12a2.5 2.5 0 1 1 5 0a2.5 2.5 0 1 1 -5 0z',
   ],
 });

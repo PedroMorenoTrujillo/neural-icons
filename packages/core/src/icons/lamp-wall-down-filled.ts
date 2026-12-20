@@ -14,12 +14,9 @@ export const iconLampWallDownFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M19.929 18.629A1 1 0 0 1 19 20H9a1 1 0 0 1-.928-1.371l2-5A1 1 0 0 1 11 13h6a1 1 0 0 1 .928.629z',
-    'M6 3a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z',
-    'M8 6h4a2 2 0 0 1 2 2v5',
+    'M5.3 10.297L5.3 17Q5.3 18.3 4 18.3Q2.7 18.3 2.7 17L2.7 5Q2.7 3.7 4 3.7Q5.3 3.7 5.3 5L5.3 7.372Q12.76 3.903 15.14 6.054Q15.9 6.741 16.142 8L18.75 8L21.75 19L8.25 19L11.25 8L12.859 8Q10.96 7.325 5.3 10.297z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

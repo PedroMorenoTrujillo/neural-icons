@@ -10,10 +10,8 @@ export const iconEggFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.5714 0.5714) scale(0.0892857)',
-  fillRule: 'nonzero',
   paths: [
-    'M216 152a88 88 0 0 1-176 0c0-30.77 10.7-64.46 29.34-92.44C87.53 32.29 109.46 16 128 16s40.47 16.29 58.66 43.56C205.3 87.54 216 121.23 216 152z',
+    'M4.23 14.22C4.23 9.78 7.56 2.01 12 2.01C16.44 2.01 19.77 9.78 19.77 14.22C19.77 24.765 4.23 24.765 4.23 14.22z',
   ],
+  stroke: 'none',
 });

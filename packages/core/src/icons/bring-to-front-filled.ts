@@ -16,9 +16,7 @@ export const iconBringToFrontFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M10 8H14a2 2 0 0 1 2 2V14a2 2 0 0 1 -2 2H10a2 2 0 0 1 -2 -2V10a2 2 0 0 1 2 -2z',
-    'M4 10a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2',
-    'M14 20a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2',
+    'M4 2L13 2Q15 2 15 4L15 13Q15 15 13 15L4 15Q2 15 2 13L2 4Q2 2 4 2zM9 16.75L9 20Q9 22 11 22L20 22Q22 22 22 20L22 11Q22 9 20 9L16.75 9L16.75 13.75Q16.75 16.75 13.75 16.75L9 16.75z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

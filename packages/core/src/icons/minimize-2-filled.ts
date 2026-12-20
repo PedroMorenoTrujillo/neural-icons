@@ -15,6 +15,8 @@ export const iconMinimize2Filled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['m14 10 7-7', 'M20 10h-6V4', 'm3 21 7-7', 'M4 14h6v6'],
-  stroke: 'currentColor',
+  paths: [
+    'M21 11.5L12.5 11.5L12.5 3L15.5 3L15.5 6.5L19 3L21 5L17.5 8.5L21 8.5L21 11.5zM3 12.5L11.5 12.5L11.5 21L8.5 21L8.5 17.5L5 21L3 19L6.5 15.5L3 15.5L3 12.5z',
+  ],
+  stroke: 'none',
 });

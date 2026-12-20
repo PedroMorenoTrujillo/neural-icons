@@ -13,5 +13,8 @@ export const iconStrokeLineCapRound = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M13.99 12H14', 'M2 12h2', 'M2 4h12a8 8 0 0 1 0 16H2', 'M8 12h2'],
+  paths: [
+    'M6 9H18q3 0 3 3v0q0 3 -3 3h-12q-3 0 -3 -3v0q0 -3 3 -3z',
+    'M6 5V7M6 17V19M18 5V7M18 17V19',
+  ],
 });

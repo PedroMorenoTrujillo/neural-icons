@@ -4,11 +4,7 @@ export const iconCloudRainWind = defineIcon({
   name: 'cloud-rain-wind',
   category: 'system',
   tags: ['cloud-rain-wind', 'weather', 'rainfall', 'system', 'lucide'],
-  transform: 'translate(-0.002 -0.501) scale(1.00000)',
   paths: [
-    'M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242',
-    'm9.2 22 3-7',
-    'm9 13-3 7',
-    'm17 13-3 7',
+    'M6.28 13.96C1.275 13.96 1.275 6.52 6.638 6.52C7.71 0.32 17.72 0.94 17.72 7.76C23.082 7.76 22.725 13.96 17.72 13.96L6.28 13.96zM9 16L5 20M15 16L11 20M21 16L17 20',
   ],
 });

@@ -13,10 +13,8 @@ export const iconMessageSquareShare = defineIcon({
     'communication',
     'lucide',
   ],
-  transform: 'translate(0 -0.498) scale(1.00000)',
   paths: [
-    'M12 3H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H20a2 2 0 0 0 2-2v-4',
-    'M16 3h6v6',
-    'm16 9 6-6',
+    'M5 4H19Q21 4 21 6V16Q21 18 19 18H11L5 21V18Q3 18 3 16V6Q3 4 5 4z',
+    'M16.4 10.2L11.2 10.2Q7.6 10.2 7.6 14.2M13.2 7L16.4 10.2L13.2 13.4',
   ],
 });

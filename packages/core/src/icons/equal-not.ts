@@ -13,5 +13,5 @@ export const iconEqualNot = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M5 9L19 9', 'M5 15L19 15', 'M19 5L5 19'],
+  paths: ['M4 8.5H20M4 15.5H20M6 21L18 3'],
 });

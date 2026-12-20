@@ -15,6 +15,8 @@ export const iconChevronsDownFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['m7 6 5 5 5-5', 'm7 13 5 5 5-5'],
-  stroke: 'currentColor',
+  paths: [
+    'M17.522 3.978L19.938 5.889L12 12.168L4.061 5.889L6.478 3.978L12 8.346L17.522 3.978zM17.522 12.378L19.938 14.289L12 20.568L4.061 14.289L6.478 12.378L12 16.746L17.522 12.378z',
+  ],
+  stroke: 'none',
 });

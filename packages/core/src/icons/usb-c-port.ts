@@ -14,7 +14,6 @@ export const iconUsbCPort = defineIcon({
     'lucide',
   ],
   paths: [
-    'M6 12h12',
-    'M6 8H18a4 4 0 0 1 4 4V12a4 4 0 0 1 -4 4H6a4 4 0 0 1 -4 -4V12a4 4 0 0 1 4 -4z',
+    'M7 8L17 8Q21 8 21 12L21 12Q21 16 17 16L7 16Q3 16 3 12L3 12Q3 8 7 8zM8 12L16 12',
   ],
 });

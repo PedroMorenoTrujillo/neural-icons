@@ -13,9 +13,5 @@ export const iconZodiacCapricorn = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M11 21a3 3 0 0 0 3-3V6.5a1 1 0 0 0-7 0',
-    'M7 19V6a3 3 0 0 0-3-3',
-    'M20 17a3 3 0 1 0 -6 0a3 3 0 1 0 6 0z',
-  ],
+  paths: ['M3 6L6 4L10 17L15 4V15Q16 21 21 16C22 10 16 10 13 18L11 21'],
 });

@@ -13,8 +13,5 @@ export const iconZodiacLibra = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M3 16h6.857c.162-.012.19-.323.038-.38a6 6 0 1 1 4.212 0c-.153.057-.125.368.038.38H21',
-    'M3 20h18',
-  ],
+  paths: ['M3 20H21M3 15H9A6 6 0 1 1 15 15H21'],
 });

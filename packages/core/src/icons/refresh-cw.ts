@@ -13,10 +13,5 @@ export const iconRefreshCw = defineIcon({
     'action',
     'lucide',
   ],
-  paths: [
-    'M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8',
-    'M21 3v5h-5',
-    'M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16',
-    'M8 16H3v5',
-  ],
+  paths: ['M4 11A8 8 0 0 1 19 8M14 8H20V3M20 13A8 8 0 0 1 5 16M10 16H4V21'],
 });

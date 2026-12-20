@@ -14,5 +14,7 @@ export const iconArrowUpNarrowWide = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['m3 8 4-4 4 4', 'M7 4v16', 'M11 12h4', 'M11 16h7', 'M11 20h10'],
+  paths: [
+    'M6.25 19.75L6.25 4.25M2.73 10.45L6.25 4.25L9.77 10.45M13 5H15M13 12H18M13 19H21',
+  ],
 });

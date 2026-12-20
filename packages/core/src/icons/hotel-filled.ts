@@ -15,16 +15,7 @@ export const iconHotelFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M10 22v-6.57',
-    'M12 11h.01',
-    'M12 7h.01',
-    'M14 15.43V22',
-    'M15 16a5 5 0 0 0-6 0',
-    'M16 11h.01',
-    'M16 7h.01',
-    'M8 11h.01',
-    'M8 7h.01',
-    'M6 2H18a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H6a2 2 0 0 1 -2 -2V4a2 2 0 0 1 2 -2z',
+    'M19 3L5 3Q4 3 4 4L4 20L2 20L2 22L9 22L9 16L15 16L15 22L22 22L22 20L20 20L20 4Q20 3 19 3zM10.4 6L8 6L8 14L10.4 14L10.4 11L13.6 11L13.6 14L16 14L16 6L13.6 6L13.6 9L10.4 9L10.4 6z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

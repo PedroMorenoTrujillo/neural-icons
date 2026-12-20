@@ -13,10 +13,8 @@ export const iconToggleSwitchFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(1.3333 1.3333) scale(0.0833333)',
-  fillRule: 'nonzero',
   paths: [
-    'M176 56H80a72 72 0 0 0 0 144h96a72 72 0 0 0 0-144m0 112a40 40 0 1 1 40-40a40 40 0 0 1-40 40z',
+    'M8 6H16q6 0 6 6v0q0 6 -6 6h-8q-6 0 -6 -6v0q0 -6 6 -6zM12.25 12a3.75 3.75 0 1 1 7.5 0a3.75 3.75 0 1 1 -7.5 0z',
   ],
+  stroke: 'none',
 });

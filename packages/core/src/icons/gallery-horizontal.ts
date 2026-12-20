@@ -14,8 +14,6 @@ export const iconGalleryHorizontal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M2 3v18',
-    'M8 3H16a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H8a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M22 3v18',
+    'M8.25 4L15.75 4Q17 4 17 5.25L17 18.75Q17 20 15.75 20L8.25 20Q7 20 7 18.75L7 5.25Q7 4 8.25 4zM3 6L3 18M21 6L21 18',
   ],
 });

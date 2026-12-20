@@ -5,10 +5,8 @@ export const iconLampFilled = defineIcon({
   category: 'system',
   tags: ['lamp', 'espacios y hogar', 'identificar una lámpara', 'filled'],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(1.3330 1.3330) scale(0.0833356)',
-  fillRule: 'nonzero',
   paths: [
-    'M246.68 156.4A8 8 0 0 1 240 160h-32v32a8 8 0 0 1-16 0v-32h-56v48h24a8 8 0 0 1 0 16H96a8 8 0 0 1 0-16h24v-48H16a8 8 0 0 1-7.35-11.15l48-112A8 8 0 0 1 64 32h128a8 8 0 0 1 7.35 4.85l48 112a8 8 0 0 1-.67 7.55z',
+    'M7 3L17 3L21 14L13.3 14L13.3 19.7L17 19.7Q18.3 19.7 18.3 21Q18.3 22.3 17 22.3L7 22.3Q5.7 22.3 5.7 21Q5.7 19.7 7 19.7L10.7 19.7L10.7 14L3 14L7 3z',
   ],
+  stroke: 'none',
 });

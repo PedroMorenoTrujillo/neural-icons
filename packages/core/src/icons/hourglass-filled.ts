@@ -10,10 +10,8 @@ export const iconHourglassFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(-0.3077 -0.3077) scale(0.0961538)',
-  fillRule: 'nonzero',
   paths: [
-    'M200 75.64V40a16 16 0 0 0-16-16H72a16 16 0 0 0-16 16v36a16.08 16.08 0 0 0 6.41 12.8l52.26 39.2l-52.27 39.2A16.07 16.07 0 0 0 56 180v36a16 16 0 0 0 16 16h112a16 16 0 0 0 16-16v-35.64a16 16 0 0 0-6.36-12.77L141.26 128l52.38-39.59A16.05 16.05 0 0 0 200 75.64z',
+    'M4 2H20V4.5H18Q18 9 13.5 12Q18 15 18 19.5H20V22H4V19.5H6Q6 15 10.5 12Q6 9 6 4.5H4zM8.5 5Q12 14 15.5 5zM8.5 19H15.5L12 16z',
   ],
+  stroke: 'none',
 });

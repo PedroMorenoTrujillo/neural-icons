@@ -4,10 +4,7 @@ export const iconUsb = defineIcon({
   name: 'usb',
   category: 'system',
   tags: ['usb', 'desarrollo y datos', 'conexión usb'],
-  stroke: 'none',
-  transform: 'translate(2.0000 2.0003) scale(0.0781226)',
-  fillRule: 'nonzero',
   paths: [
-    'm252.44 121.34l-48-32A8 8 0 0 0 192 96v24H72V72h33a32 32 0 1 0 0-16H72a16 16 0 0 0-16 16v48H8a8 8 0 0 0 0 16h48v48a16 16 0 0 0 16 16h32v8a16 16 0 0 0 16 16h32a16 16 0 0 0 16-16v-32a16 16 0 0 0-16-16h-32a16 16 0 0 0-16 16v8H72v-48h120v24a8 8 0 0 0 12.44 6.66l48-32a8 8 0 0 0 0-13.32M136 48a16 16 0 1 1-16 16a16 16 0 0 1 16-16m-16 128h32v32h-32Zm88-30.95V111l25.58 17z',
+    'M12 21V3M9 6L12 3L15 6M12 16L6 13V10M12 13L18 10V8M4.7 9a1.3 1.3 0 1 1 2.6 0a1.3 1.3 0 1 1 -2.6 0zM16.5 5 19.5 5 19.5 8 16.5 8z',
   ],
 });

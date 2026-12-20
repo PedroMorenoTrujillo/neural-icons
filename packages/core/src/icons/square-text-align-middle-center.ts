@@ -14,8 +14,6 @@ export const iconSquareTextAlignMiddleCenter = defineIcon({
     'lucide',
   ],
   paths: [
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M8 10h8',
-    'M10 14h4',
+    'M5.75 3.25H18.25q2.5 0 2.5 2.5v12.5q0 2.5 -2.5 2.5h-12.5q-2.5 0 -2.5 -2.5v-12.5q0 -2.5 2.5 -2.5zM8 10.25 16 10.25M9.5 13.75 14.5 13.75',
   ],
 });

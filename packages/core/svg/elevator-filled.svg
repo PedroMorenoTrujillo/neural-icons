@@ -1,3 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="nonzero" clip-rule="evenodd" aria-hidden="true">
-  <path transform="translate(-1.3333 -1.3333) scale(0.1041667)" d="M208 32H48a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16m-96 24h32a8 8 0 0 1 0 16h-32a8 8 0 0 1 0-16m8 152H64V96h56Zm72 0h-56V96h56z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+  <path d="M19 2L5 2Q3 2 3 4L3 20Q3 22 5 22L11 22L11 11L13 11L13 22L19 22Q21 22 21 20L21 4Q21 2 19 2zM5.84 8.89L4.895 7.945L8 4.84L11.105 7.945L10.16 8.89L8 6.73L5.84 8.89zM19.105 6.055L18.16 5.11L16 7.27L13.84 5.11L12.895 6.055L16 9.16L19.105 6.055z"/>
 </svg>

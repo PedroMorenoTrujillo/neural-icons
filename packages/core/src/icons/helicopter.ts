@@ -13,14 +13,5 @@ export const iconHelicopter = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M11 17v4',
-    'M14 3v8a2 2 0 0 0 2 2h5.865',
-    'M17 17v4',
-    'M18 17a4 4 0 0 0 4-4 8 6 0 0 0-8-6 6 5 0 0 0-6 5v3a2 2 0 0 0 2 2z',
-    'M2 10v5',
-    'M6 3h16',
-    'M7 21h14',
-    'M8 13H2',
-  ],
+  paths: ['M3 7L5 13H9C9 6 21 7 21 16H10L9 13M14 9V4M7 4H21M9 20H20M14 16V20'],
 });

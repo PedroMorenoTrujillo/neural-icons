@@ -14,13 +14,7 @@ export const iconTrendingUpDownFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0.5 0) scale(1.00000)',
   variant: 'filled',
-  paths: [
-    'M14.828 14.828 21 21',
-    'M21 16v5h-5',
-    'm21 3-9 9-4-4-6 6',
-    'M21 8V3h-5',
-  ],
-  stroke: 'currentColor',
+  paths: ['M1.5 15.5L10 5L19 13.75V9.5H22V18.5H13V15.5H17L10 9L4 17.5z'],
+  stroke: 'none',
 });

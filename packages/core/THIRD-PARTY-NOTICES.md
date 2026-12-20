@@ -1,5 +1,7 @@
 # Third-party artwork
 
+The lists below retain the credits of the 1.4.0 catalog. For replacement drawings, entries below document the earlier artwork. See docs/qa/catalog-artwork.csv in the source repository for the per-family history.
+
 The following families use Phosphor Icons Regular and Fill artwork, version 2.1.1, scaled and centered in a 24-unit viewport. The upstream family name appears in parentheses. Both variants retain the upstream copyright and MIT license reproduced in LICENSE.
 
 https://github.com/phosphor-icons/core

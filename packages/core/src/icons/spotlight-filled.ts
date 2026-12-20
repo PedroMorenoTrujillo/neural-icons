@@ -14,14 +14,9 @@ export const iconSpotlightFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(-0.028 0) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M15.295 19.562 16 22',
-    'm17 16 3.758 2.098',
-    'm19 12.5 3.026-.598',
-    'M7.61 6.3a3 3 0 0 0-3.92 1.3l-1.38 2.79a3 3 0 0 0 1.3 3.91l6.89 3.597a1 1 0 0 0 1.342-.447l3.106-6.211a1 1 0 0 0-.447-1.341z',
-    'M8 9V2',
+    'M13 2L2.5 11L10 18L11 17.364L11 19L7 19L7 22L17 22L17 19L13.5 19L13.5 15.773L21 11L18.143 7.786L22 11L22 2L16.349 5.767L13 2z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

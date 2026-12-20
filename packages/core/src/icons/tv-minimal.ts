@@ -14,8 +14,5 @@ export const iconTvMinimal = defineIcon({
     'media',
     'lucide',
   ],
-  paths: [
-    'M7 21h10',
-    'M4 3H20a2 2 0 0 1 2 2V15a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-  ],
+  paths: ['M5 4H19q2 0 2 2v9q0 2 -2 2h-14q-2 0 -2 -2v-9q0 -2 2 -2zM7 20.5H17'],
 });

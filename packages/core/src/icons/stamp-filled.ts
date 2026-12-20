@@ -15,10 +15,6 @@ export const iconStampFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: [
-    'M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13',
-    'M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z',
-    'M5 22h14',
-  ],
-  stroke: 'currentColor',
+  paths: ['M4 17Q4 12 9 10C8 8 6 2 12 2S16 8 15 10Q20 12 20 17zM4 19H20V22H4z'],
+  stroke: 'none',
 });

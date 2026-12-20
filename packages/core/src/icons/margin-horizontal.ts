@@ -14,8 +14,8 @@ export const iconMarginHorizontal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M10 9H14a1 1 0 0 1 1 1V14a1 1 0 0 1 -1 1H10a1 1 0 0 1 -1 -1V10a1 1 0 0 1 1 -1z',
-    'M21 3v18',
-    'M3 3v18',
+    'M9 8H15q1 0 1 1v6q0 1 -1 1h-6q-1 0 -1 -1v-6q0 -1 1 -1z',
+    'M3.5 6L3.5 18',
+    'M20.5 18L20.5 6',
   ],
 });
