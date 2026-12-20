@@ -13,5 +13,5 @@ export const iconArmenianDram = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M11 10h8', 'M11 14h8', 'M17 20V10a6 6 0 0 0-12 0'],
+  paths: ['M5 9C5 2 17 2 17 9V21M10 12H20M10 16H20'],
 });

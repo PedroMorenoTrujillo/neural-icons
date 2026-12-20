@@ -15,6 +15,8 @@ export const iconTombstoneFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M11 10h2', 'M19 21V10a7 7 0 0 0-14 0v11', 'M2 21h20', 'M9 14h6'],
-  stroke: 'currentColor',
+  paths: [
+    'M19 19L21 19L21 22L3 22L3 19L5 19L5 10C5 0 19 0 19 10L19 19zM11 7L13 7L13 10L16 10L16 12L13 12L13 16L11 16L11 12L8 12L8 10L11 10L11 7z',
+  ],
+  stroke: 'none',
 });

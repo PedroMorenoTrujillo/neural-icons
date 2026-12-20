@@ -13,8 +13,5 @@ export const iconZodiacOphiuchus = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M3 10a6.06 6.06 0 0 1 9 0 6.06 6.06 0 0 0 9 0',
-    'M6 3v12a6 6 0 0 0 12 0V3',
-  ],
+  paths: ['M5 4V14C5 23 19 23 19 14V4M3 16L21 8'],
 });

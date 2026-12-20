@@ -14,10 +14,5 @@ export const iconRotate3d = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0.101 0) scale(1.00000)',
-  paths: [
-    'm15.194 13.707 3.814 1.86-1.86 3.814',
-    'M16.472 7.528A5 10 0 1 0 13 21.798',
-    'M21.798 11A10 5 0 1 0 19 15.57',
-  ],
+  paths: ['M12 3V21M8 8Q2 9 2 12C2 18 22 18 22 12Q22 9 16 8M19 5L16 8L19 11'],
 });

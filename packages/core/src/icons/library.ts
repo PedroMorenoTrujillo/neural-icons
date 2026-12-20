@@ -13,5 +13,5 @@ export const iconLibrary = defineIcon({
     'file',
     'lucide',
   ],
-  paths: ['m16 6 4 14', 'M12 6v14', 'M8 8v12', 'M4 4v16'],
+  paths: ['M4 4V20M8 4V20M12 6V20M16 5L21 20'],
 });

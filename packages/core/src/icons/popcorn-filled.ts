@@ -16,10 +16,7 @@ export const iconPopcornFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M18 8a2 2 0 0 0 0-4 2 2 0 0 0-4 0 2 2 0 0 0-4 0 2 2 0 0 0-4 0 2 2 0 0 0 0 4',
-    'M10 22 9 8',
-    'm14 22 1-14',
-    'M20 8c.5 0 .9.4.8 1l-2.6 12c-.1.5-.7 1-1.2 1H7c-.6 0-1.1-.4-1.2-1L3.2 9c-.1-.6.3-1 .8-1Z',
+    'M4 10H8L9 22H6zM10 10H14L13 22H11zM16 10H20L18 22H15zM4 8C1 6 5 1 9 4Q12 0 15 4C19 1 23 6 20 8z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

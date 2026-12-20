@@ -15,6 +15,8 @@ export const iconZodiacAriesFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M12 7.5a4.5 4.5 0 1 1 5 4.5', 'M7 12a4.5 4.5 0 1 1 5-4.5V21'],
-  stroke: 'currentColor',
+  paths: [
+    'M10.5 22C11 4 4 1 4.5 8Q4.5 9 6.5 10L5 12C-2 8 4 -6 12 8C20 -6 26 8 19 12L17.5 10Q19.5 9 19.5 8C20 1 13 4 13.5 22z',
+  ],
+  stroke: 'none',
 });

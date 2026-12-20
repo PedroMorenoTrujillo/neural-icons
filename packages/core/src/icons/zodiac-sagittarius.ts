@@ -13,5 +13,5 @@ export const iconZodiacSagittarius = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M15 3h6v6', 'M21 3 3 21', 'm9 9 6 6'],
+  paths: ['M4 20L20 4M10 4H20V14M4 9L15 20'],
 });

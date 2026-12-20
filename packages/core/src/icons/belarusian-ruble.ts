@@ -13,9 +13,7 @@ export const iconBelarusianRuble = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(1 0) scale(1.00000)',
   paths: [
-    'M3 16h10',
-    'M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7',
+    'M3.71 5.7L7.94 5.7Q10.76 5.7 10.76 8.85Q10.76 12 7.94 12L3.71 12M7.94 12Q11.23 12 11.23 15.15Q11.23 18.3 7.94 18.3L3.71 18.3L3.71 5.7M15 19V9M15 13Q17 9 21 9',
   ],
 });

@@ -15,6 +15,8 @@ export const iconArmenianDramFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M11 10h8', 'M11 14h8', 'M17 20V10a6 6 0 0 0-12 0'],
-  stroke: 'currentColor',
+  paths: [
+    'M4 10C3 0 18.5 0 18.5 9L18.5 11L21 11L21 13.3L18.5 13.3L18.5 15L21 15L21 17.3L18.5 17.3L18.5 22L15.75 22L15.75 17.3L9 17.3L9 15L15.75 15L15.75 13.3L9 13.3L9 11L15.75 11L15.75 9C15.75 4 6 4 6.5 10L4 10z',
+  ],
+  stroke: 'none',
 });

@@ -13,5 +13,5 @@ export const iconZodiacTaurus = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M18 15a6 6 0 1 0 -12 0a6 6 0 1 0 12 0z', 'M18 3A6 6 0 0 1 6 3'],
+  paths: ['M5.5 14.5a6.5 6.5 0 1 1 13 0a6.5 6.5 0 1 1 -13 0zM3 3Q12 13 21 3'],
 });

@@ -13,5 +13,5 @@ export const iconZodiacPisces = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M19 21a15 15 0 0 1 0-18', 'M20 12H4', 'M5 3a15 15 0 0 1 0 18'],
+  paths: ['M5 3Q13 12 5 21M19 3Q11 12 19 21M4 12 20 12'],
 });

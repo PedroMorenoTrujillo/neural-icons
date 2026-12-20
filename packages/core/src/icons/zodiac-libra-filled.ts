@@ -16,8 +16,7 @@ export const iconZodiacLibraFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M3 16h6.857c.162-.012.19-.323.038-.38a6 6 0 1 1 4.212 0c-.153.057-.125.368.038.38H21',
-    'M3 20h18',
+    'M2 18.5H22V21.5H2zM2 16V13.5H6A7 7 0 1 1 18 13.5H22V16H13V14C19 7 5 7 11 14V16z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

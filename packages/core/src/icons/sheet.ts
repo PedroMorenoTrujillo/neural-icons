@@ -13,11 +13,5 @@ export const iconSheet = defineIcon({
     'file',
     'lucide',
   ],
-  paths: [
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M3 9L21 9',
-    'M3 15L21 15',
-    'M9 9L9 21',
-    'M15 9L15 21',
-  ],
+  paths: ['M5 3H15L20 8V21H5zM15 3V8H20M9 12H16M9 16H16'],
 });
