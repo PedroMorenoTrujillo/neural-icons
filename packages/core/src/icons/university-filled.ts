@@ -15,16 +15,9 @@ export const iconUniversityFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M14 21v-3a2 2 0 0 0-4 0v3',
-    'M18 12h.01',
-    'M18 16h.01',
-    'M22 7a1 1 0 0 0-1-1h-2a2 2 0 0 1-1.143-.359L13.143 2.36a2 2 0 0 0-2.286-.001L6.143 5.64A2 2 0 0 1 5 6H3a1 1 0 0 0-1 1v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z',
-    'M6 12h.01',
-    'M6 16h.01',
-    'M14 10a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
+    'M17 1L11 1L11 4.545L1 10L23 10L13 4.545L13 4L17 4L17 1zM7.6 11.5L4.4 11.5L4.4 17.5L7.6 17.5L7.6 11.5zM10.4 11.5L13.6 11.5L13.6 17.5L10.4 17.5L10.4 11.5zM19.6 11.5L16.4 11.5L16.4 17.5L19.6 17.5L19.6 11.5zM22 22L22 19L2 19L2 22L22 22z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

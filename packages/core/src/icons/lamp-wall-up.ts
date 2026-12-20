@@ -13,10 +13,5 @@ export const iconLampWallUp = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
-  paths: [
-    'M19.929 9.629A1 1 0 0 1 19 11H9a1 1 0 0 1-.928-1.371l2-5A1 1 0 0 1 11 4h6a1 1 0 0 1 .928.629z',
-    'M6 15a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z',
-    'M8 18h4a2 2 0 0 0 2-2v-5',
-  ],
+  paths: ['M12 15L18 15L21 6L9 6L12 15zM4 19L4 7M4 14Q15 21 15 15'],
 });

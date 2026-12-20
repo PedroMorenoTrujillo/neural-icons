@@ -13,9 +13,5 @@ export const iconTowelRack = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M22 7h-2',
-    'M6.5 3h11A2.5 2.5 0 0 1 20 5.5V20a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V5.5a1 1 0 0 0-5 0V17a1 1 0 0 0 1 1h4',
-    'M9 7H2',
-  ],
+  paths: ['M3 6H21M6 6V20H16V6M16 16H19V6M6 16H16'],
 });

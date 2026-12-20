@@ -14,12 +14,9 @@ export const iconLampWallUpFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M19.929 9.629A1 1 0 0 1 19 11H9a1 1 0 0 1-.928-1.371l2-5A1 1 0 0 1 11 4h6a1 1 0 0 1 .928.629z',
-    'M6 15a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z',
-    'M8 18h4a2 2 0 0 0 2-2v-5',
+    'M5.3 13.703L5.3 7Q5.3 5.7 4 5.7Q2.7 5.7 2.7 7L2.7 19Q2.7 20.3 4 20.3Q5.3 20.3 5.3 19L5.3 16.628Q12.76 20.097 15.14 17.946Q15.9 17.259 16.142 16L18.75 16L21.75 5L8.25 5L11.25 16L12.859 16Q10.96 16.675 5.3 13.703z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

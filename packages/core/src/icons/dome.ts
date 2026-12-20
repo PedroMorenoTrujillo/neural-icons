@@ -13,13 +13,5 @@ export const iconDome = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
-  paths: [
-    'M10 21v-3a2 2 0 0 1 4 0v3',
-    'M12 2v2',
-    'M18 12v9',
-    'M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1z',
-    'M4 12a8 8 0 0 1 16 0',
-    'M6 12v9',
-  ],
+  paths: ['M3 19H21V15H3zM4 15Q4 6 12 6T20 15M12 6V3M9 15Q9 7 12 6Q15 7 15 15'],
 });

@@ -13,13 +13,5 @@ export const iconFence = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M4 3 2 5v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z',
-    'M6 8h4',
-    'M6 18h4',
-    'm12 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z',
-    'M14 8h4',
-    'M14 18h4',
-    'm20 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z',
-  ],
+  paths: ['M3 9H21M3 16H21M6 21V5L8 3L10 5V21zM14 21V5L16 3L18 5V21z'],
 });

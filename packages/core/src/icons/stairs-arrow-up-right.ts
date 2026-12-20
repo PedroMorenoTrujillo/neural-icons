@@ -14,8 +14,6 @@ export const iconStairsArrowUpRight = defineIcon({
     'lucide',
   ],
   paths: [
-    'M2 21h4a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1V7a1 1 0 0 1 1-1h4',
-    'M5 3h4v4',
-    'M9 3 3 9',
+    'M3 20H9V15H15V10H21V4M4.723 11.277L11.277 4.723M6.034 4.723L11.277 4.723L11.277 9.966',
   ],
 });

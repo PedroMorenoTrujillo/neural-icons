@@ -4,10 +4,7 @@ export const iconLighthouse = defineIcon({
   name: 'lighthouse',
   category: 'navigation',
   tags: ['lighthouse', 'mapas y exterior', 'localizar un faro'],
-  stroke: 'none',
-  transform: 'translate(0.5712 1.2853) scale(0.0892873)',
-  fillRule: 'nonzero',
   paths: [
-    'M208 80a8 8 0 0 0-8 8v16h-11.15L184 55.2a8 8 0 0 0-2.68-5.2l-42.88-38.12l-.2-.17a16 16 0 0 0-20.48 0l-.2.17L74.68 50A8 8 0 0 0 72 55.2L67.15 104H56V88a8 8 0 0 0-16 0v24a8 8 0 0 0 8 8h17.54l-9.47 94.48A16 16 0 0 0 72 232h112a16 16 0 0 0 15.92-17.56L190.46 120H208a8 8 0 0 0 8-8V88a8 8 0 0 0-8-8m-80-56l27 24h-54ZM87.24 64h81.52l4 40H136V88a8 8 0 0 0-16 0v16H83.23ZM72 216l4-40h104l4 40Zm106.39-56H77.61l4-40h92.76z',
+    'M8 21L10 11H14L16 21zM7 11H17M9 11V6H15V11M7 6L12 3L17 6M4 8L2 9M20 8L22 9M9 17L15 14',
   ],
 });

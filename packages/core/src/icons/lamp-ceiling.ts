@@ -12,10 +12,7 @@ export const iconLampCeiling = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 1.002) scale(1.00000)',
   paths: [
-    'M12 2v5',
-    'M14.829 15.998a3 3 0 1 1-5.658 0',
-    'M20.92 14.606A1 1 0 0 1 20 16H4a1 1 0 0 1-.92-1.394l3-7A1 1 0 0 1 7 7h10a1 1 0 0 1 .92.606z',
+    'M7.68 8L16.32 8L20.64 17L3.36 17L7.68 8zM12 3 12 8M10.25 18a1.75 1.75 0 1 1 3.5 0a1.75 1.75 0 1 1 -3.5 0z',
   ],
 });

@@ -5,10 +5,8 @@ export const iconDoorFilled = defineIcon({
   category: 'system',
   tags: ['door', 'espacios y hogar', 'localizar una puerta', 'filled'],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.5714 0.5714) scale(0.0892857)',
-  fillRule: 'nonzero',
   paths: [
-    'M232 216h-24V40a16 16 0 0 0-16-16H64a16 16 0 0 0-16 16v176H24a8 8 0 0 0 0 16h208a8 8 0 0 0 0-16m-68-72a12 12 0 1 1 12-12a12 12 0 0 1-12 12z',
+    'M2 20H22V22H2zM5 18V4L13 7V18zM7 2H19V18H16V5zM8.75 13a1.25 1.25 0 1 1 2.5 0a1.25 1.25 0 1 1 -2.5 0z',
   ],
+  stroke: 'none',
 });

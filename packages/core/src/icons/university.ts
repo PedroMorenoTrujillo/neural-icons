@@ -14,14 +14,5 @@ export const iconUniversity = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
-  paths: [
-    'M14 21v-3a2 2 0 0 0-4 0v3',
-    'M18 12h.01',
-    'M18 16h.01',
-    'M22 7a1 1 0 0 0-1-1h-2a2 2 0 0 1-1.143-.359L13.143 2.36a2 2 0 0 0-2.286-.001L6.143 5.64A2 2 0 0 1 5 6H3a1 1 0 0 0-1 1v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z',
-    'M6 12h.01',
-    'M6 16h.01',
-    'M14 10a2 2 0 1 0 -4 0a2 2 0 1 0 4 0z',
-  ],
+  paths: ['M3 9L12 5L21 9H3zM12 5V2H17M3 21H21M6 12V18M12 12V18M18 12V18'],
 });

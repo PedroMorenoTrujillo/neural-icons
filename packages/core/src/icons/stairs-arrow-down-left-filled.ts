@@ -16,9 +16,7 @@ export const iconStairsArrowDownLeftFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M2 21h4a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1V7a1 1 0 0 1 1-1h4',
-    'm3 9 6-6',
-    'M7 9H3V5',
+    'M2 18.5H7.5V13.5H13.5V8.5H19.5V3H22.5V11.5H16.5V16.5H10.5V21.5H2zM12.425 5.214L8.033 9.606L10.95 9.639L10.95 11.736L4.264 11.736L4.264 5.05L6.361 5.05L6.394 7.967L10.786 3.575L12.425 5.214z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

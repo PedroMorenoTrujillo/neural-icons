@@ -10,10 +10,8 @@ export const iconMailboxFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.5714 0.9286) scale(0.0892857)',
-  fillRule: 'nonzero',
   paths: [
-    'M104 152a8 8 0 0 1-8 8H56a8 8 0 0 1 0-16h40a8 8 0 0 1 8 8m64-120h24a8 8 0 0 0 0-16h-32a8 8 0 0 0-8 8v32h16Zm72 84v60a16 16 0 0 1-16 16h-88v32a8 8 0 0 1-16 0v-32H32a16 16 0 0 1-16-16v-60a60.07 60.07 0 0 1 60-60h76v88a8 8 0 0 0 16 0V56h12a60.07 60.07 0 0 1 60 60m-120 0a44 44 0 0 0-88 0v60h88z',
+    'M10 3L17 3Q22 3 22 9L22 17L13.5 17L13.5 22L11 22L11 16L12 16L12 8Q12 5 10 3zM2 17L2 9C2 2 10 2 10 9L10 17L2 17zM14 13L16.5 13L16.5 9L19 9L19 6.5L14 6.5L14 13zM4 9L8 9L8 11L4 11L4 9z',
   ],
+  stroke: 'none',
 });

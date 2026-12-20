@@ -14,8 +14,6 @@ export const iconMirrorRectangular = defineIcon({
     'lucide',
   ],
   paths: [
-    'M11 6 8 9',
-    'm16 7-8 8',
-    'M6 2H18a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H6a2 2 0 0 1 -2 -2V4a2 2 0 0 1 2 -2z',
+    'M7 3H17q2 0 2 2v14q0 2 -2 2h-10q-2 0 -2 -2v-14q0 -2 2 -2zM9 12L13 8M11 16L15 12',
   ],
 });

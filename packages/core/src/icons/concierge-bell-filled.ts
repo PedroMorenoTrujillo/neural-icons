@@ -14,10 +14,7 @@ export const iconConciergeBellFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z',
-    'M20 16a8 8 0 1 0-16 0',
-    'M12 4v4',
-    'M10 4h4',
+    'M15 2L9 2L9 4L10.75 4L10.75 6.046Q2 6.71 2 17L22 17Q22 6.71 13.25 6.046L13.25 4L15 4L15 2zM22 21.5L22 19L2 19L2 21.5L22 21.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

@@ -16,16 +16,7 @@ export const iconHeaterFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M11 8c2-3-2-3 0-6',
-    'M15.5 8c2-3-2-3 0-6',
-    'M6 10h.01',
-    'M6 14h.01',
-    'M10 16v-4',
-    'M14 16v-4',
-    'M18 16v-4',
-    'M20 6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3',
-    'M5 20v2',
-    'M19 20v2',
+    'M6 5L8 5L8 19L7.4 19L7.4 22L5 22L5 18.828Q4 18.414 4 17L4 11L2 11L2 8L4 8L4 7Q4 5 6 5zM14 5L10 5L10 19L14 19L14 5zM16.6 19L16 19L16 5L18 5Q20 5 20 7L20 14L22 14L22 17L20 17Q20 18.414 19 18.828L19 22L16.6 22L16.6 19z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

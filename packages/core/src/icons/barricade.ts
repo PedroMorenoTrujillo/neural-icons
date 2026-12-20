@@ -4,10 +4,5 @@ export const iconBarricade = defineIcon({
   name: 'barricade',
   category: 'status',
   tags: ['barricade', 'seguridad y estados', 'indicar acceso cortado'],
-  stroke: 'none',
-  transform: 'translate(0.5714 -0.1429) scale(0.0892857)',
-  fillRule: 'nonzero',
-  paths: [
-    'M224 64H32a16 16 0 0 0-16 16v72a16 16 0 0 0 16 16h24v32a8 8 0 0 0 16 0v-32h112v32a8 8 0 0 0 16 0v-32h24a16 16 0 0 0 16-16V80a16 16 0 0 0-16-16m0 64.69L175.31 80H224ZM80.69 80l72 72h-49.38L32 80.69V80ZM32 103.31L80.69 152H32ZM224 152h-48.69l-72-72h49.38L224 151.32z',
-  ],
+  paths: ['M3 8H21V13H3zM5 8V4H8V8M16 8V4H19V8M7 13L4 20M17 13L20 20M5 17H19'],
 });

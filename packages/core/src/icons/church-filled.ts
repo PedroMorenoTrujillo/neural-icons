@@ -5,10 +5,8 @@ export const iconChurchFilled = defineIcon({
   category: 'system',
   tags: ['church', 'espacios y hogar', 'localizar una iglesia', 'filled'],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.1481 1.2593) scale(0.0925926)',
-  fillRule: 'nonzero',
   paths: [
-    'M228.12 145.14L192 123.47V104a8 8 0 0 0-4-7l-52-29.64V48h16a8 8 0 0 0 0-16h-16V16a8 8 0 0 0-16 0v16h-16a8 8 0 0 0 0 16h16v19.36L68 97.05a8 8 0 0 0-4 7v19.47l-36.12 21.62A8 8 0 0 0 24 152v64a8 8 0 0 0 8 8h72a8 8 0 0 0 8-8v-48a16 16 0 0 1 32 0v48a8 8 0 0 0 8 8h72a8 8 0 0 0 8-8v-64a8 8 0 0 0-3.88-6.86M64 208H40v-51.47l24-14.4Zm152 0h-24v-65.87l24 14.4z',
+    'M11 1L13 1L13 3L16 3L16 5L13 5L13 6.6L17 9L17 11L21 13L21 22L15 22L15 17C15 13 9 13 9 17L9 22L3 22L3 13L7 11L7 9L11 6.6L11 5L8 5L8 3L11 3L11 1z',
   ],
+  stroke: 'none',
 });

@@ -16,10 +16,7 @@ export const iconLandPlotFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'm12 8 6-3-6-3v10',
-    'm8 11.99-5.5 3.14a1 1 0 0 0 0 1.74l8.5 4.86a2 2 0 0 0 2 0l8.5-4.86a1 1 0 0 0 0-1.74L16 12',
-    'm6.49 12.85 11.02 6.3',
-    'M17.51 12.85 6.5 19.15',
+    'M15.25 7.833L23 13L11 22L1 14L12.75 7.673L12.75 2L22 2L15.25 6L15.25 7.833zM11 18L6 14L14 10L18 13L11 18z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

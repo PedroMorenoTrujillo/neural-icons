@@ -8,10 +8,7 @@ export const iconMailbox = defineIcon({
     'comunicación y colaboración',
     'identificar un buzón postal',
   ],
-  stroke: 'none',
-  transform: 'translate(0.5714 0.9286) scale(0.0892857)',
-  fillRule: 'nonzero',
   paths: [
-    'M104 152a8 8 0 0 1-8 8H56a8 8 0 0 1 0-16h40a8 8 0 0 1 8 8m136-36v60a16 16 0 0 1-16 16h-88v32a8 8 0 0 1-16 0v-32H32a16 16 0 0 1-16-16v-60a60.07 60.07 0 0 1 60-60h76V24a8 8 0 0 1 8-8h32a8 8 0 0 1 0 16h-24v24h12a60.07 60.07 0 0 1 60 60m-120 60v-60a44 44 0 0 0-88 0v60Zm104-60a44.05 44.05 0 0 0-44-44h-12v72a8 8 0 0 1-16 0V72h-35.25A59.86 59.86 0 0 1 136 116v60h88z',
+    'M3 16V9C3 3 11 3 11 9V16zM7 4H16Q21 4 21 9V16H11M15 12V7H18M12 16V21M6 10H8',
   ],
 });
