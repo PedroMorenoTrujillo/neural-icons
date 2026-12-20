@@ -1,6 +1,6 @@
 # Catalog artwork review
 
-Local candidate only. Pedro approved batches 01–06 (1,229 pairs at bd72d061). Batches 07–13 (783 pairs) await owner review. Keep 24 credited identities separate and hold publication.
+Pedro authorized publication of 1.5.0 with the 2,012 redrawn pairs and 24 unchanged credited identities. Batches 01–06 had earlier visual approval. Release authorization for the remaining batches does not imply individual visual certification.
 
 ## Scope and evidence
 
@@ -123,7 +123,7 @@ Pedro approved batches 05 and 06. The audit now guards all 1,229 approved pairs 
 
 ## Batch 13
 
-104 more pairs, 2012 cumulative. Identity, documents, education, entertainment, optics, gender symbols, zodiac and currency marks. Adjusted puzzle margins and guitar body. The currency designs use hand-lettered shapes, including NPR and SAR abbreviations. Please check their recognition alongside the music clefs and zodiac before release. Chromium 1,040 samples and isolated Core package validation across all 4,024 changed glyphs passed.
+104 more pairs, 2012 cumulative. Identity, documents, education, entertainment, optics, gender symbols, zodiac and currency marks. Adjusted puzzle margins and guitar body. The currency designs use hand-lettered shapes, including NPR and SAR abbreviations. Recognition of abbreviations, clefs and zodiac remains a matter of visual judgment. Chromium 1,040 samples and isolated Core package validation across all 4,024 changed glyphs passed.
 
 ## Candidate review after batch 13
 
@@ -131,7 +131,7 @@ The two expansions added 2,036 families. Of these, 2,012 have new outline
 and filled drawings. The other 24 are held for identity and attribution review.
 The 268 families predating #19 are unchanged. Keep all existing credits.
 
-| Expansion | Redrawn and approved | Redrawn for owner review | Retained |
+| Expansion | Redrawn 01–06 | Redrawn 07–13 | Retained |
 | --- | ---: | ---: | ---: |
 | #19 | 82 | 185 | 1 |
 | #20 | 1,147 | 598 | 23 |
@@ -158,7 +158,7 @@ Run the following checks from the repository root with full history.
 - `node tools/review-artwork.mjs NN` for 02 through 13 (02 includes 01)
   produced Chromium contact sheets and 20,120 size samples for the redrawn
   glyphs at 16, 20, 24, 32 and 96 px. No ink coverage or margin flags.
-  Use `node tools/review-artwork.mjs review` for the pending 783 pairs
+  Use `node tools/review-artwork.mjs review` for the final 783 pairs
   in alphabetical order, 98 mobile pages with light and dark comparisons.
   Files are written under `dist/artwork/`. Mechanical checks cannot establish
   recognizability, distinctiveness or authorship.
@@ -172,4 +172,9 @@ with a failing margin check. At 96 px, `figma-filled` and `framer-filled`
 each have one clear pixel above and below, below the two-pixel minimum.
 At 16, 20, 24 and 32 px the first and last rows contain ink. This establishes
 limited clearance, not proof of clipping. The original assets, notices and
-thresholds are unchanged. Resolve this separately before shipping.
+thresholds are unchanged. The 1.5.0 release keeps these two clearance warnings.
+
+Run `node tools/check-retained-clearance.mjs` to test for clipping separately.
+An expanded canvas with six units of padding on all sides showed no ink outside
+the original viewBox in 288 Chromium renders of the 48 credited glyphs at
+16, 20, 24, 32, 96 and 384 px. No geometry or credits changed in this check.

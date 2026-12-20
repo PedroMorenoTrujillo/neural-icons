@@ -5,10 +5,11 @@ import assert from 'node:assert/strict';
 const groups = JSON.parse(readFileSync('tools/neural-batches.json'));
 const id = process.argv[2] || '02';
 const retained = id === 'retained';
-const status = retained ? 'separate-review' : id === 'review' ? 'redrawn-awaiting-review' : null;
+const status = retained ? 'separate-review' : null;
 const names = status ? readFileSync('docs/qa/catalog-artwork.csv', 'utf8').split('\n')
   .filter(row => row.split(',')[5] === status).map(row => row.split(',')[0])
-  : Object.entries(groups).filter(([k]) => k === id || (id === '02' && k === '01')).flatMap(([,v])=>v);
+  : Object.entries(groups).filter(([k]) => k === id || (id === '02' && k === '01') || (id === 'review' && +k >= 7 && +k <= 13)).flatMap(([,v])=>v);
+if (id === 'review') names.sort();
 assert.ok(names.length);
 if (retained) assert.equal(names.length, 24);
 const out = process.env.NEURAL_QA_DIR || 'dist/artwork';
