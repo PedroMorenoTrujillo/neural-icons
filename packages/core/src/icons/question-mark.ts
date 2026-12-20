@@ -13,5 +13,7 @@ export const iconQuestionMark = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 0 0-10 0', 'M12 20h.01'],
+  paths: [
+    'M7.2 7.2Q7.2 3.6 12 3.6C18.4 3.6 18.4 10 14 11.2Q12 12 12 13.6M12 19.6L12 19.76',
+  ],
 });

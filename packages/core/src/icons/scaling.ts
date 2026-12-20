@@ -5,9 +5,6 @@ export const iconScaling = defineIcon({
   category: 'system',
   tags: ['scaling', 'scale', 'resize', 'design', 'system', 'lucide'],
   paths: [
-    'M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7',
-    'M14 15H9v-5',
-    'M16 3h5v5',
-    'M21 3 9 15',
+    'M14 3H21V10M21 3L13 11M4 13H10q1 0 1 1v6q0 1 -1 1h-6q-1 0 -1 -1v-6q0 -1 1 -1z',
   ],
 });

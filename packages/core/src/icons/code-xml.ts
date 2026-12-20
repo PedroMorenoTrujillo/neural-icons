@@ -14,5 +14,5 @@ export const iconCodeXml = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['m18 16 4-4-4-4', 'm6 8-4 4 4 4', 'm14.5 4-5 16'],
+  paths: ['M7 7L2.5 12L7 17M17 7L21.5 12L17 17M14 4L10 20'],
 });

@@ -14,12 +14,9 @@ export const iconLayerArrowUpFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0.004 0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M12 14V4',
-    'M7.674 10.774 2.58 13.09a1 1 0 0 0 0 1.822l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.078-2.308',
-    'm9 7 3-3 3 3',
+    'M2 16.5L12 11.5L22 16.5L12 21.5L2 16.5zM10.813 10.9L10.813 5.54L8.675 7.3L7.155 6.02L12 1.94L16.845 6.02L15.325 7.3L13.188 5.54L13.188 10.9L10.813 10.9z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

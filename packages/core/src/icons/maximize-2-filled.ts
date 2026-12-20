@@ -15,6 +15,8 @@ export const iconMaximize2Filled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M15 3h6v6', 'm21 3-7 7', 'm3 21 7-7', 'M9 21H3v-6'],
-  stroke: 'currentColor',
+  paths: [
+    'M13 2.5H21.5V11H18.5V7.5L15 11L13 9L16.5 5.5H13zM11 21.5L2.5 21.5L2.5 13L5.5 13L5.5 16.5L9 13L11 15L7.5 18.5L11 18.5L11 21.5z',
+  ],
+  stroke: 'none',
 });

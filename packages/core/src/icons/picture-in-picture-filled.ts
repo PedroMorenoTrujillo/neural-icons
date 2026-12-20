@@ -14,14 +14,9 @@ export const iconPictureInPictureFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M2 10h6V4',
-    'm2 4 6 6',
-    'M21 10V7a2 2 0 0 0-2-2h-7',
-    'M3 14v2a2 2 0 0 0 2 2h3',
-    'M13 14H21a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H13a1 1 0 0 1 -1 -1V15a1 1 0 0 1 1 -1z',
+    'M4.5 4H19.5q2.5 0 2.5 2.5v11q0 2.5 -2.5 2.5h-15q-2.5 0 -2.5 -2.5v-11q0 -2.5 2.5 -2.5zM5.125 6.125H18.875q1 0 1 1v9.75q0 1 -1 1h-13.75q-1 0 -1 -1v-9.75q0 -1 1 -1zM12.75 10H17.25q1.5 0 1.5 1.5v3q0 1.5 -1.5 1.5h-4.5q-1.5 0 -1.5 -1.5v-3q0 -1.5 1.5 -1.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

@@ -14,8 +14,9 @@ export const iconSpellCheckFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -0.25) scale(1.00000)',
   variant: 'filled',
-  paths: ['m20 15-5.5 5.5L12 18', 'm4 16 6-12 5.115 10.23', 'M6 12h8'],
-  stroke: 'currentColor',
+  paths: [
+    'M2.5 14.883L6.75 2.118L9.25 2.118L13.5 14.883L11 14.883L10.2 12.107L5.8 12.107L5 14.883L2.5 14.883zM6.45 9.887L9.55 9.887L8 4.615L6.45 9.887zM7.375 17L9.5 14.875L13.125 18.5L20.375 11.25L22.5 13.375L13.125 22.75L7.375 17z',
+  ],
+  stroke: 'none',
 });

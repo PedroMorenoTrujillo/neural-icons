@@ -13,5 +13,5 @@ export const iconRemoveFormatting = defineIcon({
     'action',
     'lucide',
   ],
-  paths: ['M4 7V4h16v3', 'M5 20h6', 'M13 4 8 20', 'm15 15 5 5', 'm20 15-5 5'],
+  paths: ['M5 5H19M13 5L7 19M4 19H10M15 14L21 20M15 20L21 14'],
 });

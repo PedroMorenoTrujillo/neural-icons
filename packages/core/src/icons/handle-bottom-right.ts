@@ -13,6 +13,5 @@ export const iconHandleBottomRight = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(-2.5 -2.5) scale(1.00000)',
-  paths: ['M21 8 8 21', 'm21 15-6 6'],
+  paths: ['M4 20L20 4M10 20L20 10M16 20L20 16'],
 });

@@ -13,5 +13,5 @@ export const iconDiff = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 3v14', 'M5 10h14', 'M5 21h14'],
+  paths: ['M4 6H12M8 2V10M12 18H20M4 20L20 4'],
 });

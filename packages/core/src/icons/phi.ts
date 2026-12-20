@@ -13,5 +13,5 @@ export const iconPhi = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 2v20', 'M19 12a7 7 0 1 0 -14 0a7 7 0 1 0 14 0z'],
+  paths: ['M5.5 12a6.5 6.5 0 1 1 13 0a6.5 6.5 0 1 1 -13 0z', 'M12 3V21'],
 });

@@ -14,10 +14,8 @@ export const iconShapeUnionFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.5740 0.5740) scale(0.0892653)',
-  fillRule: 'nonzero',
   paths: [
-    'M240 164a76 76 0 0 1-151.9 3.9a76 76 0 1 1 79.8-79.8A76.1 76.1 0 0 1 240 164z',
+    'M15 2.5L4.5 2.5Q2.5 2.5 2.5 4.5L2.5 15Q2.5 17 4.5 17L7 17L7 19.5Q7 21.5 9 21.5L19.5 21.5Q21.5 21.5 21.5 19.5L21.5 9Q21.5 7 19.5 7L17 7L17 4.5Q17 2.5 15 2.5z',
   ],
+  stroke: 'none',
 });

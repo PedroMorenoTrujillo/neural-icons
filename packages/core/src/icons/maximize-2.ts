@@ -13,5 +13,5 @@ export const iconMaximize2 = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M15 3h6v6', 'm21 3-7 7', 'm3 21 7-7', 'M9 21H3v-6'],
+  paths: ['M14 4H20V10M20 4L15 9M10 20L4 20L4 14M4 20L9 15'],
 });

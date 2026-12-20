@@ -13,5 +13,5 @@ export const iconGitCommitVertical = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 3v6', 'M15 12a3 3 0 1 0 -6 0a3 3 0 1 0 6 0z', 'M12 15v6'],
+  paths: ['M7.5 12a4.5 4.5 0 1 1 9 0a4.5 4.5 0 1 1 -9 0zM12 3V7.5M12 16.5V21'],
 });

@@ -14,13 +14,9 @@ export const iconSplitFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -0.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M16 3h5v5',
-    'M8 3H3v5',
-    'M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3',
-    'm15 9 6-6',
+    'M2 10.6L10.4 10.6L15.6 5.4L12 5.4L12 2.6L20.4 2.6L20.4 11L17.6 11L17.6 7.4L13 12L17.6 16.6L17.6 13L20.4 13L20.4 21.4L12 21.4L12 18.6L15.6 18.6L10.4 13.4L2 13.4L2 10.6z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

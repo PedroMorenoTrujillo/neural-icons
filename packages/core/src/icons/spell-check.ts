@@ -13,6 +13,7 @@ export const iconSpellCheck = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0 -0.25) scale(1.00000)',
-  paths: ['m20 15-5.5 5.5L12 18', 'm4 16 6-12 5.115 10.23', 'M6 12h8'],
+  paths: [
+    'M3.75 14.05L7.5 2.95L8.5 2.95L12.25 14.05M5 10.72L11 10.72M8.75 17L13.125 21.375L21.25 13.25',
+  ],
 });

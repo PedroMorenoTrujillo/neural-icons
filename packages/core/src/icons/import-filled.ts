@@ -4,12 +4,9 @@ export const iconImportFilled = defineIcon({
   name: 'import-filled',
   category: 'action',
   tags: ['import', 'save', 'action', 'lucide', 'filled'],
-  transform: 'translate(0 1) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M12 3v12',
-    'm8 11 4 4 4-4',
-    'M8 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-4',
+    'M13.162 10.5L13.162 2.125L10.838 2.125L10.838 10.5L8.745 7.75L7.257 9.75L12 16.125L16.743 9.75L15.255 7.75L13.162 10.5zM4 10L7 10L7 18L17 18L17 10L20 10Q22 10 22 12L22 20Q22 22 20 22L4 22Q2 22 2 20L2 12Q2 10 4 10z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

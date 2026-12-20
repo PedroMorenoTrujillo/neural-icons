@@ -4,11 +4,10 @@ export const iconRegex = defineIcon({
   name: 'regex',
   category: 'action',
   tags: ['regex', 'search', 'text', 'code', 'action', 'lucide'],
-  transform: 'translate(-0.165 0) scale(1.00000)',
   paths: [
-    'M17 3v10',
-    'm12.67 5.5 8.66 5',
-    'm12.67 10.5 8.66-5',
-    'M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2z',
+    'M4 17.5a2.5 2.5 0 1 1 5 0a2.5 2.5 0 1 1 -5 0z',
+    'M15.5 3.5L15.5 13.5',
+    'M19.83 6L11.17 11',
+    'M19.83 11L11.17 6',
   ],
 });

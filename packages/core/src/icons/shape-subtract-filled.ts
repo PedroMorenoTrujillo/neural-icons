@@ -13,10 +13,8 @@ export const iconShapeSubtractFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(0.5735 0.5735) scale(0.0892769)',
-  fillRule: 'nonzero',
   paths: [
-    'M174.63 81.35a80 80 0 1 0-93.28 93.28a80 80 0 1 0 93.28-93.28M96 160a64 64 0 1 1 64-64a64.07 64.07 0 0 1-64 64z',
+    'M13 2L4 2Q2 2 2 4L2 13Q2 15 4 15L8 15L8 8L15 8L15 4Q15 2 13 2zM20 22L11 22Q9 22 9 20L20 20L20 9Q22 9 22 11L22 20Q22 22 20 22z',
   ],
+  stroke: 'none',
 });

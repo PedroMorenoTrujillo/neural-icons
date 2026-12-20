@@ -14,11 +14,6 @@ export const iconTableOfContents = defineIcon({
     'lucide',
   ],
   paths: [
-    'M16 5H3',
-    'M16 12H3',
-    'M16 19H3',
-    'M21 5h.01',
-    'M21 12h.01',
-    'M21 19h.01',
+    'M9 4.5L20 4.5M4 4.5L4.1 4.5M9 9.5L20 9.5M4 9.5L4.1 9.5M9 14.5L20 14.5M4 14.5L4.1 14.5M9 19.5L20 19.5M4 19.5L4.1 19.5',
   ],
 });

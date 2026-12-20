@@ -14,11 +14,6 @@ export const iconGapVertical = defineIcon({
     'lucide',
   ],
   paths: [
-    'M2 12h2',
-    'M8 12h2',
-    'M14 12h2',
-    'M20 12h2',
-    'M3 21v-3a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3',
-    'M3 3v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V3',
+    'M20 4L20 7Q20 8 19 8L5 8Q4 8 4 7L4 4Q4 3 5 3L19 3Q20 3 20 4zM20 17L20 20Q20 21 19 21L5 21Q4 21 4 20L4 17Q4 16 5 16L19 16Q20 16 20 17zM17 12L7 12',
   ],
 });

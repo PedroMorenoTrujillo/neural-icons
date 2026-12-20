@@ -14,8 +14,9 @@ export const iconCheckCheckFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 0.25) scale(1.00000)',
   variant: 'filled',
-  paths: ['M18 6 7 17l-5-5', 'm22 10-7.5 7.5L13 16'],
-  stroke: 'currentColor',
+  paths: [
+    'M4.295 12L6.93 9.365L11.425 13.86L20.415 4.87L23.05 7.505L11.425 19.13L4.295 12zM1.2 12L3.2 10L8.5 15.3L6.5 17.3zM8.25 10L12.5 5.75L14.2 7.45L9.95 11.7z',
+  ],
+  stroke: 'none',
 });

@@ -13,5 +13,5 @@ export const iconXLineTop = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M18 4H6', 'M18 8 6 20', 'm6 8 12 12'],
+  paths: ['M6.8 9.55L17.2 19.95M6.8 19.95L17.2 9.55M4 3.75 20 3.75'],
 });

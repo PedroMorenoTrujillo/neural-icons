@@ -94,3 +94,9 @@ pixel-diff baseline. Neither command publishes anything.
 ## Batch 06
 
 120 more pairs, 1229 cumulative. Weather, plants, audio, video, wireless signals and timekeeping. Corrected the return contours of filled waves, cloud spacing, clock hands and microphone supports. The waveform and radar marks are distinct from the radio signal and recording media.
+
+Pedro approved batches 05 and 06. The audit now guards all 1,229 approved pairs against bd72d061.
+
+## Batch 07
+
+133 more pairs, 1362 cumulative. Git branches, flow and code, type controls, geometry and selection. Removed holes at arrow joins, kept the lower binary digit upright, separated the scale arrow and checked the orientation of insertion commands. Chromium 1,330 samples, Core build and 2,724 granular package identities passed.

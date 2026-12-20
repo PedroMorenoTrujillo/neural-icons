@@ -13,5 +13,5 @@ export const iconExclamationMark = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M12 15V4', 'M12 20h.01'],
+  paths: ['M12 3.7L12 12.83M12 19.47L12 19.636'],
 });

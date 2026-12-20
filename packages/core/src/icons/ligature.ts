@@ -13,11 +13,5 @@ export const iconLigature = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M14 12h2v8',
-    'M14 20h4',
-    'M6 12h4',
-    'M6 20h4',
-    'M8 20V8a4 4 0 0 1 7.464-2',
-  ],
+  paths: ['M5 20V8Q5 4 10 4H15V20H20M3 11H15'],
 });

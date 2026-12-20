@@ -16,8 +16,7 @@ export const iconSectionFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M16 5a4 3 0 0 0-8 0c0 4 8 3 8 7a4 3 0 0 1-8 0',
-    'M8 19a4 3 0 0 0 8 0c0-4-8-3-8-7a4 3 0 0 1 8 0',
+    'M16.5 3C10 0 4 3 6.5 8Q1 12 8.5 15L13 17C17 19 13 21 8 18.5L7 21C13 24 20 21 17.5 16Q23 12 15.5 9L11 7C7 5 11 3 15.5 5.5zM9 9L15 12Q17 13 15 15L9 12Q7 11 9 9z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

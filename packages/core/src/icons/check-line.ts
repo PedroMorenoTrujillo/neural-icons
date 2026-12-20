@@ -13,6 +13,5 @@ export const iconCheckLine = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
-  paths: ['M20 4 9 15', 'M21 19H3', 'm9 15-5-5'],
+  paths: ['M4.75 10L9.825 15.075L19.25 5.65M5 19 19 19'],
 });

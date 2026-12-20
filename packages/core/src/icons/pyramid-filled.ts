@@ -15,9 +15,6 @@ export const iconPyramidFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: [
-    'M2.5 16.88a1 1 0 0 1-.32-1.43l9-13.02a1 1 0 0 1 1.64 0l9 13.01a1 1 0 0 1-.32 1.44l-8.51 4.86a2 2 0 0 1-1.98 0Z',
-    'M12 2v20',
-  ],
-  stroke: 'currentColor',
+  paths: ['M2 16.5L11 2.5L12.25 22zM13 2.5L22 16.5L14.25 22z'],
+  stroke: 'none',
 });

@@ -4,5 +4,5 @@ export const iconSeparatorHorizontal = defineIcon({
   name: 'separator-horizontal',
   category: 'system',
   tags: ['separator-horizontal', 'move', 'split', 'system', 'lucide'],
-  paths: ['m16 16-4 4-4-4', 'M3 12h18', 'm8 8 4-4 4 4'],
+  paths: ['M3 12L21 12M9 6L12 3L15 6M9 18L12 21L15 18'],
 });

@@ -14,8 +14,6 @@ export const iconProportions = defineIcon({
     'lucide',
   ],
   paths: [
-    'M4 4H20a2 2 0 0 1 2 2V18a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V6a2 2 0 0 1 2 -2z',
-    'M12 9v11',
-    'M2 9h13a2 2 0 0 1 2 2v9',
+    'M5 3H19q2 0 2 2v14q0 2 -2 2h-14q-2 0 -2 -2v-14q0 -2 2 -2zM3 14H10V21M3 9H15V21',
   ],
 });

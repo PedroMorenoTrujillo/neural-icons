@@ -13,8 +13,5 @@ export const iconLambda = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M11.38 10 5 20',
-    'M19 18a2 2 0 0 1-2 2c-4.87-.003-5.052-16-10-16a2 2 0 0 0-2 2',
-  ],
+  paths: ['M5 4H8Q10 4 11 7L17 19H20M5 20L12 9'],
 });

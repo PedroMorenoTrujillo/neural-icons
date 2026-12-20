@@ -15,6 +15,8 @@ export const iconParenthesesFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M8 21s-4-3-4-9 4-9 4-9', 'M16 3s4 3 4 9-4 9-4 9'],
-  stroke: 'currentColor',
+  paths: [
+    'M7 2L9.5 3.75Q3.5 12 9.5 20.25L7 22Q-0.5 12 7 2zM17 2L14.5 3.75Q20.5 12 14.5 20.25L17 22Q24.5 12 17 2z',
+  ],
+  stroke: 'none',
 });

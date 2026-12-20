@@ -14,11 +14,6 @@ export const iconGapHorizontal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M12 2v2',
-    'M12 8v2',
-    'M12 14v2',
-    'M12 20v2',
-    'M21 3h-3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3',
-    'M3 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H3',
+    'M4 4L7 4Q8 4 8 5L8 19Q8 20 7 20L4 20Q3 20 3 19L3 5Q3 4 4 4zM17 4L20 4Q21 4 21 5L21 19Q21 20 20 20L17 20Q16 20 16 19L16 5Q16 4 17 4zM12 7L12 17',
   ],
 });

@@ -16,10 +16,7 @@ export const iconSendToBackFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M16 14H20a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H16a2 2 0 0 1 -2 -2V16a2 2 0 0 1 2 -2z',
-    'M4 2H8a2 2 0 0 1 2 2V8a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V4a2 2 0 0 1 2 -2z',
-    'M7 14v1a2 2 0 0 0 2 2h1',
-    'M14 7h1a2 2 0 0 1 2 2v1',
+    'M20 22L11 22Q9 22 9 20L9 11Q9 9 11 9L20 9Q22 9 22 11L22 20Q22 22 20 22zM15 7.25L15 4Q15 2 13 2L4 2Q2 2 2 4L2 13Q2 15 4 15L7.25 15L7.25 10.25Q7.25 7.25 10.25 7.25L15 7.25z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

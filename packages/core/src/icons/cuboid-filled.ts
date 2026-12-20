@@ -15,10 +15,6 @@ export const iconCuboidFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: [
-    'M10 22v-8',
-    'M2.336 8.89 10 14l11.715-7.029',
-    'M22 14a2 2 0 0 1-.971 1.715l-10 6a2 2 0 0 1-2.138-.05l-6-4A2 2 0 0 1 2 16v-6a2 2 0 0 1 .971-1.715l10-6a2 2 0 0 1 2.138.05l6 4A2 2 0 0 1 22 8z',
-  ],
-  stroke: 'currentColor',
+  paths: ['M2 10H14V20H2zM16 10L22 6V15.5L16 19.5zM3 8L9 4H21L15 8z'],
+  stroke: 'none',
 });
