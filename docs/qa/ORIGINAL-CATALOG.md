@@ -116,3 +116,7 @@ Pedro approved batches 05 and 06. The audit now guards all 1,229 approved pairs 
 ## Batch 11
 
 105 more pairs, 1793 cumulative. Road, rail, air, water, sports and games. Reduced route arrow, opened cycle hubs and separated the kayak cockpit from the paddles. Chromium 1,050 samples and isolated Core package validation across all 3,586 changed glyphs passed.
+
+## Batch 12
+
+115 more pairs, 1908 cumulative. Faces, people, mobility, gestures, clothing, animals and clinical symbols. Aligned profile proportions, separated switching arrows, rebuilt the squirrel silhouette and adjusted DNA clearance. Chromium 1,150 samples and isolated Core package validation across all 3,816 changed glyphs passed.

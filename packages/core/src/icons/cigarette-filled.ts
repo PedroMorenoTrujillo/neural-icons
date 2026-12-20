@@ -4,14 +4,9 @@ export const iconCigaretteFilled = defineIcon({
   name: 'cigarette-filled',
   category: 'system',
   tags: ['cigarette', 'smoking', 'system', 'lucide', 'filled'],
-  transform: 'translate(0 2.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M17 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h14',
-    'M18 8c0-2.5-2-2.5-2-5',
-    'M21 16a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1',
-    'M22 8c0-2.5-2-2.5-2-5',
-    'M7 12v4',
+    'M2 12H7V19H2zM9 12H22V19H9zM14 10Q16 7 14 4H16.5Q19 7 16.5 10zM19 10Q21 7 19 3H21.5Q24 7 21.5 10z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

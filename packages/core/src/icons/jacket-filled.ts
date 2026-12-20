@@ -16,12 +16,7 @@ export const iconJacketFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M11 2a3 3 0 0 0-3 3c0 2.6 4 4.4 4 7 0-2.6 4-4.4 4-7a3 3 0 0 0-3-3',
-    'M12 12v10',
-    'M18 10v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10',
-    'M18 17h-2',
-    'M18 20h3a1 1 0 0 0 1-1V9a7 7 0 0 0-7-7H9a7 7 0 0 0-7 7v10a1 1 0 0 0 1 1h3',
-    'M6 17h2',
+    'M8 2L11 9V22H7V12L5 20H1L3 8zM16 2L13 9V22H17V12L19 20H23L21 8zM10 2H14L12 6z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

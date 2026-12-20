@@ -13,10 +13,8 @@ export const iconHandGrabbingFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(-2.5451 -5.2721) scale(0.1136337)',
-  fillRule: 'nonzero',
   paths: [
-    'M216 104v48a88 88 0 0 1-176 0v-16a16 16 0 0 1 32 0v8a8 8 0 0 0 16 0V88a16 16 0 0 1 32 0v16a8 8 0 0 0 16 0V88a16 16 0 0 1 32 0v16a8 8 0 0 0 16 0a16 16 0 0 1 32 0z',
+    'M3 12V8Q3 4 7 6Q8 1 13 4Q16 3 17 6Q21 4 21 10V15L17 21H7L3 16zM5 12H11V14H5zM8 6H10V10H8zM13 6H15V10H13z',
   ],
+  stroke: 'none',
 });

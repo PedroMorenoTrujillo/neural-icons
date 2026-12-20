@@ -13,5 +13,5 @@ export const iconBeaker = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M4.5 3h15', 'M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3', 'M6 14h12'],
+  paths: ['M3 4H20V18Q20 21 17 21H9Q6 21 6 18V8zM6 12H20M15 8H20M16 16H20'],
 });

@@ -15,9 +15,6 @@ export const iconFaceSlightlyFrowning = defineIcon({
     'lucide',
   ],
   paths: [
-    'M15 10V9',
-    'M9 10V9',
-    'M9 16a5 5 0 0 1 6 0',
-    'M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z',
+    'M3 12a9 9 0 1 1 18 0a9 9 0 1 1 -18 0zM8.7 10h0.05M15.3 10h0.05M9 16Q12 13 15 16',
   ],
 });

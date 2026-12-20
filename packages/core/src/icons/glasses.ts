@@ -5,10 +5,6 @@ export const iconGlasses = defineIcon({
   category: 'system',
   tags: ['glasses', 'spectacles', 'system', 'lucide'],
   paths: [
-    'M10 15a4 4 0 1 0 -8 0a4 4 0 1 0 8 0z',
-    'M22 15a4 4 0 1 0 -8 0a4 4 0 1 0 8 0z',
-    'M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2',
-    'M2.5 13 5 7c.7-1.3 1.4-2 3-2',
-    'M21.5 13 19 7c-.7-1.3-1.5-2-3-2',
+    'M3 12H10V15C10 20 3 20 3 15zM14 12H21V15C21 20 14 20 14 15zM10 13H14M3 12 5 6M21 12 19 6M10 13 14 13',
   ],
 });

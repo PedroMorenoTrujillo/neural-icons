@@ -15,9 +15,6 @@ export const iconFaceExpressionless = defineIcon({
     'lucide',
   ],
   paths: [
-    'M14 10h2',
-    'M8 10h2',
-    'M8 16h8',
-    'M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z',
+    'M3 12a9 9 0 1 1 18 0a9 9 0 1 1 -18 0zM7 10 10 10M14 10 17 10M8.5 15 15.5 15',
   ],
 });

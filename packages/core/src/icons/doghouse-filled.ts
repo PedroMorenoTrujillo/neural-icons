@@ -16,10 +16,7 @@ export const iconDoghouseFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'm2 9.718 8.82-6.333a2 2 0 0 1 2.36 0L22 9.718',
-    'm20 8.282-1.007 10.902A2 2 0 0 1 17 21H7a2 2 0 0 1-1.992-1.816L4 8.282',
-    'M8.5 9.938a7 7 0 0 1 7 0',
-    'M9 21v-5a3 3 0 0 1 6 0v5',
+    'M1 11L12 2L23 11H20V22H16V16C16 12 8 12 8 16V22H4V11zM10.45 9a1.55 1.55 0 1 1 3.1 0a1.55 1.55 0 1 1 -3.1 0z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

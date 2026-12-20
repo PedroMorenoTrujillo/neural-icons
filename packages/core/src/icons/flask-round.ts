@@ -13,5 +13,5 @@ export const iconFlaskRound = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M10 2v6.292a7 7 0 1 0 4 0V2', 'M5 15h14', 'M8.5 2h7'],
+  paths: ['M8 3H16M10 3V8A7 7 0 1 0 14 8V3M5 14Q8 12 12 14T19 14'],
 });

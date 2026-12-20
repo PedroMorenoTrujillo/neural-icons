@@ -14,13 +14,9 @@ export const iconHandFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0.053 0) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2',
-    'M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2',
-    'M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8',
-    'M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15',
+    'M6 11V5Q7 3 9 4Q11 0 14 3Q17 2 17 6Q21 5 20 11V16C20 24 9 24 6 19L2 13Q1 9 6 11zM9 5H10.5V12H9zM13 5H14.5V12H13z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });
