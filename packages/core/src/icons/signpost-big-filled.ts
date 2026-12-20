@@ -15,10 +15,7 @@ export const iconSignpostBigFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M10 9H4L2 7l2-2h6',
-    'M14 5h6l2 2-2 2h-6',
-    'M10 22V4a2 2 0 1 1 4 0v18',
-    'M8 22h8',
+    'M17.5 3.38L3 3.38L3 10.18L10.7 10.18L10.7 12.38L6.5 12.38L2 15.78L6.5 19.18L10.7 19.18L10.7 21Q10.7 22.3 12 22.3Q13.3 22.3 13.3 21L13.3 19.18L21 19.18L21 12.38L13.3 12.38L13.3 10.18L17.5 10.18L22 6.78L17.5 3.38z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

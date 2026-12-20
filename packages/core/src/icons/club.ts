@@ -4,8 +4,5 @@ export const iconClub = defineIcon({
   name: 'club',
   category: 'system',
   tags: ['club', 'shape', 'suit', 'playing', 'cards', 'system', 'lucide'],
-  paths: [
-    'M17.28 9.05a5.5 5.5 0 1 0-10.56 0A5.5 5.5 0 1 0 12 17.66a5.5 5.5 0 1 0 5.28-8.6Z',
-    'M12 17.66V22',
-  ],
+  paths: ['M9 9C4 2 20 2 15 9C24 7 22 21 13 15L15 21H9L11 15C2 21 0 7 9 9z'],
 });

@@ -13,9 +13,7 @@ export const iconWhistle = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 -1) scale(1.00000)',
   paths: [
-    'M10 6v4',
-    'M21 6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-5.675A7 7 0 1 1 9 6z',
+    'M8 8H21V13H14C14 22 3 22 3 14Q3 8 8 8zM11 8V5M7 4L5 2M6.5 14a1.5 1.5 0 1 1 3 0a1.5 1.5 0 1 1 -3 0z',
   ],
 });

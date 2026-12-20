@@ -15,11 +15,6 @@ export const iconTrainHighSpeedFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: [
-    'M2 21h20',
-    'M2 3c4 0 11 0 18 7 2 2 4 7-2 7H2',
-    'M2 9h3a1 1 0 0 1 0 4H2',
-    'M9 4c0 4 3 7 11 7',
-  ],
-  stroke: 'currentColor',
+  paths: ['M1.5 17Q5 5 15 5H22V17zM6 12H13L17 7H14Q10 7 6 12zM4 19H21V22H4z'],
+  stroke: 'none',
 });

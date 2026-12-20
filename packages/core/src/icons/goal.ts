@@ -13,9 +13,5 @@ export const iconGoal = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M12 13V2l8 4-8 4',
-    'M20.561 10.222a9 9 0 1 1-12.55-5.29',
-    'M8.002 9.997a5 5 0 1 0 8.9 2.02',
-  ],
+  paths: ['M3 19V5H17V19M17 5L21 19H17M3 19L7 12H17M10 5V12'],
 });

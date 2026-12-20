@@ -13,10 +13,5 @@ export const iconTrainHighSpeed = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: [
-    'M2 21h20',
-    'M2 3c4 0 11 0 18 7 2 2 4 7-2 7H2',
-    'M2 9h3a1 1 0 0 1 0 4H2',
-    'M9 4c0 4 3 7 11 7',
-  ],
+  paths: ['M3 16Q6 6 15 6H21M3 16H21M7 10H13L16 6M5 20H19'],
 });

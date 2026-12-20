@@ -11,10 +11,5 @@ export const iconGasPump = defineIcon({
     'localizar una gasolinera',
     'fuel',
   ],
-  stroke: 'none',
-  transform: 'translate(-0.1429 0.5714) scale(0.0892856)',
-  fillRule: 'nonzero',
-  paths: [
-    'm241 69.66l-19.34-19.32a8 8 0 0 0-11.32 11.32L229.66 81a8 8 0 0 1 2.34 5.63V168a8 8 0 0 1-16 0v-40a24 24 0 0 0-24-24h-16V56a24 24 0 0 0-24-24H72a24 24 0 0 0-24 24v152H32a8 8 0 0 0 0 16h160a8 8 0 0 0 0-16h-16v-88h16a8 8 0 0 1 8 8v40a24 24 0 0 0 48 0V86.63a23.85 23.85 0 0 0-7-16.97M64 208V56a8 8 0 0 1 8-8h80a8 8 0 0 1 8 8v152Zm80-96a8 8 0 0 1-8 8H88a8 8 0 0 1 0-16h48a8 8 0 0 1 8 8z',
-  ],
+  paths: ['M3 21H16M5 21V4H14V21M14 11Q17 11 17 15T21 15V8L18 5M5 10H14'],
 });

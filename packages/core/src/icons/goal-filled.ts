@@ -16,9 +16,7 @@ export const iconGoalFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M12 13V2l8 4-8 4',
-    'M20.561 10.222a9 9 0 1 1-12.55-5.29',
-    'M8.002 9.997a5 5 0 1 0 8.9 2.02',
+    'M2 20L2 4L18 4L22 20L16 20L16 13.5L5 13.5L5 20L2 20zM9 7L5 7L5 11L9 11L9 7zM11.5 11L16 11L16 7L11.5 7L11.5 11z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

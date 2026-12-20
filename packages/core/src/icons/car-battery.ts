@@ -14,11 +14,6 @@ export const iconCarBattery = defineIcon({
     'lucide',
   ],
   paths: [
-    'M14 13h4',
-    'M16 15v-4',
-    'M18 5v2',
-    'M6 13h4',
-    'M6 5v2',
-    'M4 7H20a2 2 0 0 1 2 2V17a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V9a2 2 0 0 1 2 -2z',
+    'M4 6H20q1 0 1 1v10q0 1 -1 1h-16q-1 0 -1 -1v-10q0 -1 1 -1zM6 6V4H9V6M15 6V4H18V6M6 12H10M14 12H18M16 10V14',
   ],
 });
