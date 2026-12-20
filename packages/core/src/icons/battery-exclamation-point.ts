@@ -15,10 +15,7 @@ export const iconBatteryExclamationPoint = defineIcon({
     'lucide',
   ],
   paths: [
-    'M10 16h.01',
-    'M10 8v4',
-    'M14 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2',
-    'M22 14v-4',
-    'M6 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2',
+    'M5 6H17q2 0 2 2v8q0 2 -2 2h-12q-2 0 -2 -2v-8q0 -2 2 -2zM21.5 10V14',
+    'M11 8.3L11 12.37M11 15.33L11 15.404',
   ],
 });

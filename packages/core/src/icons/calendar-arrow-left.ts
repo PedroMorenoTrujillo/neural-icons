@@ -13,13 +13,8 @@ export const iconCalendarArrowLeft = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   paths: [
-    'M16 2v3',
-    'M21 9H3',
-    'M3 12.34V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7.35',
-    'M3 18h6',
-    'm6 21-3-3 3-3',
-    'M8 2v3',
+    'M5.5 5H18.5q2 0 2 2v11.75q0 2 -2 2h-13q-2 0 -2 -2v-11.75q0 -2 2 -2zM3.5 9H20.5M7.5 3V6.25M16.5 3V6.25',
+    'M15.65 14.85L8.35 14.85M11.27 17.77L8.35 14.85L11.27 11.93',
   ],
 });

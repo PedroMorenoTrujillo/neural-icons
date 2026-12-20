@@ -78,3 +78,7 @@ pixel-diff baseline. Neither command publishes anything.
 302 more pairs, 308 cumulative. Custom capitals, enclosed symbols, mathematical and currency signs, receipts, clock hands, dice, tallies and directional controls. The same custom marks are reused across related frames. Checked entry versus exit directions and narrowed the widest enclosed letters. The mobile PDF includes batches 01 and 02. Pass a later batch number to render just that batch. The review script writes to dist/artwork by default. It records alpha coverage and gutters at 16, 20, 24, 32 and 96 pixels. The sheets complement those checks.
 
 18 legacy entries and six other symbol families are held separately for provenance and identity review. Existing credits apply to those and all other unreplaced entries. No brand ownership is claimed.
+
+## Batch 03
+
+364 more pairs, 672 cumulative. Dialogs, files, books, storage, avatars, accounts, connectivity and status modifiers. Corrected missing interior counters in composite cutouts, isolated the wireless arcs, and moved the lightning bolt inside the safe area. Reviewed the Chromium proofs and repeated raster checks after changes.

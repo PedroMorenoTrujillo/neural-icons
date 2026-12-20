@@ -13,12 +13,8 @@ export const iconCalendar1 = defineIcon({
     'file',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   paths: [
-    'M11 13h1v4',
-    'M16 2v3',
-    'M3 9h18',
-    'M8 2v3',
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
+    'M5.5 5H18.5q2 0 2 2v11.75q0 2 -2 2h-13q-2 0 -2 -2v-11.75q0 -2 2 -2zM3.5 9H20.5M7.5 3V6.25M16.5 3V6.25',
+    'M9.81 12.66L12 11.2L12 18.5M9.81 18.5L14.19 18.5',
   ],
 });

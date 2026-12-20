@@ -14,9 +14,7 @@ export const iconMonitorCheck = defineIcon({
     'lucide',
   ],
   paths: [
-    'm9 10 2 2 4-4',
-    'M4 3H20a2 2 0 0 1 2 2V15a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M12 17v4',
-    'M8 21h8',
+    'M5 4H19q2 0 2 2v9q0 2 -2 2h-14q-2 0 -2 -2v-9q0 -2 2 -2zM12 17V20.5M8 20.5H16',
+    'M8.1 10.5L10.83 13.23L15.9 8.16',
   ],
 });

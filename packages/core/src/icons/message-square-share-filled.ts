@@ -14,12 +14,9 @@ export const iconMessageSquareShareFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -0.498) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M12 3H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H20a2 2 0 0 0 2-2v-4',
-    'M16 3h6v6',
-    'm16 9 6-6',
+    'M19 3L5 3Q2 3 2 6L2 16Q2 18.5 4 19L4 22L11 19L19 19Q22 19 22 16L22 6Q22 3 19 3zM12.8 5.4L17.6 10.2L12.8 15L12.8 11.4Q8.8 11.2 6.8 15Q6.6 11.8 8.1 10.3Q9.6 8.8 12.8 9L12.8 5.4z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

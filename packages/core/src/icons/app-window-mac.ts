@@ -14,9 +14,6 @@ export const iconAppWindowMac = defineIcon({
     'lucide',
   ],
   paths: [
-    'M4 4H20a2 2 0 0 1 2 2V18a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V6a2 2 0 0 1 2 -2z',
-    'M6 8h.01',
-    'M10 8h.01',
-    'M14 8h.01',
+    'M5 4H19q2 0 2 2v12q0 2 -2 2h-14q-2 0 -2 -2v-12q0 -2 2 -2zM3 8.75H21M6 6.5h0.02M9 6.5h0.02M12 6.5h0.02',
   ],
 });

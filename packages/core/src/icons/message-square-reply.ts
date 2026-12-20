@@ -13,10 +13,8 @@ export const iconMessageSquareReply = defineIcon({
     'communication',
     'lucide',
   ],
-  transform: 'translate(0 -0.506) scale(1.00000)',
   paths: [
-    'M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.7.7 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z',
-    'M16 14v-1a2 2 0 0 0-2-2H8',
-    'm11 8-3 3 3 3',
+    'M5 4H19Q21 4 21 6V16Q21 18 19 18H11L5 21V18Q3 18 3 16V6Q3 4 5 4z',
+    'M7.6 10.2L12.8 10.2Q16.4 10.2 16.4 14.2M10.8 7L7.6 10.2L10.8 13.4',
   ],
 });
