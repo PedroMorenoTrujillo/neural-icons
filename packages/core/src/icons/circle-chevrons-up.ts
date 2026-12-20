@@ -14,8 +14,7 @@ export const iconCircleChevronsUp = defineIcon({
     'lucide',
   ],
   paths: [
-    'm15 10-3-3-3 3',
-    'm15 16-3-3-3 3',
-    'M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z',
+    'M3.25 12a8.75 8.75 0 1 1 17.5 0a8.75 8.75 0 1 1 -17.5 0z',
+    'M9 16L12 13L15 16M9 11L12 8L15 11',
   ],
 });

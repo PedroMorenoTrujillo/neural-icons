@@ -16,6 +16,8 @@ export const iconLetterHFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M18 20V4', 'M6 12h12', 'M6 20V4'],
-  stroke: 'currentColor',
+  paths: [
+    'M4.2 3.03L8.1 3.03L8.1 10.05L15.9 10.05L15.9 3.03L19.8 3.03L19.8 20.97L15.9 20.97L15.9 13.56L8.1 13.56L8.1 20.97L4.2 20.97L4.2 3.03z',
+  ],
+  stroke: 'none',
 });

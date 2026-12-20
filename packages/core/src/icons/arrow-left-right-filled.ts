@@ -15,6 +15,8 @@ export const iconArrowLeftRightFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M8 3 4 7l4 4', 'M4 7h16', 'm16 21 4-4-4-4', 'M20 17H4'],
-  stroke: 'currentColor',
+  paths: [
+    'M21 17.25L7 17.25L9.25 19.5L7.5 21.25L2 15.75L3 14.75L21 14.75L21 17.25zM3 6.75L17 6.75L14.75 4.5L16.5 2.75L22 8.25L21 9.25L3 9.25L3 6.75z',
+  ],
+  stroke: 'none',
 });

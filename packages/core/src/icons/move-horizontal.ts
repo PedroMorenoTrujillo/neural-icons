@@ -4,5 +4,5 @@ export const iconMoveHorizontal = defineIcon({
   name: 'move-horizontal',
   category: 'navigation',
   tags: ['move-horizontal', 'double', 'arrow', 'navigation', 'lucide'],
-  paths: ['m18 8 4 4-4 4', 'M2 12h20', 'm6 8-4 4 4 4'],
+  paths: ['M4 12L20 12M8 8L4 12L8 16M16 8L20 12L16 16'],
 });

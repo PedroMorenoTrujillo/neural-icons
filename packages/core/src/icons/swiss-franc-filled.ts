@@ -15,6 +15,8 @@ export const iconSwissFrancFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M10 10h7', 'M10 20V5a1 1 0 0 1 1-1h7', 'M6 16h9'],
-  stroke: 'currentColor',
+  paths: [
+    'M7.5 21L7.5 17.625L4.125 17.625L4.125 14.625L7.5 14.625L7.5 3L19.5 3L19.5 6.375L10.875 6.375L10.875 9.375L17.625 9.375L17.625 12.375L10.875 12.375L10.875 14.625L15.75 14.625L15.75 17.625L10.875 17.625L10.875 21L7.5 21z',
+  ],
+  stroke: 'none',
 });

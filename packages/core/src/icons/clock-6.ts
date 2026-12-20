@@ -13,5 +13,7 @@ export const iconClock6 = defineIcon({
     'status',
     'lucide',
   ],
-  paths: ['M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z', 'M12 6v10'],
+  paths: [
+    'M3.25 12a8.75 8.75 0 1 1 17.5 0a8.75 8.75 0 1 1 -17.5 0zM12 5.75 12 12 12 16.25',
+  ],
 });

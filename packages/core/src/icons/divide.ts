@@ -13,9 +13,5 @@ export const iconDivide = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M13 6a1 1 0 1 0 -2 0a1 1 0 1 0 2 0z',
-    'M5 12L19 12',
-    'M13 18a1 1 0 1 0 -2 0a1 1 0 1 0 2 0z',
-  ],
+  paths: ['M4.6 12L19.4 12M12 5.784L12 5.932M12 18.216L12 18.364'],
 });

@@ -13,10 +13,7 @@ export const iconTurkishLira = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(0 0.028) scale(1.00000)',
   paths: [
-    'm14 10-8 4',
-    'M14 5 6 9',
-    'M18 12a8 8 0 0 1-7.003 7.937c-.547.07-.997-.385-.997-.937V4',
+    'M9.04 3.86L9.04 19.4Q17.92 19.4 17.92 12.74M5.34 9.78L14.96 6.08M5.34 14.22L14.96 10.52',
   ],
 });

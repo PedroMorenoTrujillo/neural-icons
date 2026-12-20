@@ -14,8 +14,9 @@ export const iconPoundSterlingFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(1 0) scale(1.00000)',
   variant: 'filled',
-  paths: ['M17 18a2 2 0 0 1-2 2H5a3 3 0 0 0 3-3V8a4 4 0 0 1 8 0', 'M6 12h7'],
-  stroke: 'currentColor',
+  paths: [
+    'M19.5 4.875L17.25 7.5C14.625 4.65 9.375 5.625 10.5 10.875L15.75 10.875L15.75 13.875L10.875 13.875Q11.625 16.5 9.75 17.4L19.125 17.4L19.125 20.625L4.875 20.625L4.875 17.625Q7.875 16.5 7.35 13.875L4.5 13.875L4.5 10.875L6.975 10.875C5.25 2.625 14.1 0.375 19.5 4.875z',
+  ],
+  stroke: 'none',
 });

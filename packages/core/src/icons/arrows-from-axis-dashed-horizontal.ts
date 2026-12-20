@@ -15,13 +15,6 @@ export const iconArrowsFromAxisDashedHorizontal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M10 12H8',
-    'M12 16v6',
-    'M12 2v6',
-    'M16 12h-2',
-    'M22 12h-2',
-    'M4 12H2',
-    'm9 19 3 3 3-3',
-    'm9 5 3-3 3 3',
+    'M20.5 12L17.5 12M13.5 12L10.5 12M6.5 12L3.5 12M8 7.9L12 4.1L16 7.9M12 5L12 10M8 16.1L12 19.9L16 16.1M12 19L12 14',
   ],
 });

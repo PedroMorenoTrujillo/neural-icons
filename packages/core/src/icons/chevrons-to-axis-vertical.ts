@@ -10,5 +10,7 @@ export const iconChevronsToAxisVertical = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['M12 2v20', 'm21 8-4 4 4 4', 'm3 8 4 4-4 4'],
+  paths: [
+    'M12 3.5L12 20.5M2.26 8L4.74 12L2.26 16M6.26 8L8.74 12L6.26 16M21.74 8L19.26 12L21.74 16M17.74 8L15.26 12L17.74 16',
+  ],
 });

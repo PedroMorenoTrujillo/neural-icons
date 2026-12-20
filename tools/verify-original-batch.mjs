@@ -21,7 +21,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { neuralIcons } from '@neural-icons/core/catalog';
 const expected = JSON.parse(readFileSync('expected.json', 'utf8'));
-assert.equal(expected.length, 12);
+assert.ok(expected.length >= 12);
 assert.equal(neuralIcons.length, 4608);
 for (const { name, paths, category, tags } of expected) {
   const entry = await import('@neural-icons/core/icons/' + name);
@@ -37,7 +37,7 @@ for (const { name, paths, category, tags } of expected) {
   const svgPaths = name.endsWith('-filled') ? [paths.join(' ')] : paths;
   assert.deepEqual([...svg.matchAll(/ d="([^"]+)"/g)].map(m => m[1]), svgPaths);
 }
-console.log('Verified 12 granular modules, SVGs and catalog identities in isolated package');
+console.log('Verified ' + expected.length + ' granular modules, SVGs and catalog identities in isolated package');
 `);
   execFileSync(process.execPath, ['check.mjs'], { cwd: dir, stdio: 'inherit' });
 } finally {

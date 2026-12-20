@@ -11,10 +11,6 @@ export const iconArrowsToAxisHorizontal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M12 22v-6',
-    'M12 8V2',
-    'm15 19-3-3-3 3',
-    'm15 5-3 3-3-3',
-    'M22 12H2',
+    'M20.5 12L3.5 12M16 4.1L12 7.9L8 4.1M12 3L12 7M16 19.9L12 16.1L8 19.9M12 21L12 17',
   ],
 });

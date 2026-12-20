@@ -13,8 +13,5 @@ export const iconArrowBigRight = defineIcon({
     'navigation',
     'lucide',
   ],
-  transform: 'translate(-0.25 0) scale(1.00000)',
-  paths: [
-    'M13.207 19.793a.707.707 0 0 1-1.207-.5V16a1 1 0 0 0-1-1H5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h6a1 1 0 0 0 1-1V4.707a.707.707 0 0 1 1.207-.5l6.94 6.94a1.207 1.207 0 0 1 0 1.707z',
-  ],
+  paths: ['M3.5 9L12 9L12 4L20.5 12L12 20L12 15L3.5 15L3.5 9z'],
 });

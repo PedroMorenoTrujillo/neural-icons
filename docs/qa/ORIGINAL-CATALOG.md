@@ -1,14 +1,12 @@
-# Catalog artwork review · batch 01
+# Catalog artwork review
 
-Local candidate for visual review. Six pairs have new drawings. The other 2,030
-families added by #19 and #20 still need work. This is not a release or a
-certification of the entire catalog.
+Local candidate for visual review. See the ledger for the status of each pair. A redrawn pair still needs owner review.
 
 ## Scope and evidence
 
 [Per-family ledger](catalog-artwork.csv) · [Light and dark contact sheet](original-batch-01.png)
 
-| Checkpoint | Added families | Recorded sources | Candidate pairs | Pending |
+| Checkpoint | Added families | Recorded sources | Batch 01 | Pending after 01 |
 | --- | ---: | --- | ---: | ---: |
 | e3d474e before #19 | 268 | Outside the two expansions | 0 | Separate provenance review |
 | 47c56ec #19 | 268 | 248 Phosphor, 20 unlisted | 3 | 265 |
@@ -30,7 +28,7 @@ tags, variants and unchanged records outside the batch. SHA-256 fingerprints
 cover tokenized paths, elements, stroke, fill rule, path grouping and transform.
 The separate comparison ignores paint and transforms and checks full ordered
 path sequences and elements against all 4,608 baseline definitions. No exact
-match connects unlisted families to a credited family. None of the 12 candidate
+match connects unlisted families to a credited family. None of the batch 01 candidate
 drawings matches a baseline definition or another candidate by that test.
 This cannot detect all equivalent encodings, copied fragments, similar
 silhouettes or material outside this repository. It is not proof of authorship.
@@ -53,14 +51,13 @@ stroke. The following observations are from inspection of this sheet.
 | microwave | One wave inside a wide door with a narrow control strip. The strip stays distinct from the opening. |
 | washing-machine | Two controls above a circular door with a waterline. The dark counter remains separate from the controls. |
 
-Awaiting Pedro's visual review. Only this batch has been inspected here.
+Awaiting Pedro's visual review. The table above records batch 01.
 No public showcase, device lab or production deployment was involved.
 
 ## Reproduce from a full checkout
 
 Run from the root after npm ci. Omit --check to regenerate the ledger after
-an intentional change. The batch allowlist and expected counts are fixed for
-this checkpoint.
+an intentional change. The allowlist is tools/neural-batches.json.
 
 ```sh
 npm run generate:icons
@@ -68,9 +65,16 @@ node tools/audit-original-artwork.mjs --check
 npm run verify:release
 node tools/verify-original-batch.mjs
 node tools/review-original-batch.mjs
+node tools/review-artwork.mjs 02
 ```
 
 The consumer installs a local Core archive offline in a temporary project,
 compares each changed public icon subpath and SVG with the definitions, and
 checks the explicit catalog. The visual tool writes a review image, not a
 pixel-diff baseline. Neither command publishes anything.
+
+## Batch 02
+
+302 more pairs, 308 cumulative. Custom capitals, enclosed symbols, mathematical and currency signs, receipts, clock hands, dice, tallies and directional controls. The same custom marks are reused across related frames. Checked entry versus exit directions and narrowed the widest enclosed letters. The mobile PDF includes batches 01 and 02. Pass a later batch number to render just that batch. The review script writes to dist/artwork by default. It records alpha coverage and gutters at 16, 20, 24, 32 and 96 pixels. The sheets complement those checks.
+
+18 legacy entries and six other symbol families are held separately for provenance and identity review. Existing credits apply to those and all other unreplaced entries. No brand ownership is claimed.

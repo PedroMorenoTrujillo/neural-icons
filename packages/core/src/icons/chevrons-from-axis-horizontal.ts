@@ -10,5 +10,7 @@ export const iconChevronsFromAxisHorizontal = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['M22 12H2', 'm8 17 4 4 4-4', 'm8 7 4-4 4 4'],
+  paths: [
+    'M20.5 12L3.5 12M8 4.74L12 2.26L16 4.74M8 8.74L12 6.26L16 8.74M8 19.26L12 21.74L16 19.26M8 15.26L12 17.74L16 15.26',
+  ],
 });

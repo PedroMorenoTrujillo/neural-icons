@@ -13,5 +13,5 @@ export const iconMoveDownRight = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['M19 13v6h-6', 'm5 5 14 14'],
+  paths: ['M5.495 5.495L18.505 18.505M17.119 9.483L18.505 18.505L9.483 17.119'],
 });

@@ -13,5 +13,11 @@ export const iconTally5 = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M4 4v16', 'M9 4v16', 'M14 4v16', 'M19 4v16', 'M22 6 2 18'],
+  paths: [
+    'M5.7 5 5.7 19',
+    'M9.9 5 9.9 19',
+    'M14.1 5 14.1 19',
+    'M18.3 5 18.3 19',
+    'M3 17L21 7',
+  ],
 });

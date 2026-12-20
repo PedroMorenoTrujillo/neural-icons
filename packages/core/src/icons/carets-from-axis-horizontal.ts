@@ -13,9 +13,5 @@ export const iconCaretsFromAxisHorizontal = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M16.703 6.288A1 1 0 0 1 16 8H8a1 1 0 0 1-.703-1.712l3.991-3.99a1 1 0 0 1 1.425-.001z',
-    'M22 12H2',
-    'M7.298 17.712A1 1 0 0 1 8 16h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z',
-  ],
+  paths: ['M20.5 12L3.5 12M8 7.9L12 4.1L16 7.9M8 16.1L12 19.9L16 16.1'],
 });

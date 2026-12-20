@@ -13,5 +13,7 @@ export const iconJapaneseYen = defineIcon({
     'commerce',
     'lucide',
   ],
-  paths: ['M12 12v8', 'm6 4 6 8 6-8', 'M8 13h8', 'M8 17h8'],
+  paths: [
+    'M6.08 4.6L12 12L17.92 4.6M6.08 12L17.92 12M6.08 16.44L17.92 16.44M12 12L12 20.88',
+  ],
 });

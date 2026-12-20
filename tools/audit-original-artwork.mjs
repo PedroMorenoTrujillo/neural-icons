@@ -14,7 +14,11 @@ const first = snapshot('47c56ec687b2d6bfef8c8f9ed9a71eff610bc997');
 const second = snapshot('6431567f6812f16275b81ac10307cdcbe525f578');
 const baseline = snapshot('cf8136bc740948302496d013c6f6ad22c0954cbc');
 const current = JSON.parse(read(source));
-const batch = new Set(['backpack', 'coffee', 'gift', 'cassette-tape', 'microwave', 'washing-machine']);
+const batches = JSON.parse(read('tools/neural-batches.json'));
+const batch = new Map(Object.entries(batches).flatMap(([id, names]) => names.map(n => [n, id])));
+assert.equal(batch.size, Object.values(batches).flat().length);
+const brandReview = new Set(['airplay', 'bluetooth', 'bluetooth-connected', 'bluetooth-off',
+  'bluetooth-searching', 'creative-commons']);
 const family = name => name.replace(/-filled$/, '');
 const indexed = list => new Map(list.map(icon => [icon.name, icon]));
 const [pre, pr19, pr20, base, now] = [before, first, second, baseline, current].map(indexed);
@@ -69,26 +73,29 @@ for (const icon of current) {
     assert.ok(paths.every(d => /z$/i.test(d)), name);
   } else assert.equal(stroke, undefined);
   const key = shape(icon);
-  assert.ok(!historical.has(key) && !fresh.has(key), name);
+  assert.ok(!historical.has(key) && !fresh.has(key), name + ' matches ' + historical.get(key));
   fresh.add(key);
 }
 assert.equal(fresh.size, batch.size * 2);
 const rows = [['family','category','introduced','credit_at_baseline','retagged_in_20','status',
   'base_outline_sha256','base_filled_sha256','candidate_outline_sha256','candidate_filled_sha256',
-  'same_paths_other_baseline_families']];
+  'same_paths_other_baseline_families','batch']];
 const counts = {};
 let crossCredit = 0;
 for (const name of [...base.keys()].filter(n => n === family(n)).sort()) {
   const pair = [name, name + '-filled'];
   const origin = pre.has(name) ? 'pre-19' : pr19.has(name) ? '19' : '20';
   const credit = credits.get(name) ?? 'unlisted';
-  const status = batch.has(name) ? 'redrawn-awaiting-review' : pre.has(name) ? 'outside-batches' : 'pending';
+  const special = brandReview.has(name) || credit === 'Lucide legacy';
+  if (special || pre.has(name)) assert.ok(!batch.has(name), name);
+  const status = batch.has(name) ? 'redrawn-awaiting-review' : special ? 'separate-review'
+    : pre.has(name) ? 'outside-batches' : 'pending';
   const matches = pair.flatMap(n => historical.get(shape(base.get(n))).filter(m => family(m) !== name));
   if (!credits.has(name) && matches.some(m => credits.has(family(m)))) crossCredit++;
   const key = [origin, credit, status].join(' ');
   counts[key] = (counts[key] ?? 0) + 1;
   rows.push([name, base.get(name).category, origin, credit, pair.some(n => retagged.has(n)), status,
-    ...[base, now].flatMap(map => pair.map(n => fingerprint(map.get(n)))), matches.join('|')]);
+    ...[base, now].flatMap(map => pair.map(n => fingerprint(map.get(n)))), matches.join('|'), batch.get(name) ?? '']);
 }
 assert.equal(rows.length, 2305);
 const csv = rows.map(row => row.join(',')).join('\n') + '\n';

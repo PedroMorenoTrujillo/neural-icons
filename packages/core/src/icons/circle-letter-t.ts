@@ -13,5 +13,8 @@ export const iconCircleLetterT = defineIcon({
     'action',
     'lucide',
   ],
-  paths: ['M12 16V8', 'M9 8h6', 'M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z'],
+  paths: [
+    'M3.25 12a8.75 8.75 0 1 1 17.5 0a8.75 8.75 0 1 1 -17.5 0z',
+    'M7.86 7.4L16.14 7.4M12 7.4L12 16.6',
+  ],
 });

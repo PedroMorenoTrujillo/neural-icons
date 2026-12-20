@@ -14,8 +14,9 @@ export const iconTally1Filled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(8 0) scale(1.00000)',
   variant: 'filled',
-  paths: ['M4 4v16'],
-  stroke: 'currentColor',
+  paths: [
+    'M11.4 4L12.6 4Q13.25 4 13.25 4.65L13.25 19.35Q13.25 20 12.6 20L11.4 20Q10.75 20 10.75 19.35L10.75 4.65Q10.75 4 11.4 4L11.4 4z',
+  ],
+  stroke: 'none',
 });

@@ -14,8 +14,9 @@ export const iconLetterKFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0.5 0) scale(1.00000)',
   variant: 'filled',
-  paths: ['M17 4 6 15', 'M6 20V4', 'm9 12 8 8'],
-  stroke: 'currentColor',
+  paths: [
+    'M4.2 3.03L8.1 3.03L8.1 10.83L15.51 3.03L20.58 3.03L12.78 10.83L20.97 20.97L15.9 20.97L10.206 13.404L8.1 15.51L8.1 20.97L4.2 20.97L4.2 3.03z',
+  ],
+  stroke: 'none',
 });

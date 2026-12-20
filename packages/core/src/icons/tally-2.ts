@@ -13,6 +13,5 @@ export const iconTally2 = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(5.5 0) scale(1.00000)',
-  paths: ['M4 4v16', 'M9 4v16'],
+  paths: ['M9.9 5 9.9 19', 'M14.1 5 14.1 19'],
 });

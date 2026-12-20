@@ -15,6 +15,8 @@ export const iconPiFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['M9 4L9 20', 'M4 7c0-1.7 1.3-3 3-3h13', 'M18 20c-1.7 0-3-1.3-3-3V4'],
-  stroke: 'currentColor',
+  paths: [
+    'M3 4.125L21 4.125L21 7.5L16.875 7.5L16.875 15Q16.875 17.25 19.875 16.5L19.875 19.875Q13.5 21 13.5 15.75L13.5 7.5L10.5 7.5L9 19.875L5.25 19.875L7.125 7.5L3 7.5L3 4.125z',
+  ],
+  stroke: 'none',
 });

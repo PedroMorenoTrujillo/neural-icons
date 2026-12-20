@@ -4,5 +4,5 @@ export const iconMoveVertical = defineIcon({
   name: 'move-vertical',
   category: 'navigation',
   tags: ['move-vertical', 'double', 'arrow', 'navigation', 'lucide'],
-  paths: ['M12 2v20', 'm8 18 4 4 4-4', 'm8 6 4-4 4 4'],
+  paths: ['M12 4L12 20M16 8L12 4L8 8M16 16L12 20L8 16'],
 });

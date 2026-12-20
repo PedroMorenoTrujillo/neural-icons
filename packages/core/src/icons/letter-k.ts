@@ -13,6 +13,5 @@ export const iconLetterK = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0.5 0) scale(1.00000)',
-  paths: ['M17 4 6 15', 'M6 20V4', 'm9 12 8 8'],
+  paths: ['M5.92 4.4L5.92 19.6M18.08 4.4L5.92 15.42M11.24 10.86L18.08 19.6'],
 });

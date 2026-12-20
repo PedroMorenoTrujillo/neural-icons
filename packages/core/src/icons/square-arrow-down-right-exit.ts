@@ -16,8 +16,6 @@ export const iconSquareArrowDownRightExit = defineIcon({
     'lucide',
   ],
   paths: [
-    'M21 11V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6',
-    'm21 21-9-9',
-    'M21 15v6h-6',
+    'M11.5 19L6.5 19Q4 19 4 16.5L4 6.5Q4 4 6.5 4L16.5 4Q19 4 19 6.5L19 11.5M11 11L21 21M21 15L21 21L15 21',
   ],
 });

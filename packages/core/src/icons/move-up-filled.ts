@@ -15,6 +15,8 @@ export const iconMoveUpFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  paths: ['m8 6 4-4 4 4', 'M12 2v20'],
-  stroke: 'currentColor',
+  paths: [
+    'M10.325 20.91L10.325 10.056L7.31 13.62L5.166 11.028L12 2.766L18.834 11.028L16.69 13.62L13.675 10.056L13.675 20.91L10.325 20.91z',
+  ],
+  stroke: 'none',
 });

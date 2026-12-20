@@ -14,5 +14,8 @@ export const iconCircleSlash2 = defineIcon({
     'action',
     'lucide',
   ],
-  paths: ['M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z', 'M22 2 2 22'],
+  paths: [
+    'M3.25 12a8.75 8.75 0 1 1 17.5 0a8.75 8.75 0 1 1 -17.5 0z',
+    'M8 8L16 16',
+  ],
 });
