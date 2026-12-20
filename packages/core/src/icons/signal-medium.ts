@@ -13,6 +13,5 @@ export const iconSignalMedium = defineIcon({
     'status',
     'lucide',
   ],
-  transform: 'translate(5 -4) scale(1.00000)',
-  paths: ['M2 20h.01', 'M7 20v-4', 'M12 20v-8'],
+  paths: ['M4.5 16L4.5 13M9.5 16L9.5 9M14.5 16L14.5 15.9M19.5 16L19.5 15.9'],
 });

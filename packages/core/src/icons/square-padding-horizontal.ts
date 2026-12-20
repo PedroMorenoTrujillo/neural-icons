@@ -14,8 +14,6 @@ export const iconSquarePaddingHorizontal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M17 16V8',
-    'M7 16V8',
+    'M5.75 3.25H18.25q2.5 0 2.5 2.5v12.5q0 2.5 -2.5 2.5h-12.5q-2.5 0 -2.5 -2.5v-12.5q0 -2.5 2.5 -2.5zM7.25 8.5L7.25 15.5M16.75 15.5L16.75 8.5',
   ],
 });

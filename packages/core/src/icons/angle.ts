@@ -12,5 +12,5 @@ export const iconAngle = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M3 3v16a2 2 0 0 0 2 2h16', 'M3 11a10 10 0 0 1 10 10'],
+  paths: ['M20 5L3 19H21M11 12Q14 15 14 19'],
 });

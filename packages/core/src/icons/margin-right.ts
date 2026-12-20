@@ -13,9 +13,8 @@ export const iconMarginRight = defineIcon({
     'system',
     'lucide',
   ],
-  transform: 'translate(-3 0) scale(1.00000)',
   paths: [
-    'M10 9H14a1 1 0 0 1 1 1V14a1 1 0 0 1 -1 1H10a1 1 0 0 1 -1 -1V10a1 1 0 0 1 1 -1z',
-    'M21 3v18',
+    'M9 8H15q1 0 1 1v6q0 1 -1 1h-6q-1 0 -1 -1v-6q0 -1 1 -1z',
+    'M20.5 18L20.5 6',
   ],
 });

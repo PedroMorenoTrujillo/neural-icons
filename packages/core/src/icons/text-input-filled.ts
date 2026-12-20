@@ -12,10 +12,8 @@ export const iconTextInputFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(1.3333 1.3333) scale(0.0833333)',
-  fillRule: 'nonzero',
   paths: [
-    'M248 80v96a16 16 0 0 1-16 16h-92a4 4 0 0 1-4-4V68a4 4 0 0 1 4-4h92a16 16 0 0 1 16 16M120 48v160a8 8 0 0 1-16 0v-16H24a16 16 0 0 1-16-16V80a16 16 0 0 1 16-16h80V48a8 8 0 0 1 16 0m-32 64a8 8 0 0 0-8-8H48a8 8 0 0 0 0 16h8v24a8 8 0 0 0 16 0v-24h8a8 8 0 0 0 8-8z',
+    'M4.5 5H19.5q2.5 0 2.5 2.5v9q0 2.5 -2.5 2.5h-15q-2.5 0 -2.5 -2.5v-9q0 -2.5 2.5 -2.5zM7 8H8.3q0.5 0 0.5 0.5v7q0 0.5 -0.5 0.5h-1.3q-0.5 0 -0.5 -0.5v-7q0 -0.5 0.5 -0.5z',
   ],
+  stroke: 'none',
 });

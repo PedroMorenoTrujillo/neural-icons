@@ -13,7 +13,5 @@ export const iconTriangle = defineIcon({
     'system',
     'lucide',
   ],
-  paths: [
-    'M13.73 4a2 2 0 0 0-3.46 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z',
-  ],
+  paths: ['M3 20 12 4 21 20z'],
 });

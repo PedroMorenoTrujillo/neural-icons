@@ -16,8 +16,7 @@ export const iconSquareRoundCornerFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M21 11a8 8 0 0 0-8-8',
-    'M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4',
+    'M2 8V3H7V5.5H4.5V8zM2 11H4.5V19H13V21.5H2zM16 19H19.5V16H22V21.5H16zM10 3Q22 3 22 13H19Q19 5.5 10 5.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

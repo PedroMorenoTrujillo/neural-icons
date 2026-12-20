@@ -14,6 +14,6 @@ export const iconRectangleHorizontal = defineIcon({
     'lucide',
   ],
   paths: [
-    'M4 5H20a2 2 0 0 1 2 2V17a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V7a2 2 0 0 1 2 -2z',
+    'M4.75 6H19.25q1.75 0 1.75 1.75v8.5q0 1.75 -1.75 1.75h-14.5q-1.75 0 -1.75 -1.75v-8.5q0 -1.75 1.75 -1.75z',
   ],
 });

@@ -15,13 +15,9 @@ export const iconTextWrapFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(0 -1.5) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'm16 16-3 3 3 3',
-    'M3 12h14.5a1 1 0 0 1 0 7H13',
-    'M3 19h6',
-    'M3 5h18',
+    'M2.5 3.75H21.5q0.5 0 0.5 0.5v1.5q0 0.5 -0.5 0.5h-19q-0.5 0 -0.5 -0.5v-1.5q0 -0.5 0.5 -0.5zM2 8.75H17A5.25 5.25 0 0 1 17 19.25H15L16.75 21L15 22.75L10.25 18L15 13.25L16.75 15L15 16.75H17A2.75 2.75 0 0 0 17 11.25H2zM2.5 14H7.5q0.5 0 0.5 0.5v1.5q0 0.5 -0.5 0.5h-5q-0.5 0 -0.5 -0.5v-1.5q0 -0.5 0.5 -0.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

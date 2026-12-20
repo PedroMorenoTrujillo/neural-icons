@@ -13,5 +13,5 @@ export const iconGridLines = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M3 9h18', 'M3 15h18', 'M9 3v18', 'M15 3v18'],
+  paths: ['M3 9H21M3 15H21M15 3L15 21M9 3L9 21'],
 });

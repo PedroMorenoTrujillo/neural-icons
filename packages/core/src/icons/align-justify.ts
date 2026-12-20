@@ -11,10 +11,7 @@ export const iconAlignJustify = defineIcon({
     'texto y creatividad',
     'justificar un párrafo',
   ],
-  stroke: 'none',
-  transform: 'translate(-1.3333 -1.3333) scale(0.1041667)',
-  fillRule: 'nonzero',
   paths: [
-    'M32 64a8 8 0 0 1 8-8h176a8 8 0 0 1 0 16H40a8 8 0 0 1-8-8m184 32H40a8 8 0 0 0 0 16h176a8 8 0 0 0 0-16m0 40H40a8 8 0 0 0 0 16h176a8 8 0 0 0 0-16m0 40H40a8 8 0 0 0 0 16h176a8 8 0 0 0 0-16z',
+    'M3.5 4.5 20.5 4.5M3.5 9.5 20.5 9.5M3.5 14.5 20.5 14.5M3.5 19.5 20.5 19.5',
   ],
 });

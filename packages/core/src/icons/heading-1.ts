@@ -13,5 +13,8 @@ export const iconHeading1 = defineIcon({
     'action',
     'lucide',
   ],
-  paths: ['M4 12h8', 'M4 18V6', 'M12 18V6', 'm17 12 3-2v8'],
+  paths: [
+    'M3.48 4L3.48 18M12.52 4L12.52 18M3.48 11L12.52 11',
+    'M16.06 14.01L18.25 12.55L18.25 19.85M16.06 19.85L20.44 19.85',
+  ],
 });

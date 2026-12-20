@@ -5,8 +5,6 @@ export const iconSquircleFilled = defineIcon({
   category: 'system',
   tags: ['squircle', 'shape', 'system', 'lucide', 'filled'],
   variant: 'filled',
-  paths: [
-    'M19.836 4.164Q17.773 2.1 12 2.1Q6.227 2.1 4.164 4.164Q2.1 6.227 2.1 12Q2.1 17.773 4.164 19.836Q6.227 21.9 12 21.9Q17.773 21.9 19.836 19.836Q21.9 17.773 21.9 12Q21.9 6.227 19.836 4.164z',
-  ],
+  paths: ['M11.5 2.5H12.5q9 0 9 9v1q0 9 -9 9h-1q-9 0 -9 -9v-1q0 -9 9 -9z'],
   stroke: 'none',
 });

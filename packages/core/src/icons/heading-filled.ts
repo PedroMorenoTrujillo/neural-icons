@@ -11,10 +11,8 @@ export const iconHeadingFilled = defineIcon({
     'filled',
   ],
   variant: 'filled',
-  stroke: 'none',
-  transform: 'translate(-1.3333 -1.3333) scale(0.1041667)',
-  fillRule: 'nonzero',
   paths: [
-    'M208 32H48a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16m-24 144a8 8 0 0 1-16 0v-40H88v40a8 8 0 0 1-16 0V80a8 8 0 0 1 16 0v40h80V80a8 8 0 0 1 16 0z',
+    'M4.25 3.087L8.125 3.087L8.125 10.063L15.875 10.063L15.875 3.087L19.75 3.087L19.75 20.913L15.875 20.913L15.875 13.55L8.125 13.55L8.125 20.913L4.25 20.913L4.25 3.087z',
   ],
+  stroke: 'none',
 });

@@ -16,8 +16,7 @@ export const iconHoleFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M2.57 14a10 6 0 0 1 18.86 0',
-    'M22 12a10 6 0 1 0 -20 0a10 6 0 1 0 20 0z',
+    'M2 12a10 5.25 0 1 1 20 0a10 5.25 0 1 1 -20 0zM5.25 12a6.75 2.25 0 1 1 13.5 0a6.75 2.25 0 1 1 -13.5 0z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

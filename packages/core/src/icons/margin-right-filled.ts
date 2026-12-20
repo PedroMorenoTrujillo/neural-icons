@@ -14,11 +14,10 @@ export const iconMarginRightFilled = defineIcon({
     'lucide',
     'filled',
   ],
-  transform: 'translate(-3 0) scale(1.00000)',
   variant: 'filled',
   paths: [
-    'M10 9H14a1 1 0 0 1 1 1V14a1 1 0 0 1 -1 1H10a1 1 0 0 1 -1 -1V10a1 1 0 0 1 1 -1z',
-    'M21 3v18',
+    'M8.5 7.5H15.5q1 0 1 1v7q0 1 -1 1h-7q-1 0 -1 -1v-7q0 -1 1 -1z',
+    'M21.05 19L19.95 19Q19.25 19 19.25 18.3L19.25 5.7Q19.25 5 19.95 5L21.05 5Q21.75 5 21.75 5.7L21.75 18.3Q21.75 19 21.05 19z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

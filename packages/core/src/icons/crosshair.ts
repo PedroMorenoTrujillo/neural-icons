@@ -5,10 +5,6 @@ export const iconCrosshair = defineIcon({
   category: 'system',
   tags: ['crosshair', 'aim', 'target', 'system', 'lucide'],
   paths: [
-    'M22 12a10 10 0 1 0 -20 0a10 10 0 1 0 20 0z',
-    'M22 12L18 12',
-    'M6 12L2 12',
-    'M12 6L12 2',
-    'M12 22L12 18',
+    'M4.75 12a7.25 7.25 0 1 1 14.5 0a7.25 7.25 0 1 1 -14.5 0zM12 2.5V7M12 17V21.5M2.5 12H7M17 12H21.5',
   ],
 });

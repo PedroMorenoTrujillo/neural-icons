@@ -9,10 +9,5 @@ export const iconHeading = defineIcon({
     'texto y creatividad',
     'convertir texto en encabezado',
   ],
-  stroke: 'none',
-  transform: 'translate(-1.3333 -1.3333) scale(0.1041667)',
-  fillRule: 'nonzero',
-  paths: [
-    'M208 56v144a8 8 0 0 1-16 0v-64H64v64a8 8 0 0 1-16 0V56a8 8 0 0 1 16 0v64h128V56a8 8 0 0 1 16 0z',
-  ],
+  paths: ['M5.8 4.25L5.8 19.75M18.2 4.25L18.2 19.75M5.8 12L18.2 12'],
 });

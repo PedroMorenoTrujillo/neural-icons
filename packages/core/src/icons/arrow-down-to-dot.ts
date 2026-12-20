@@ -13,5 +13,7 @@ export const iconArrowDownToDot = defineIcon({
     'navigation',
     'lucide',
   ],
-  paths: ['M12 2v14', 'm19 9-7 7-7-7', 'M13 21a1 1 0 1 0 -2 0a1 1 0 1 0 2 0z'],
+  paths: [
+    'M12 3.25L12 14.75M16.8 10.15L12 14.75L7.2 10.15M10.6 20a1.4 1.4 0 1 1 2.8 0a1.4 1.4 0 1 1 -2.8 0z',
+  ],
 });

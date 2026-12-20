@@ -14,8 +14,6 @@ export const iconSquareDimensions = defineIcon({
     'lucide',
   ],
   paths: [
-    'M5 3H19a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z',
-    'M12 7H7v5',
-    'M12 17h5v-5',
+    'M9 8H20q1 0 1 1v11q0 1 -1 1h-11q-1 0 -1 -1v-11q0 -1 1 -1zM8 3H21M3 8V21',
   ],
 });

@@ -14,12 +14,7 @@ export const iconTextInitial = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0 0.5) scale(1.00000)',
   paths: [
-    'M15 5h6',
-    'M15 12h6',
-    'M3 19h18',
-    'm3 12 3.553-7.724a.5.5 0 0 1 .894 0L11 12',
-    'M3.92 10h6.16',
+    'M3.538 14.5L7.475 4L8.525 4L12.463 14.5M4.85 11.35L11.15 11.35M16 5H21M16 10H21M16 15H21M3 20H21',
   ],
 });

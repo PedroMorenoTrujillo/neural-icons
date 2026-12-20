@@ -13,5 +13,5 @@ export const iconBaseline = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M4 20h16', 'm6 16 6-12 6 12', 'M8 12h8'],
+  paths: ['M6.9 15.5L11.4 3.5L12.6 3.5L17.1 15.5M8.4 11.9L15.6 11.9M4 20H20'],
 });

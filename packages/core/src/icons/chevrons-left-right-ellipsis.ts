@@ -14,10 +14,6 @@ export const iconChevronsLeftRightEllipsis = defineIcon({
     'lucide',
   ],
   paths: [
-    'M12 12h.01',
-    'M16 12h.01',
-    'm17 7 5 5-5 5',
-    'm7 7-5 5 5 5',
-    'M8 12h.01',
+    'M6 8L2.5 12L6 16M18 8L21.5 12L18 16M8 12h0.01M12 12h0.01M16 12h0.01',
   ],
 });

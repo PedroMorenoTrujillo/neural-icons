@@ -6,11 +6,7 @@ export const iconTextCursorInputFilled = defineIcon({
   tags: ['text-cursor-input', 'select', 'action', 'lucide', 'filled'],
   variant: 'filled',
   paths: [
-    'M12 20h-1a2 2 0 0 1-2-2 2 2 0 0 1-2 2H6',
-    'M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7',
-    'M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1',
-    'M6 4h1a2 2 0 0 1 2 2 2 2 0 0 1 2-2h1',
-    'M9 6v12',
+    'M7 3Q10 3 12 5Q14 3 17 3V5.5Q13.25 5.5 13.25 8V11H17V13H13.25V16Q13.25 18.5 17 18.5V21Q14 21 12 19Q10 21 7 21V18.5Q10.75 18.5 10.75 16V13H7V11H10.75V8Q10.75 5.5 7 5.5zM6 6H2V18H6V15H4.25V9H6zM18 6H22V18H18V15H19.75V9H18z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

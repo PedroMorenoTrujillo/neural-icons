@@ -10,5 +10,5 @@ export const iconChartPyramid = defineIcon({
     'visualización de datos',
     'comparar niveles que se estrechan hacia arriba',
   ],
-  paths: ['M12 3 2.8 20h18.4ZM8.1 10.3h7.8M5.5 15h13'],
+  paths: ['M3 20L12 3L21 20zM6 14H18M9 9H15'],
 });

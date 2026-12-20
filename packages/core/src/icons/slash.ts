@@ -4,5 +4,5 @@ export const iconSlash = defineIcon({
   name: 'slash',
   category: 'system',
   tags: ['slash', 'divide', 'division', 'or', '/', 'system', 'lucide'],
-  paths: ['M22 2 2 22'],
+  paths: ['M5 20 19 4'],
 });

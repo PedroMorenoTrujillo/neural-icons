@@ -5,10 +5,6 @@ export const iconLocate = defineIcon({
   category: 'navigation',
   tags: ['locate', 'map', 'gps', 'location', 'cross', 'navigation', 'lucide'],
   paths: [
-    'M2 12L5 12',
-    'M19 12L22 12',
-    'M12 2L12 5',
-    'M12 19L12 22',
-    'M19 12a7 7 0 1 0 -14 0a7 7 0 1 0 14 0z',
+    'M5 12a7 7 0 1 1 14 0a7 7 0 1 1 -14 0zM12 2V5M12 19V22M2 12H5M19 12H22',
   ],
 });

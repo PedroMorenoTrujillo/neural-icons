@@ -13,5 +13,5 @@ export const iconTextAlignJustifyCenter = defineIcon({
     'action',
     'lucide',
   ],
-  paths: ['M3 5h18', 'M3 12h18', 'M7 19h10'],
+  paths: ['M3.5 4.5H20.5M3.5 9.5H20.5M3.5 14.5H20.5M7.5 19.5 16.5 19.5'],
 });

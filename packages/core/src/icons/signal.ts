@@ -13,5 +13,5 @@ export const iconSignal = defineIcon({
     'status',
     'lucide',
   ],
-  paths: ['M2 20h.01', 'M7 20v-4', 'M12 20v-8', 'M17 20V8', 'M22 4v16'],
+  paths: ['M4.5 20L4.5 17M9.5 20L9.5 13M14.5 20L14.5 9M19.5 20L19.5 5'],
 });

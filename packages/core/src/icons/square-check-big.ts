@@ -14,9 +14,7 @@ export const iconSquareCheckBig = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(-0.5 0) scale(1.00000)',
   paths: [
-    'M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344',
-    'm9 11 3 3L22 4',
+    'M20.5 13V19Q20.5 20.5 19 20.5H5Q3.5 20.5 3.5 19V5Q3.5 3.5 5 3.5H15M7 11L11 15L21 5',
   ],
 });

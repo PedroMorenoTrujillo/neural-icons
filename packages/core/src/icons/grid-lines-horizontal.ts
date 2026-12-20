@@ -13,5 +13,5 @@ export const iconGridLinesHorizontal = defineIcon({
     'system',
     'lucide',
   ],
-  paths: ['M3 9h18', 'M3 15h18'],
+  paths: ['M3 9L21 9M3 15L21 15'],
 });

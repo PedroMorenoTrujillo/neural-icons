@@ -16,9 +16,7 @@ export const iconTextCursorFilled = defineIcon({
   ],
   variant: 'filled',
   paths: [
-    'M17 22h-1a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4h1',
-    'M7 22h1a4 4 0 0 0 4-4',
-    'M7 2h1a4 4 0 0 1 4 4',
+    'M7 3Q10 3 12 5Q14 3 17 3V5.5Q13.25 5.5 13.25 8V11H17V13H13.25V16Q13.25 18.5 17 18.5V21Q14 21 12 19Q10 21 7 21V18.5Q10.75 18.5 10.75 16V13H7V11H10.75V8Q10.75 5.5 7 5.5z',
   ],
-  stroke: 'currentColor',
+  stroke: 'none',
 });

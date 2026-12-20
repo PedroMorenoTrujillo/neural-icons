@@ -14,6 +14,6 @@ export const iconRectangleVertical = defineIcon({
     'lucide',
   ],
   paths: [
-    'M7 2H17a2 2 0 0 1 2 2V20a2 2 0 0 1 -2 2H7a2 2 0 0 1 -2 -2V4a2 2 0 0 1 2 -2z',
+    'M7.75 3H16.25q1.75 0 1.75 1.75v14.5q0 1.75 -1.75 1.75h-8.5q-1.75 0 -1.75 -1.75v-14.5q0 -1.75 1.75 -1.75z',
   ],
 });

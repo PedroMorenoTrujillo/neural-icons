@@ -12,5 +12,5 @@ export const iconChartBellCurve = defineIcon({
     'visualización de datos',
     'representar una distribución normal',
   ],
-  paths: ['M3 19h18M3 16.5c5 0 5-12 9-12s4 12 9 12'],
+  paths: ['M3 17C9 17 6 6 12 6S15 17 21 17M3 20.5H21'],
 });

@@ -82,3 +82,7 @@ pixel-diff baseline. Neither command publishes anything.
 ## Batch 03
 
 364 more pairs, 672 cumulative. Dialogs, files, books, storage, avatars, accounts, connectivity and status modifiers. Corrected missing interior counters in composite cutouts, isolated the wireless arcs, and moved the lightning bolt inside the safe area. Reviewed the Chromium proofs and repeated raster checks after changes.
+
+## Batch 04
+
+259 more pairs, 931 cumulative. Layout, grids, charts, typography, direction and geometry. Checked charts with and without axes, tallies of signal bars, layout orientation, counters and dashed contours. Repositioned low signal levels and increased the zero signal mark for small sizes.

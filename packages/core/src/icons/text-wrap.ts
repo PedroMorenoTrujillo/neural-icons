@@ -14,11 +14,7 @@ export const iconTextWrap = defineIcon({
     'action',
     'lucide',
   ],
-  transform: 'translate(0 -1.5) scale(1.00000)',
   paths: [
-    'm16 16-3 3 3 3',
-    'M3 12h14.5a1 1 0 0 1 0 7H13',
-    'M3 19h6',
-    'M3 5h18',
+    'M3 5H21M3 10H17A4 4 0 0 1 17 18H12M14.75 15.25L12 18L14.75 20.75M3 15H7',
   ],
 });

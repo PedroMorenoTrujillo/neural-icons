@@ -13,8 +13,5 @@ export const iconChartSpline = defineIcon({
     'commerce',
     'lucide',
   ],
-  paths: [
-    'M3 3v16a2 2 0 0 0 2 2h16',
-    'M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7',
-  ],
+  paths: ['M3.5 3.5V20.5H21M7 15C11 15 9 6 13 6S17 13 21 10'],
 });
