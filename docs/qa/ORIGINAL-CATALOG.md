@@ -1,6 +1,6 @@
 # Catalog artwork review
 
-Local candidate for visual review. See the ledger for the status of each pair. Pedro approved batches 01–04 (931 pairs at 80cf3ed). Subsequent batches are pending owner review.
+Local candidate only. Pedro approved batches 01–06 (1,229 pairs at bd72d061). Batches 07–13 (783 pairs) await owner review. Keep 24 credited identities separate and hold publication.
 
 ## Scope and evidence
 
@@ -51,7 +51,7 @@ stroke. The following observations are from inspection of this sheet.
 | microwave | One wave inside a wide door with a narrow control strip. The strip stays distinct from the opening. |
 | washing-machine | Two controls above a circular door with a waterline. The dark counter remains separate from the controls. |
 
-Awaiting Pedro's visual review. The table above records batch 01.
+The table above records the initial review of batch 01.
 No public showcase, device lab or production deployment was involved.
 
 ## Reproduce from a full checkout
@@ -89,7 +89,7 @@ pixel-diff baseline. Neither command publishes anything.
 
 ## Batch 05
 
-178 more pairs, 1109 cumulative. Disabled states, devices, fields, folders, calls and history. Repaired the mouse click perimeter, separated dots on undo and redo and offset composite device symbols. All 20 previously unlisted additions now have replacement pairs. Only the first four batches are approved.
+178 more pairs, 1109 cumulative. Disabled states, devices, fields, folders, calls and history. Repaired the mouse click perimeter, separated dots on undo and redo and offset composite device symbols. All 20 previously unlisted additions now have replacement pairs. At this checkpoint only the first four batches had approval.
 
 ## Batch 06
 
@@ -124,3 +124,52 @@ Pedro approved batches 05 and 06. The audit now guards all 1,229 approved pairs 
 ## Batch 13
 
 104 more pairs, 2012 cumulative. Identity, documents, education, entertainment, optics, gender symbols, zodiac and currency marks. Adjusted puzzle margins and guitar body. The currency designs use hand-lettered shapes, including NPR and SAR abbreviations. Please check their recognition alongside the music clefs and zodiac before release. Chromium 1,040 samples and isolated Core package validation across all 4,024 changed glyphs passed.
+
+## Candidate review after batch 13
+
+The two expansions added 2,036 families. Of these, 2,012 have new outline
+and filled drawings. The other 24 are held for identity and attribution review.
+The 268 families predating #19 are unchanged. Keep all existing credits.
+
+| Expansion | Redrawn and approved | Redrawn for owner review | Retained |
+| --- | ---: | ---: | ---: |
+| #19 | 82 | 185 | 1 |
+| #20 | 1,147 | 598 | 23 |
+
+Run the following checks from the repository root with full history.
+
+- `node tools/audit-original-artwork.mjs --check` passed. The ledger matches
+  the candidate. The first 1,229 pairs match bd72d061. All 4,024 new glyphs
+  passed the ordered path check against each other and the historical catalog.
+- `node tools/compare-artwork-rasters.mjs` first found a visually identical
+  outline for gamepad-directional and cross despite distinct path commands.
+  The revised D-pad has chamfered ends and four directional marks. Its first
+  filled export was invisible because the generator expects a lowercase close
+  command. The new checks cover this and currentColor in the packed SVGs.
+  After correction, no new drawing matched another new drawing or any of the
+  4,608 baseline renders exactly at 96 px in Chromium. This check is limited
+  to identical rendered pixels at that size.
+- `npm run verify:release` passed locally. It checked generation (9,219 files),
+  4,608 packaged exports, four package archives, the clean Angular 22.1.6 AOT
+  consumer, React and Vue SSR, Chromium hydration and Vite/Rollup smoke tests.
+  These were local candidates with unchanged versions.
+- After building Core, `node tools/verify-original-batch.mjs` checked all
+  4,024 changed glyphs through the packed Core public entry points.
+- `node tools/review-artwork.mjs NN` for 02 through 13 (02 includes 01)
+  produced Chromium contact sheets and 20,120 size samples for the redrawn
+  glyphs at 16, 20, 24, 32 and 96 px. No ink coverage or margin flags.
+  Use `node tools/review-artwork.mjs review` for the pending 783 pairs
+  in alphabetical order, 98 mobile pages with light and dark comparisons.
+  Files are written under `dist/artwork/`. Mechanical checks cannot establish
+  recognizability, distinctiveness or authorship.
+
+### Separate identity review
+
+`airplay`, `bluetooth`, `bluetooth-connected`, `bluetooth-off`, `bluetooth-searching`, `chrome`, `codepen`, `codesandbox`, `creative-commons`, `dribbble`, `facebook`, `figma`, `framer`, `github`, `gitlab`, `instagram`, `linkedin`, `pocket`, `rail-symbol`, `slack`, `trello`, `twitch`, `twitter`, `youtube`.
+
+`node tools/review-artwork.mjs retained` generated three pages and exited
+with a failing margin check. At 96 px, `figma-filled` and `framer-filled`
+each have one clear pixel above and below, below the two-pixel minimum.
+At 16, 20, 24 and 32 px the first and last rows contain ink. This establishes
+limited clearance, not proof of clipping. The original assets, notices and
+thresholds are unchanged. Resolve this separately before shipping.

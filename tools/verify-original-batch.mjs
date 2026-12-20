@@ -33,8 +33,10 @@ for (const { name, paths, category, tags } of expected) {
   assert.equal(icon.category, category);
   assert.equal(icon, neuralIcons.find(i => i.name === name));
   const svg = readFileSync(new URL(import.meta.resolve('@neural-icons/core/svg/' + name + '.svg')), 'utf8');
+  const filled = name.endsWith('-filled');
+  assert.ok(svg.includes(filled ? 'fill="currentColor"' : 'stroke="currentColor"'), name);
   // Filled counters share a compound path under the evenodd fill rule.
-  const svgPaths = name.endsWith('-filled') ? [paths.join(' ')] : paths;
+  const svgPaths = filled ? [paths.join(' ')] : paths;
   assert.deepEqual([...svg.matchAll(/ d="([^"]+)"/g)].map(m => m[1]), svgPaths);
 }
 console.log('Verified ' + expected.length + ' granular modules, SVGs and catalog identities in isolated package');

@@ -72,7 +72,8 @@ for (const icon of current) {
   assert.ok(!transform && !elements && !separatePaths && paths.length, name);
   if (name.endsWith('-filled')) {
     assert.equal(stroke, 'none');
-    assert.ok(paths.every(d => /z$/i.test(d)), name);
+    // The shipped SVG generator requires a lowercase close command for fill.
+    assert.ok(paths.every(d => d.trim().endsWith('z')), name);
   } else assert.equal(stroke, undefined);
   const key = shape(icon);
   assert.ok(!historical.has(key) && !fresh.has(key), name + ' matches ' + historical.get(key));

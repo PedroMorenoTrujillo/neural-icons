@@ -4,8 +4,13 @@ import assert from 'node:assert/strict';
 
 const groups = JSON.parse(readFileSync('tools/neural-batches.json'));
 const id = process.argv[2] || '02';
-const names = Object.entries(groups).filter(([k]) => k === id || (id === '02' && k === '01')).flatMap(([,v])=>v);
+const retained = id === 'retained';
+const status = retained ? 'separate-review' : id === 'review' ? 'redrawn-awaiting-review' : null;
+const names = status ? readFileSync('docs/qa/catalog-artwork.csv', 'utf8').split('\n')
+  .filter(row => row.split(',')[5] === status).map(row => row.split(',')[0])
+  : Object.entries(groups).filter(([k]) => k === id || (id === '02' && k === '01')).flatMap(([,v])=>v);
 assert.ok(names.length);
+if (retained) assert.equal(names.length, 24);
 const out = process.env.NEURAL_QA_DIR || 'dist/artwork';
 mkdirSync(out, { recursive: true });
 const count = Math.ceil(names.length / 8);
@@ -60,7 +65,7 @@ try {
     const css='<style>@page{size:540px 928px;margin:0}section{display:block;width:540px;height:928px;padding:20px;break-after:page}section:last-child{break-after:auto}header,footer{display:flex;justify-content:space-between;font-size:13px;color:#425870}h1{font-size:23px;margin:8px 0 12px;letter-spacing:-.6px}article{height:95px;display:grid;grid-template-columns:1fr 142px 142px;padding:0;gap:5px;align-items:center;border:0;border-bottom:1px solid #d5e0ed}b{font-size:16px;text-align:left;overflow-wrap:anywhere;padding-right:6px;margin:0}small{display:block;color:#567091;font-size:12px;margin-bottom:3px}.dark,.light{height:80px;border-radius:8px;flex-direction:column;gap:4px}footer{margin-top:13px}header{font-weight:600}</style>';
     const sheets=[];
     for(let i=0;i<count;i++){
-      sheets.push('<section><header><span>NEURAL ICONS &nbsp; / &nbsp; '+id+'</span><span>'+String(i+1).padStart(2,'0')+' / '+count+'</span></header><h1>Contorno y relleno</h1><header><span>Familia</span><span>Claro &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Oscuro &nbsp; &nbsp; &nbsp; &nbsp;</span></header>'+grid.slice(i*8,i*8+8).map(({name,pair},j)=>'<article><b><small>'+String(8*i+j+1).padStart(3,'0')+'</small>'+name+'</b>'+['light','dark'].map(theme=>'<div class="'+theme+'">'+images(pair,44)+images(pair,20)+'</div>').join('')+'</article>').join('')+'<footer><span>44 y 20 px · revisión interna</span><span>'+names.length+' familias</span></footer></section>');
+      sheets.push('<section><header><span>NEURAL ICONS &nbsp; / &nbsp; '+(id === 'review' ? 'REVISIÓN' : id)+'</span><span>'+String(i+1).padStart(2,'0')+' / '+count+'</span></header><h1>' + (retained ? 'Obras acreditadas · sin redibujar' : 'Contorno y relleno') + '</h1><header><span>Familia</span><span>Claro &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Oscuro &nbsp; &nbsp; &nbsp; &nbsp;</span></header>'+grid.slice(i*8,i*8+8).map(({name,pair},j)=>'<article><b><small>'+String(8*i+j+1).padStart(3,'0')+'</small>'+name+'</b>'+['light','dark'].map(theme=>'<div class="'+theme+'">'+images(pair,44)+images(pair,20)+'</div>').join('')+'</article>').join('')+'<footer><span>44 y 20 px · revisión interna</span><span>'+names.length+' familias</span></footer></section>');
     }
     await page.setContent(style+css+sheets.join(''));
     assert.equal(await page.locator('section').count(),count);
